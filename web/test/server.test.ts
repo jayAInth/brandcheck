@@ -239,7 +239,19 @@ describe("quotes", () => {
 it("keeps a drafted rule when the model also fills in fields of other rule types", () => {
   const guide = "Never say 'cheap', say 'affordable'.";
   const { rules, skipped } = verifyDrafts(guide, [
-    { id: "cheap", type: "banned_terms", severity: "error", lang: ["en"], why: "Our wording.", source_quote: guide, terms: [{ term: "cheap", use: "affordable" }], rule: "Never say cheap.", breaks: ["cheap"], fine: ["affordable"], any_of: null },
+    {
+      id: "cheap",
+      type: "banned_terms",
+      severity: "error",
+      lang: ["en"],
+      why: "Our wording.",
+      source_quote: guide,
+      terms: [{ term: "cheap", use: "affordable" }],
+      rule: "Never say cheap.",
+      breaks: ["cheap"],
+      fine: ["affordable"],
+      any_of: null,
+    },
   ]);
   expect(skipped).toEqual({ no_quote: 0, incomplete: 0 });
   expect(rules).toHaveLength(1);

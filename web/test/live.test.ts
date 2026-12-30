@@ -173,7 +173,11 @@ test("a slow answer keeps the connection open with empty lines", async () => {
   vi.useFakeTimers({ toFake: ["setInterval", "clearInterval"] });
   try {
     let finish: (v: { a: string }) => void = () => undefined;
-    const slow = liveRoute({ input: z.object({}), charge: false, run: () => new Promise<{ a: string }>((r) => (finish = r)) });
+    const slow = liveRoute({
+      input: z.object({}),
+      charge: false,
+      run: () => new Promise<{ a: string }>((r) => (finish = r)),
+    });
     const body = (await slow(req({}))).text();
     await vi.advanceTimersByTimeAsync(24_000);
     finish({ a: "late" });
@@ -206,11 +210,17 @@ async function models(answer: (model: string, r: import("node:http").ServerRespo
   vi.stubEnv("LLM_3_MODEL", "third");
   return { asked, close: () => (s.closeAllConnections(), s.close()) };
 }
-const good = (r: import("node:http").ServerResponse) => r.writeHead(200, { "content-type": "application/json" }).end(JSON.stringify({ choices: [{ message: { content: '{"a":"ok"}' } }] }));
-const ask = (timeoutMs?: number) => askJson({ system: "s", user: "u", schema, jsonSchema: {}, timeoutMs });
+const good = (r: import("node:http").ServerResponse) =>
+  r
+    .writeHead(200, { "content-type": "application/json" })
+    .end(JSON.stringify({ choices: [{ message: { content: '{"a":"ok"}' } }] }));
+const ask = (timeoutMs?: number) =>
+  askJson({ system: "s", user: "u", schema, jsonSchema: {}, timeoutMs });
 
 test("a full model hands over to the next one and is left alone until it has room", async () => {
-  const m = await models((model, r) => (model === "third" ? good(r) : r.writeHead(429, { "retry-after": "120" }).end("{}")));
+  const m = await models((model, r) =>
+    model === "third" ? good(r) : r.writeHead(429, { "retry-after": "120" }).end("{}"),
+  );
   expect((await ask()).usage.model).toBe("third");
   expect(m.asked).toEqual(["m", "second", "third"]);
   await ask();
@@ -227,7 +237,11 @@ test("a text that is too long for one model, a refused key and a broken answer g
     expect((await ask()).usage.model, String(status)).toBe("second");
     m.close();
   }
-  const m = await models((model, r) => (model === "m" ? r.writeHead(200).end(JSON.stringify({ choices: [{ message: { content: "no json" } }] })) : good(r)));
+  const m = await models((model, r) =>
+    model === "m"
+      ? r.writeHead(200).end(JSON.stringify({ choices: [{ message: { content: "no json" } }] }))
+      : good(r),
+  );
   expect((await ask()).usage.model).toBe("second");
   m.close();
 });
@@ -237,14 +251,16 @@ test("a model that never answers leaves time for the next one", async () => {
   m.close();
 }, 12_000);
 test("says busy when every model is full", async () => {
-  const m = await models((_, r) => r.writeHead(429).end("{}"));
+  const m = await models((_, r) => r.writeHead(429, { "retry-after": "60" }).end("{}"));
   await expect(ask()).rejects.toMatchObject({ code: "model_busy" });
   expect(m.asked).toEqual(["m", "second", "third"]);
   m.close();
 });
 test("waits a few seconds when every model is full for a moment", async () => {
   let n = 0;
-  const m = await models((_, r) => (++n > 3 ? good(r) : r.writeHead(429, { "retry-after": n === 2 ? "1" : "600" }).end("{}")));
+  const m = await models((_, r) =>
+    ++n > 3 ? good(r) : r.writeHead(429, { "retry-after": n === 2 ? "1" : "600" }).end("{}"),
+  );
   expect((await ask()).usage.model).toBe("second");
   expect(m.asked).toEqual(["m", "second", "third", "second"]);
   m.close();
@@ -256,7 +272,11 @@ test("says that today's allowance is used up when every model is full for hours"
 });
 test("waits for a quick model before it uses the slow spare one, but not for hours", async () => {
   let after = "1";
-  const m = await models((model, r) => (model === "third" || (after === "1" && m.asked.length > 2) ? good(r) : r.writeHead(429, { "retry-after": after }).end("{}")));
+  const m = await models((model, r) =>
+    model === "third" || (after === "1" && m.asked.length > 2)
+      ? good(r)
+      : r.writeHead(429, { "retry-after": after }).end("{}"),
+  );
   vi.stubEnv("LLM_3_SPARE", "1");
   expect((await ask()).usage.model).toBe("m");
   forgetFull();

@@ -6,7 +6,14 @@ export type Tier = "small" | "medium" | "large";
 const env = (k: string) => process.env[k]?.trim() || undefined;
 
 /** One model at one provider. `LLM_*` is the first choice, `LLM_2_*` to `LLM_6_*` take over when it is full or down. */
-export type Route = { base: string; key: string; model: string; extra: object; maxTokens: number; /** Slow or unreliable: only when the others are full for longer. */ spare: boolean };
+export type Route = {
+  base: string;
+  key: string;
+  model: string;
+  extra: object;
+  maxTokens: number;
+  /** Slow or unreliable: only when the others are full for longer. */ spare: boolean;
+};
 
 export function routes(tier?: Tier): Route[] {
   const list: Route[] = [];
@@ -18,7 +25,14 @@ export function routes(tier?: Tier): Route[] {
     const model = (tier && env(`${p}MODEL_${tier.toUpperCase()}`)) || env(`${p}MODEL`);
     if (!base || !key || !model) continue;
     const cap = Number(env(`${p}MAX_TOKENS`));
-    list.push({ base: base.replace(/\/$/, ""), key, model, extra: extraBody(`${p}EXTRA_BODY`), maxTokens: cap > 0 ? cap : Infinity, spare: env(`${p}SPARE`) === "1" });
+    list.push({
+      base: base.replace(/\/$/, ""),
+      key,
+      model,
+      extra: extraBody(`${p}EXTRA_BODY`),
+      maxTokens: cap > 0 ? cap : Infinity,
+      spare: env(`${p}SPARE`) === "1",
+    });
   }
   return list;
 }
@@ -83,7 +97,8 @@ export class Tries {
   async next(): Promise<{ route: Route; ms: number } | undefined> {
     const route = this.queue.shift() ?? (await this.room()) ?? this.spare.shift();
     if (!route) return undefined;
-    if (route === this.before && !this.busy.has(route)) await pause(Math.min(800, Math.max(0, this.deadline - Date.now()) / 4), this.signal);
+    if (route === this.before && !this.busy.has(route))
+      await pause(Math.min(800, Math.max(0, this.deadline - Date.now()) / 4), this.signal);
     this.before = route;
     const left = this.deadline - Date.now();
     if (left < 1_000) return undefined;
@@ -96,7 +111,7 @@ export class Tries {
     const [soonest] = [...this.busy].sort((a, b) => wait(a) - wait(b));
     if (!soonest || this.waits >= 3) return undefined;
     const ms = wait(soonest);
-    if (ms > 15_000 || Date.now() + ms > this.deadline - 6_000) return undefined;
+    if (ms > 25_000 || Date.now() + ms > this.deadline - 6_000) return undefined;
     this.waits++;
     await pause(ms + 250, this.signal);
     return soonest;
@@ -104,7 +119,11 @@ export class Tries {
 
   /** Remembers a full model. Throws when another try would end the same way. */
   refused(res: Response, route: Route): void {
-    console.error("model call failed", res.status, `model ${this.list.indexOf(route) + 1} of ${this.list.length}`);
+    console.error(
+      "model call failed",
+      res.status,
+      `model ${this.list.indexOf(route) + 1} of ${this.list.length}`,
+    );
     this.busy.delete(route);
     if (res.status === 429) {
       const s = Number(res.headers.get("retry-after"));
@@ -126,7 +145,8 @@ export class Tries {
 }
 
 /** Most characters one request may carry, for free plans that refuse long ones. Unlimited when not set. */
-export const inputChars = () => (Number(env("LLM_INPUT_CHARS")) > 0 ? Number(env("LLM_INPUT_CHARS")) : Infinity);
+export const inputChars = () =>
+  Number(env("LLM_INPUT_CHARS")) > 0 ? Number(env("LLM_INPUT_CHARS")) : Infinity;
 
 type Ask<S extends z.ZodType> = {
   system: string;
@@ -141,7 +161,9 @@ type Ask<S extends z.ZodType> = {
 export type Usage = { model: string; inputTokens: number; outputTokens: number };
 
 /** One structured model call. Goes on to the next model when one is full, down or unusable. Never leaks provider text. */
-export async function askJson<S extends z.ZodType>(a: Ask<S>): Promise<{ data: z.infer<S>; usage: Usage }> {
+export async function askJson<S extends z.ZodType>(
+  a: Ask<S>,
+): Promise<{ data: z.infer<S>; usage: Usage }> {
   const list = routes(a.tier);
   if (!list.length) throw new LiveError("not_configured");
   const deadline = Date.now() + (a.timeoutMs ?? 45_000);
@@ -163,7 +185,10 @@ export async function askJson<S extends z.ZodType>(a: Ask<S>): Promise<{ data: z
             { role: "system", content: a.system },
             { role: "user", content: a.user },
           ],
-          response_format: { type: "json_schema", json_schema: { name: "answer", strict: true, schema: a.jsonSchema } },
+          response_format: {
+            type: "json_schema",
+            json_schema: { name: "answer", strict: true, schema: a.jsonSchema },
+          },
         }),
       });
       if (!res.ok) {
@@ -179,7 +204,11 @@ export async function askJson<S extends z.ZodType>(a: Ask<S>): Promise<{ data: z
       }
       return {
         data: parsed.data,
-        usage: { model: route.model, inputTokens: body?.usage?.prompt_tokens ?? 0, outputTokens: body?.usage?.completion_tokens ?? 0 },
+        usage: {
+          model: route.model,
+          inputTokens: body?.usage?.prompt_tokens ?? 0,
+          outputTokens: body?.usage?.completion_tokens ?? 0,
+        },
       };
     } catch (e) {
       if (a.signal?.aborted) throw new LiveError("cancelled");

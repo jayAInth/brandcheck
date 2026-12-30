@@ -73,7 +73,9 @@ export function PrivacyPage() {
           />
           <p role="status">{gone && t("Deleted.", "Gelöscht.")}</p>
           <h2>{t("Contact", "Kontakt")}</h2>
-          <p>Jayanth Balaji Uppu, <a href="mailto:j.uppu@yahoo.com">j.uppu@yahoo.com</a></p>
+          <p>
+            Jayanth Balaji Uppu, <a href="mailto:j.uppu@yahoo.com">j.uppu@yahoo.com</a>
+          </p>
         </article>
       </div>
     </div>

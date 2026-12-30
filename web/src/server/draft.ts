@@ -34,8 +34,15 @@ export interface DraftAnswer {
 /** Models like to fill in fields of other rule types too. Those say nothing about this rule, so they are left out. */
 function parseOwnFields(draft: Record<string, unknown>) {
   const first = ruleSchema.safeParse(draft);
-  const extra = first.error?.issues.flatMap((i) => (i.code === "unrecognized_keys" && !i.path.length ? i.keys : [])) ?? [];
-  return extra.length ? ruleSchema.safeParse(Object.fromEntries(Object.entries(draft).filter(([k]) => !extra.includes(k)))) : first;
+  const extra =
+    first.error?.issues.flatMap((i) =>
+      i.code === "unrecognized_keys" && !i.path.length ? i.keys : [],
+    ) ?? [];
+  return extra.length
+    ? ruleSchema.safeParse(
+        Object.fromEntries(Object.entries(draft).filter(([k]) => !extra.includes(k))),
+      )
+    : first;
 }
 
 export function verifyDrafts(guide: string, raw: Record<string, unknown>[]): DraftAnswer {
