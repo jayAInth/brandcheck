@@ -8,6 +8,9 @@ import "./styles/shell.css";
 import "./styles/lists.css";
 import "./styles/editor.css";
 
+/** AWS Amplify answers in-app navigation to ready-made pages with a full page, so the browser reloads and loses unsaved work. */
+export const dynamic = "force-dynamic";
+
 const title = "Brandcheck: does every location follow your brand rules?";
 const description =
   "Set up your brand rules, paste what your locations published, and see what to fix where. Works in your browser, in English and German, without an account.";
