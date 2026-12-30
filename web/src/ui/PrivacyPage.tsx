@@ -36,8 +36,8 @@ export function PrivacyPage() {
           </ul>
           <p>
             {t(
-              "They go through the server of this app to an AI service, which processes them to create the answer: [Owner: AI provider]. Names of locations are not added, but a text can contain them. The app does not store or log your texts or the answers. Do not enter personal or confidential data.",
-              "Sie gehen über den Server dieser App an einen KI-Dienst, der sie verarbeitet, um die Antwort zu erstellen: [Owner: AI provider]. Namen von Standorten kommen nicht dazu, können aber im Text stehen. Die App speichert und protokolliert weder Ihre Texte noch die Antworten. Geben Sie keine persönlichen oder vertraulichen Daten ein.",
+              "They go through the server of this app to an AI service, which processes them to create the answer: Groq (USA) or, when its free plan is full, OpenRouter (USA), which passes the text on to the company that runs the model. Names of locations are not added, but a text can contain them. The app does not store or log your texts or the answers. Do not enter personal or confidential data.",
+              "Sie gehen über den Server dieser App an einen KI-Dienst, der sie verarbeitet, um die Antwort zu erstellen: Groq (USA) oder, wenn dessen Gratis-Kontingent voll ist, OpenRouter (USA), das den Text an den Betreiber des Modells weitergibt. Namen von Standorten kommen nicht dazu, können aber im Text stehen. Die App speichert und protokolliert weder Ihre Texte noch die Antworten. Geben Sie keine persönlichen oder vertraulichen Daten ein.",
             )}
           </p>
           <h2>{t("Counting requests", "Zählen der Anfragen")}</h2>
@@ -73,7 +73,7 @@ export function PrivacyPage() {
           />
           <p role="status">{gone && t("Deleted.", "Gelöscht.")}</p>
           <h2>{t("Contact", "Kontakt")}</h2>
-          <p>[Owner: contact details]</p>
+          <p>Jayanth Balaji Uppu, <a href="mailto:j.uppu@yahoo.com">j.uppu@yahoo.com</a></p>
         </article>
       </div>
     </div>
