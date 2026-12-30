@@ -121,7 +121,7 @@ uv run python scripts/export_web.py      # after changing rules, networks or res
 cd web && npm test && npm run build
 ```
 
-The site is static. For AWS Amplify, set the root directory to `web`. The rest is in `web/amplify.jsonc`.
+The site is static. AWS Amplify builds it from `web/` after each change on the main branch.
 
 ## Licence
 
