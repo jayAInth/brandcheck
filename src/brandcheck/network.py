@@ -19,6 +19,8 @@ from .rules import (
     Lang,
     Naming,
     NonEmpty,
+    Phrase,
+    ProperName,
     Rule,
     RuleFileError,
     Severity,
@@ -36,18 +38,20 @@ class Page(Strict):
 
 
 class Location(Strict):
+    """Only id and name are needed. What the record does not say is not compared."""
+
     id: Slug
-    name: NonEmpty
-    region: Slug
-    lang: Lang
-    channels: list[Slug] = Field(min_length=1)
-    legal_name: NonEmpty
-    street: NonEmpty
-    postcode: Annotated[str, Field(pattern=r"^\d{4,5}$")]
-    city: NonEmpty
-    phones: list[NonEmpty] = Field(min_length=1)
-    emails: list[NonEmpty] = Field(min_length=1)
-    former_names: list[NonEmpty] = []
+    name: ProperName
+    region: Slug = "all"
+    lang: Lang = "de"
+    channels: list[Slug] = []
+    legal_name: str = ""
+    street: str = ""
+    postcode: str = ""
+    city: str = ""
+    phones: list[NonEmpty] = []
+    emails: list[NonEmpty] = []
+    former_names: list[Phrase] = []
     pages: list[Page] = []
 
 
@@ -87,7 +91,7 @@ Price = Annotated[float, AfterValidator(_plain_price)]
 class Offer(Strict):
     id: Slug
     name: NonEmpty
-    terms: list[NonEmpty] = Field(min_length=1)
+    terms: list[Phrase] = Field(min_length=1)
     prices: list[Price] = []
     discounts: list[Price] = []
     valid_from: date
@@ -115,8 +119,8 @@ class NetworkRuleBase(Strict):
 
 class OffersRule(NetworkRuleBase):
     type: Literal["offers"]
-    price_words: list[NonEmpty] = Field(min_length=1)
-    discount_words: list[NonEmpty] = Field(min_length=1)
+    price_words: list[Phrase] = []
+    discount_words: list[Phrase] = []
 
 
 class ContactRule(NetworkRuleBase):
@@ -145,8 +149,8 @@ class Settings(Strict):
 
     max_words: int | None = None
     max: int | None = None
-    any_of: list[NonEmpty] | None = None
-    allow_in: list[NonEmpty] | None = None
+    any_of: list[Phrase] | None = None
+    allow_in: list[Phrase] | None = None
     severity: Severity | None = None
     off: bool = False
 
@@ -336,17 +340,27 @@ def _name_rules(own: LocationNameRule, place: Location) -> list[Rule]:
     return rules
 
 
-def load_network(folder: Path) -> Network:
-    path = folder / "network.yml"
+# The set-up file of the website also holds texts and decisions. They are not part of the rules.
+SITE_KEYS = ("texts", "decisions", "tone")
+
+
+def load_network(source: Path) -> Network:
+    """A folder with network.yml and a brand file next to it, or one file that holds both."""
+    path = source / "network.yml" if source.is_dir() else source
     try:
-        data: Any = yaml.safe_load(path.read_text(encoding="utf-8"))
+        raw = path.read_text(encoding="utf-8")
+        # JSON writes an emoji as two escapes, which a YAML reader does not join.
+        data: Any = json.loads(raw) if path.suffix == ".json" else yaml.safe_load(raw)
     except (OSError, UnicodeDecodeError) as e:
         raise RuleFileError(f"Cannot read {path}") from e
-    except yaml.YAMLError as e:
-        raise RuleFileError(f"{path} is not valid YAML: {e}") from e
-    if not isinstance(data, dict) or not isinstance(data.get("brand"), str):
-        raise RuleFileError(f"{path}: 'brand' has to be the path of a brand file")
-    data["brand"] = load_brand((folder / data["brand"]).resolve())
+    except (yaml.YAMLError, json.JSONDecodeError) as e:
+        raise RuleFileError(f"{path} is not valid YAML or JSON: {e}") from e
+    brand = data.get("brand") if isinstance(data, dict) else None
+    if not isinstance(brand, str | dict):
+        raise RuleFileError(f"{path}: 'brand' has to be the path of a brand file, or the brand")
+    if isinstance(brand, str):
+        data["brand"] = load_brand((path.parent / brand).resolve())
+    data = {k: v for k, v in data.items() if k not in SITE_KEYS}
     try:
         return Network.model_validate(data)
     except ValidationError as e:

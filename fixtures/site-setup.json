@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "id": "mueller-toechter",
+ "name": "Müller & Töchter",
+ "brand": {
+  "schema_version": 1,
+  "id": "mueller-toechter",
+  "name": "Müller & Töchter",
+  "version": "1.0.0",
+  "about": "",
+  "protected_names": [],
+  "rules": [
+   {
+    "id": "no-gratis",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "We do not use these words.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "gratis",
+      "use": "ohne Aufpreis"
+     },
+     {
+      "term": "einzigartig*",
+      "use": null
+     },
+     {
+      "term": "🔥",
+      "use": null
+     }
+    ],
+    "allow_in": [
+     "gratis Parkplatz"
+    ]
+   },
+   {
+    "id": "name-mueller-toechter",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Our names are always written the same way.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "naming",
+    "names": [
+     "Müller & Töchter",
+     "KaffeeZeit"
+    ]
+   },
+   {
+    "id": "note-rabatt",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "This note belongs to the statement.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "Rabatt"
+    ],
+    "any_of": [
+     "Nicht mit anderen Aktionen kombinierbar."
+    ]
+   },
+   {
+    "id": "say-sie",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "We speak to customers the same way everywhere.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "address",
+    "form": "Sie"
+   },
+   {
+    "id": "sentence-length",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Short sentences are easier to read.",
+    "why_de": null,
+    "adjustable": true,
+    "approval": null,
+    "type": "sentence_length",
+    "max_words": 12
+   },
+   {
+    "id": "exclamation-marks",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Many exclamation marks look like shouting.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "character_limit",
+    "char": "!",
+    "max": 1
+   },
+   {
+    "id": "tone-do-not-talk-down-other",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "This is how we want to sound.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not talk down other coffee shops.",
+    "breaks": [],
+    "fine": []
+   }
+  ]
+ },
+ "settings": {
+  "answer_within_days": {
+   "error": 14,
+   "warning": 30,
+   "info": 60
+  },
+  "status": {
+   "min_items": 5,
+   "min_words": 60,
+   "frequent_above": 0.2
+  }
+ },
+ "channels": [
+  "website",
+  "social",
+  "offer",
+  "newsletter",
+  "imprint",
+  "other"
+ ],
+ "shared_contacts": {
+  "phones": [],
+  "emails": []
+ },
+ "rules": [
+  {
+   "severity": "error",
+   "why": "A wrong number sends customers to somebody else.",
+   "why_de": null,
+   "channels": null,
+   "id": "contact",
+   "type": "contact"
+  },
+  {
+   "severity": "error",
+   "why": "One spelling makes you easier to find.",
+   "why_de": null,
+   "channels": null,
+   "id": "location-name",
+   "type": "location_name"
+  },
+  {
+   "severity": "error",
+   "why": "Readers must see who is behind the text.",
+   "why_de": null,
+   "channels": [
+    "imprint"
+   ],
+   "id": "required-details",
+   "type": "required_details",
+   "details": [
+    "legal_name",
+    "street",
+    "postcode",
+    "phone",
+    "email"
+   ]
+  },
+  {
+   "severity": "error",
+   "why": "Customers rely on the prices they read.",
+   "why_de": null,
+   "channels": null,
+   "id": "offers",
+   "type": "offers",
+   "price_words": [
+    "Kaffee"
+   ],
+   "discount_words": [
+    "Rabatt",
+    "Nachlass",
+    "günstiger",
+    "reduziert",
+    "discount",
+    "off"
+   ]
+  }
+ ],
+ "offers": [
+  {
+   "id": "winterkaffee",
+   "name": "Winterkaffee",
+   "terms": [
+    "Winterkaffee"
+   ],
+   "prices": [
+    4.9
+   ],
+   "discounts": [],
+   "valid_from": "2026-11-01",
+   "valid_to": "2026-11-15",
+   "only_for": {
+    "regions": [],
+    "locations": [
+     "koeln-sued"
+    ]
+   }
+  }
+ ],
+ "changes": [
+  {
+   "for": {
+    "region": null,
+    "location": "bonn"
+   },
+   "add": [],
+   "adjust": [
+    {
+     "rule": "sentence-length",
+     "set": {
+      "max_words": 30,
+      "max": null,
+      "any_of": null,
+      "allow_in": null,
+      "severity": null,
+      "off": false
+     },
+     "reason": "Legal text.",
+     "approved_by": "Kim",
+     "until": null
+    }
+   ]
+  }
+ ],
+ "locations": [
+  {
+   "id": "koeln-sued",
+   "name": "Köln-Süd",
+   "region": "all",
+   "lang": "de",
+   "channels": [],
+   "legal_name": "Muster GmbH",
+   "street": "Musterweg 3a",
+   "postcode": "50678",
+   "city": "Köln",
+   "phones": [
+    "0221 5550100"
+   ],
+   "emails": [
+    "sued@mueller.example"
+   ],
+   "former_names": [],
+   "pages": []
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "region": "all",
+   "lang": "en",
+   "channels": [],
+   "legal_name": "",
+   "street": "",
+   "postcode": "SW1A 1AA",
+   "city": "",
+   "phones": [
+    "+44 20 7946 0000"
+   ],
+   "emails": [],
+   "former_names": [],
+   "pages": []
+  },
+  {
+   "id": "bonn",
+   "name": "Bonn",
+   "region": "all",
+   "lang": "de",
+   "channels": [],
+   "legal_name": "",
+   "street": "",
+   "postcode": "",
+   "city": "",
+   "phones": [],
+   "emails": [],
+   "former_names": [],
+   "pages": []
+  }
+ ],
+ "texts": [
+  {
+   "id": "t1",
+   "location": "koeln-sued",
+   "channel": "social",
+   "date": "2026-11-10",
+   "url": "",
+   "lang": "de",
+   "text": "Gratis Kaffee! Und ein einzigartiges Stück Kuchen 🔥 für dich!! Ruf an: 0221 5550199",
+   "added": "2026-11-20"
+  },
+  {
+   "id": "t2",
+   "location": "koeln-sued",
+   "channel": "imprint",
+   "date": "2026-11-10",
+   "url": "",
+   "lang": "de",
+   "text": "Muster GmbH, Musterweg 3a, 50678 Köln, sued@mueller.example",
+   "added": "2026-11-20"
+  },
+  {
+   "id": "t3",
+   "location": "koeln-sued",
+   "channel": "offer",
+   "date": "2026-11-20",
+   "url": "",
+   "lang": "de",
+   "text": "Winterkaffee für 4,90 € bei müller & töchter.",
+   "added": "2026-11-20"
+  },
+  {
+   "id": "t4",
+   "location": "koeln-sued",
+   "channel": "offer",
+   "date": "2026-11-12",
+   "url": "",
+   "lang": "de",
+   "text": "Winterkaffee für 5,90 €. Der gratis Parkplatz ist hinten. 10 % Rabatt auf alles.",
+   "added": "2026-11-20"
+  },
+  {
+   "id": "t5",
+   "location": "london",
+   "channel": "social",
+   "date": "2026-11-12",
+   "url": "",
+   "lang": "en",
+   "text": "Winterkaffee is here. Call 020 7946 0000 or +44 20 7946 0001. Coffee 3 €, Kaffee 3 €.",
+   "added": "2026-11-20"
+  },
+  {
+   "id": "t6",
+   "location": "bonn",
+   "channel": "website",
+   "date": "2026-11-12",
+   "url": "",
+   "lang": "de",
+   "text": "Wir haben am Sonntag und am Montag für alle Gäste aus der Stadt und dem Umland geöffnet.",
+   "added": "2026-11-20"
+  },
+  {
+   "id": "t7",
+   "location": "koeln-sued",
+   "channel": "website",
+   "date": "2026-11-12",
+   "url": "",
+   "lang": "de",
+   "text": "Wir haben am Sonntag und am Montag für alle Gäste aus der Stadt und dem Umland geöffnet. Die koeln süd ist nah. Köln Süd auch.",
+   "added": "2026-11-20"
+  }
+ ],
+ "decisions": {},
+ "tone": {}
+}

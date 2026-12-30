@@ -9,12 +9,30 @@ from pathlib import Path
 from typing import Annotated, Literal
 
 import yaml
-from pydantic import BaseModel, ConfigDict, Field, ValidationError, model_validator
+from pydantic import AfterValidator, BaseModel, ConfigDict, Field, ValidationError, model_validator
 
 Lang = Literal["de", "en"]
 Severity = Literal["error", "warning", "info"]
 Slug = Annotated[str, Field(pattern=r"^[a-z0-9]+(-[a-z0-9]+)*$")]
 NonEmpty = Annotated[str, Field(min_length=1)]
+
+
+def _not_only_wildcards(value: str) -> str:
+    # "*" or a space alone would match nothing, at every position of the text.
+    if not value.replace("*", "").strip():
+        raise ValueError("needs at least one character besides * and spaces")
+    return value
+
+
+def _has_letter(value: str) -> str:
+    if not any(c.isalnum() for c in value):
+        raise ValueError("needs at least one letter or digit")
+    return value
+
+
+# Words from a rule file end up in a pattern. They are escaped, and their length is limited.
+Phrase = Annotated[str, Field(min_length=1, max_length=500), AfterValidator(_not_only_wildcards)]
+ProperName = Annotated[str, Field(min_length=1, max_length=200), AfterValidator(_has_letter)]
 
 
 class RuleFileError(Exception):
@@ -51,27 +69,27 @@ class RuleBase(Strict):
 class BannedTerm(Strict):
     """A trailing * also matches endings: "revolutionär*" matches "revolutionäre"."""
 
-    term: NonEmpty
+    term: Phrase
     use: str | None = None
 
 
 class BannedTerms(RuleBase):
     type: Literal["banned_terms"]
     terms: list[BannedTerm] = Field(min_length=1)
-    allow_in: list[NonEmpty] = []
+    allow_in: list[Phrase] = []
 
 
 class RequiredText(RuleBase):
     """If one of `when` appears, one of `any_of` must appear somewhere in the text."""
 
     type: Literal["required_text"]
-    when: list[NonEmpty] = Field(min_length=1)
-    any_of: list[NonEmpty] = Field(min_length=1)
+    when: list[Phrase] = Field(min_length=1)
+    any_of: list[Phrase] = Field(min_length=1)
 
 
 class Naming(RuleBase):
     type: Literal["naming"]
-    names: list[NonEmpty] = Field(min_length=1)
+    names: list[ProperName] = Field(min_length=1)
 
 
 class SentenceLength(RuleBase):
@@ -111,7 +129,7 @@ class Brand(Strict):
     version: str = Field(pattern=r"^\d+\.\d+\.\d+$")
     about: str = ""
     protected_names: list[NonEmpty] = []
-    rules: list[Rule] = Field(min_length=1)
+    rules: list[Rule] = []
 
     @model_validator(mode="after")
     def _unique_ids(self) -> Brand:
@@ -145,12 +163,15 @@ class Brand(Strict):
 
 def parse_brand(raw: str, origin: str = "rule file") -> Brand:
     try:
-        return Brand.model_validate(yaml.safe_load(raw))
+        brand = Brand.model_validate(yaml.safe_load(raw))
     except yaml.YAMLError as e:
         raise RuleFileError(f"{origin} is not valid YAML: {e}") from e
     except ValidationError as e:
         lines = [f"  {'.'.join(map(str, err['loc']))}: {err['msg']}" for err in e.errors()]
         raise RuleFileError(f"{origin} has problems:\n" + "\n".join(lines)) from e
+    if not brand.rules:
+        raise RuleFileError(f"{origin} has no rules.")
+    return brand
 
 
 def load_brand(path: Path) -> Brand:

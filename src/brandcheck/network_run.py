@@ -314,9 +314,14 @@ def overview(
 # --- Files -----------------------------------------------------------------------------------
 
 
+def saved_in(source: Path) -> Path:
+    """Runs and decisions live in the network's folder, or next to a single file, named like it."""
+    return source if source.is_dir() else source.with_suffix("")
+
+
 def save_run(run: Run, folder: Path) -> Path:
     target = folder / "runs" / f"{run.period_to.isoformat()}.json"
-    target.parent.mkdir(exist_ok=True)
+    target.parent.mkdir(parents=True, exist_ok=True)
     body = run.model_dump_json(indent=1, exclude_defaults=True)
     target.write_text(body + "\n", encoding="utf-8")
     return target

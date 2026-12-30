@@ -14,7 +14,7 @@ from .franchise import match_item
 from .llm import LiveModel, Model, Settings
 from .matcher import detect_language
 from .network import Network, load_network
-from .network_run import Case, LocationView, Overview, load_runs, overview
+from .network_run import Case, LocationView, Overview, load_runs, overview, saved_in
 from .rules import Brand, Lang, RuleFileError, bundled_brands, load_brand
 
 MAX_TEXT = 20_000
@@ -61,11 +61,11 @@ class NetworkService:
         return cls(Path(folder)) if folder else None
 
     def overview(self, today: date) -> Overview:
-        runs = load_runs(self.folder)
+        runs = load_runs(saved_in(self.folder))
         if not runs:
             raise RuleFileError("There is no saved run. Start with: brandcheck network check")
         earlier = runs[-2] if len(runs) > 1 else None
-        log = CaseLog(self.folder / "cases.jsonl")
+        log = CaseLog(saved_in(self.folder) / "cases.jsonl")
         return overview(self.network, runs[-1], earlier, log, today)
 
     def location(self, location_id: str, today: date) -> LocationView:
@@ -85,7 +85,7 @@ class NetworkService:
             raise KeyError(f"This location has no finding '{event.case}'.")
 
         check_action(find().status, event)
-        CaseLog(self.folder / "cases.jsonl").add([event])
+        CaseLog(saved_in(self.folder) / "cases.jsonl").add([event])
         return find()
 
     def check_draft(self, text: str, location_id: str, channel: str, on: date) -> list[Finding]:

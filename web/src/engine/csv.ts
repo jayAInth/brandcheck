@@ -1,25 +1,23 @@
-/** Reads a content file in the browser. Same columns and messages as content.py. */
-import { detectLanguage } from "./matcher";
-import type { Item } from "./network";
-
-export interface RowProblem {
-  row: number;
-  problem: string;
-}
-
-const REQUIRED = ["location", "channel", "date", "text"];
-const MAX_ROWS = 5_000;
-const MAX_TEXT = 20_000;
+/** Reads tables from a CSV file or pasted from a spreadsheet. */
 
 /** Quoted fields may contain the delimiter, line breaks and doubled quotes. */
-export function parseCsv(raw: string): string[][] {
+export function parseTable(raw: string): string[][] {
   const text = raw.replace(/^\uFEFF/, "");
   const header = text.split("\n", 1)[0]!;
-  const delimiter = header.split(";").length > header.split(",").length ? ";" : ",";
+  // Spreadsheets paste tabs. Excel writes semicolons where the comma is the decimal sign.
+  const delimiter = ["\t", ";", ","].reduce((best, d) =>
+    header.split(d).length > header.split(best).length ? d : best,
+  );
   const rows: string[][] = [];
   let row: string[] = [];
   let field = "";
   let quoted = false;
+  const endRow = () => {
+    row.push(field);
+    if (row.some((c) => c.trim())) rows.push(row);
+    row = [];
+    field = "";
+  };
   for (let i = 0; i < text.length; i++) {
     const c = text[i]!;
     if (quoted) {
@@ -32,18 +30,33 @@ export function parseCsv(raw: string): string[][] {
       field = "";
     } else if (c === "\n" || c === "\r") {
       if (c === "\r" && text[i + 1] === "\n") i++;
-      row.push(field);
-      if (row.some(Boolean)) rows.push(row);
-      row = [];
-      field = "";
+      endRow();
     } else field += c;
   }
-  row.push(field);
-  if (row.some(Boolean)) rows.push(row);
+  endRow();
   return rows;
 }
 
-function toDay(value: string): string | null {
+/** Excel on Windows still writes files that are not UTF-8. German umlauts would be lost. */
+export function decode(bytes: ArrayBuffer): string {
+  try {
+    return new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+  } catch {
+    return new TextDecoder("windows-1252").decode(bytes);
+  }
+}
+
+const cell = (value: string) => {
+  // A cell that starts like a formula would be run by a spreadsheet.
+  const safe = /^[=+\-@\t\r]/.test(value) ? `'${value}` : value;
+  return /[",;\n\r]/.test(safe) ? `"${safe.replaceAll('"', '""')}"` : safe;
+};
+
+/** German Excel expects semicolons. The mark at the start tells Excel that it is UTF-8. */
+export const toCsv = (rows: string[][], separator: "," | ";") =>
+  "\uFEFF" + rows.map((r) => r.map(cell).join(separator)).join("\r\n") + "\r\n";
+
+export function toDay(value: string): string | null {
   const german = /^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(value);
   const day = german
     ? `${german[3]}-${german[2]!.padStart(2, "0")}-${german[1]!.padStart(2, "0")}`
@@ -52,46 +65,4 @@ function toDay(value: string): string | null {
   // "2026-02-31" would silently become March.
   const real = !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === day;
   return real ? day : null;
-}
-
-export function readContent(
-  raw: string,
-  channels: string[],
-): { items: Item[]; problems: RowProblem[] } {
-  const [header = [], ...rows] = parseCsv(raw);
-  const names = header.map((h) => h.trim());
-  const missing = REQUIRED.filter((c) => !names.includes(c));
-  if (missing.length) throw new Error(`These columns are missing: ${missing.join(", ")}.`);
-  if (rows.length > MAX_ROWS) {
-    throw new Error(`The file has ${rows.length} rows. This page reads up to ${MAX_ROWS}.`);
-  }
-  const items: Item[] = [];
-  const problems: RowProblem[] = [];
-  const seen = new Set<string>();
-  rows.forEach((cells, i) => {
-    const row = i + 2;
-    const get = (name: string) => (cells[names.indexOf(name)] ?? "").trim();
-    const refuse = (problem: string) => problems.push({ row, problem });
-    const empty = REQUIRED.filter((c) => !get(c));
-    if (empty.length) return refuse(`empty: ${empty.join(", ")}`);
-    if (!channels.includes(get("channel"))) return refuse(`unknown channel ${get("channel")}`);
-    if (get("text").length > MAX_TEXT) return refuse(`longer than ${MAX_TEXT} characters`);
-    const date = toDay(get("date"));
-    if (!date) return refuse(`not a date: ${get("date")}`);
-    const lang = get("lang").toLowerCase();
-    if (lang && lang !== "de" && lang !== "en") return refuse(`unsupported language ${lang}`);
-    const id = get("id") || `row-${row}`;
-    if (seen.has(id)) return refuse(`the id ${id} was already used`);
-    seen.add(id);
-    items.push({
-      id,
-      location: get("location"),
-      channel: get("channel"),
-      date,
-      url: get("url"),
-      lang: lang === "de" || lang === "en" ? lang : detectLanguage(get("text")),
-      text: get("text"),
-    });
-  });
-  return { items, problems };
 }

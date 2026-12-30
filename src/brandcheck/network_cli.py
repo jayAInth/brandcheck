@@ -25,16 +25,20 @@ from .network_run import (
     period_of,
     record_new_cases,
     save_run,
+    saved_in,
 )
 from .rules import RuleFileError, data_dir
 
 app = typer.Typer(
     no_args_is_help=True,
-    help="Check what many locations publish. FOLDER holds network.yml; runs and decisions are "
-    "saved next to it.",
+    help="Check what many locations publish. SOURCE is a folder with network.yml, or a set-up "
+    "file saved on the website. Runs and decisions are saved next to it.",
 )
 
-Folder = Annotated[Path, typer.Argument(help="Folder with network.yml.")]
+Folder = Annotated[
+    Path,
+    typer.Argument(metavar="SOURCE", help="Folder with network.yml, or one set-up file."),
+]
 Today = Annotated[
     datetime | None, typer.Option(formats=["%Y-%m-%d"], help="Default: the current day.")
 ]
@@ -69,8 +73,9 @@ def _day(value: datetime | None) -> date:
 
 def _load(folder: Path, today: date) -> tuple[Network, Overview, CaseLog]:
     network = _network(folder)
+    saved = saved_in(folder)
     try:
-        runs, log = load_runs(folder), CaseLog(folder / "cases.jsonl")
+        runs, log = load_runs(saved), CaseLog(saved / "cases.jsonl")
     except RuleFileError as e:
         raise fail(str(e)) from e
     if not runs:
@@ -157,7 +162,10 @@ def _run(
 @app.command()
 def check(
     folder: Folder,
-    content: Annotated[list[Path], typer.Option("--content", "-c", help="CSV or JSONL file.")],
+    content: Annotated[
+        list[Path] | None,
+        typer.Option("--content", "-c", help="CSV or JSONL file. Default: texts in the set-up."),
+    ] = None,
     start: Annotated[datetime | None, typer.Option("--from", formats=["%Y-%m-%d"])] = None,
     end: Annotated[datetime | None, typer.Option("--to", formats=["%Y-%m-%d"])] = None,
     judge: Annotated[bool, typer.Option("--judge", help="Also check tone with a model.")] = False,
@@ -166,11 +174,13 @@ def check(
 ) -> None:
     """Check one period, save the run and compare it with the one before."""
     network = _network(folder)
+    if not content and folder.suffix != ".json":
+        raise fail("Say which texts to check, for example: --content november.csv")
     model = live_model(required=True) if judge else None
-    run = _run(network, content, start, end, model)
-    save_run(run, folder)
+    run = _run(network, content or [folder], start, end, model)
+    save_run(run, saved_in(folder))
     try:
-        record_new_cases(run, CaseLog(folder / "cases.jsonl"), _day(today))
+        record_new_cases(run, CaseLog(saved_in(folder) / "cases.jsonl"), _day(today))
     except RuleFileError as e:
         raise fail(str(e)) from e
     show(folder, None, today, format)

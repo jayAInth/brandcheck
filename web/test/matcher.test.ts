@@ -1,4 +1,3 @@
-// @vitest-environment node
 /** The same fixtures as tests/test_matcher.py, so both engines have to agree. */
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";

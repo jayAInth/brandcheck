@@ -285,7 +285,7 @@ def test_a_message_has_only_what_is_confirmed_and_open(scripted: Any) -> None:
     assert "Peinlich" not in draft()
     log.add([event("confirm", 0, case=place(view, "luebeck").cases[0].case)])
     text = draft()
-    assert "„Peinlich, oder?“ im Text vom 01.11.2026 (social)" in text
+    assert "„Peinlich, oder?“ im Text vom 01.11.2026 (Social Media)" in text
     assert "Antwort bis: 14.12.2026" in text
     assert "Viele unserer Kunden haben auch ein Auto" in text
     assert "widersprechen" in text

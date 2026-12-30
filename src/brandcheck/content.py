@@ -59,6 +59,15 @@ def _rows(raw: str, name: str) -> list[tuple[int, dict[str, Any] | None]]:
                     data = None
                 rows.append((number, data if isinstance(data, dict) else None))
         return rows
+    if name.endswith(".json"):  # the set-up file of the website carries its texts with it
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError as e:
+            raise RuleFileError(f"{name} is not valid JSON: {e}") from e
+        texts = data.get("texts") if isinstance(data, dict) else None
+        if not isinstance(texts, list) or not texts:
+            raise RuleFileError(f"{name} holds no texts. Give a file with --content.")
+        return [(n, t if isinstance(t, dict) else None) for n, t in enumerate(texts, 1)]
     header = raw.partition("\n")[0]
     # Excel writes semicolons where the comma is the decimal sign, as in Germany.
     delimiter = ";" if header.count(";") > header.count(",") else ","

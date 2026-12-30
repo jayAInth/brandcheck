@@ -24,7 +24,7 @@ jobs:
       - name: Website data is up to date
         run: |
           uv run python scripts/export_web.py
-          git diff --exit-code -- web/src/data web/public fixtures
+          git diff --exit-code -- web/src/data fixtures
       - name: The built package works on its own
         run: |
           uv build --wheel
@@ -46,8 +46,12 @@ jobs:
       - run: npm ci
       - run: npm run format:check
       - run: npm run lint
+      - run: npm run types
       - run: npm test
       - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: The main journeys, against a local stand-in for the AI service
+        run: npm run e2e
 
   action:
     runs-on: ubuntu-latest

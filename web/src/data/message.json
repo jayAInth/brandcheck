@@ -1,0 +1,113 @@
+{
+ "texts": {
+  "de": {
+   "subject": "Betreff: Bitte um Prüfung, {name}, {start} bis {end}",
+   "hello": "Hallo {name},",
+   "intro": "in euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden {items} Texte. Bitte schaut sie euch an.",
+   "nothing": "in den {items} geprüften Texten ist derzeit nichts offen. Vielen Dank.",
+   "whole": "Ganzer Text vom {day} ({channel})",
+   "words": "„{quote}“ im Text vom {day} ({channel})",
+   "rule": "{message}",
+   "why": "Grund: {why}",
+   "answer": "Antwort bis: {day}",
+   "fair": "Ihr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.",
+   "bye": "Viele Grüße\n[Name, Zentrale]"
+  },
+  "en": {
+   "subject": "Subject: Please review, {name}, {start} to {end}",
+   "hello": "Hello {name},",
+   "intro": "some passages in your texts do not match the brand rules. We checked {items} texts. Please have a look.",
+   "nothing": "nothing is open in the {items} texts we checked. Thank you.",
+   "whole": "Whole text of {day} ({channel})",
+   "words": "“{quote}” in the text of {day} ({channel})",
+   "rule": "{message}",
+   "why": "Reason: {why}",
+   "answer": "Please answer by {day}",
+   "fair": "You can accept each point, or dispute it and say why. The check is automatic and can be wrong.",
+   "bye": "Kind regards\n[Name, head office]"
+  }
+ },
+ "german": [
+  [
+   "^\"(.+)\" is on the list of words to avoid\\.$",
+   "„{1}“ soll nicht verwendet werden."
+  ],
+  [
+   "^Write \"(.+)\" instead of \"(.+)\"\\.$",
+   "Bitte „{1}“ statt „{2}“ schreiben."
+  ],
+  [
+   "^\"(.+)\" needs this note in the same text: \"(.+)\"$",
+   "Zu „{1}“ gehört im selben Text der Hinweis: „{2}“"
+  ],
+  [
+   "^The name is written \"(.+)\"\\.$",
+   "Der Name wird „{1}“ geschrieben."
+  ],
+  [
+   "^(\\d+) words\\. The limit is (\\d+)\\.$",
+   "{1} Wörter in einem Satz. Höchstens {2}."
+  ],
+  [
+   "^This brand says \"(.+)\"\\.$",
+   "Diese Marke schreibt „{1}“."
+  ],
+  [
+   "^At most (\\d+) \"(.+)\" per text\\.$",
+   "Höchstens {1} „{2}“ pro Text."
+  ],
+  [
+   "^The offer \"(.+)\" is not released for this location\\.$",
+   "Das Angebot „{1}“ ist für diesen Standort nicht freigegeben."
+  ],
+  [
+   "^The offer \"(.+)\" ended on (\\S+)\\.$",
+   "Das Angebot „{1}“ endete am {2}."
+  ],
+  [
+   "^The offer \"(.+)\" starts on (\\S+)\\.$",
+   "Das Angebot „{1}“ beginnt am {2}."
+  ],
+  [
+   "^The offer list says (.+) for \"(.+)\", not (.+)\\.$",
+   "In der Angebotsliste steht {1} für „{2}“, nicht {3}."
+  ],
+  [
+   "^(.+) is not on the current offer list\\.$",
+   "{1} steht nicht in der aktuellen Angebotsliste."
+  ],
+  [
+   "^The location record says (.+)\\.$",
+   "Im Standortverzeichnis steht {1}."
+  ],
+  [
+   "^Missing: (.+)\\.$",
+   "Es fehlt: {1}."
+  ]
+ ],
+ "words": {
+  "legal name": "Firmenname",
+  "street": "Straße",
+  "postcode": "Postleitzahl",
+  "phone": "Telefonnummer",
+  "email": "E-Mail-Adresse"
+ },
+ "channels": {
+  "en": {
+   "website": "Website",
+   "social": "Social media",
+   "offer": "Offer or ad",
+   "newsletter": "Newsletter",
+   "imprint": "Imprint",
+   "other": "Other"
+  },
+  "de": {
+   "website": "Website",
+   "social": "Social Media",
+   "offer": "Angebot oder Anzeige",
+   "newsletter": "Newsletter",
+   "imprint": "Impressum",
+   "other": "Sonstiges"
+  }
+ }
+}

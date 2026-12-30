@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import json
 import random
-from datetime import date, timedelta
+from datetime import date
 from pathlib import Path
 from typing import Any
 
@@ -18,11 +18,14 @@ from brandcheck.checker import check
 from brandcheck.content import read_content
 from brandcheck.edits import suggest
 from brandcheck.franchise import match_item
+from brandcheck.importer import DraftRules
+from brandcheck.judge import RawBatchFindings
 from brandcheck.llm import NoRecording, RecordedModel
 from brandcheck.matcher import detect_language, match_rules
-from brandcheck.message import GERMAN, TEXTS, WORDS_DE, draft_message
+from brandcheck.message import CHANNELS, GERMAN, TEXTS, WORDS_DE, draft_message
 from brandcheck.network import Location, Network, load_network
 from brandcheck.network_run import check_network, overview, record_new_cases
+from brandcheck.prompts import PROMPTS
 from brandcheck.rules import bundled_brands, load_brand
 
 ROOT = Path(__file__).parents[1]
@@ -60,72 +63,51 @@ LOCAL_PIECES = [
 ]  # fmt: skip
 
 
-def effective_rules(network: Network, place: Location) -> list[dict[str, Any]]:
-    """What differs from the brand file for one location, for each stretch of time."""
-    ends = {a.until for c in network.changes if c.target.covers(place) for a in c.adjust if a.until}
-    base = {r.id: r.model_dump(mode="json") for r in network.brand.rules}
-    stretches = []
-    for end in [*sorted(ends), None]:
-        day = end or max([*ends, date(2000, 1, 1)]) + timedelta(days=1)
-        rules = [r.model_dump(mode="json") for r in network.brand_for(place, day).rules]
-        stretches.append(
-            {
-                "until": end.isoformat() if end else None,
-                "off": sorted(set(base) - {r["id"] for r in rules}),
-                "rules": [r for r in rules if base.get(r["id"]) != r],
-            }
-        )
-    return stretches
+def utf16(text: str, position: int) -> int:
+    """The browser counts UTF-16 units. They differ from Python's positions after an emoji."""
+    return len(text[:position].encode("utf-16-le")) // 2
 
 
 def export_network(recorded: RecordedModel) -> None:
     network = load_network(ROOT / "networks" / "wendelrad")
-    months = {}
-    runs = {}
+    texts: list[dict[str, Any]] = []
+    tone: list[dict[str, Any]] = []
     code_runs = {}
     for name, period in MONTHS.items():
         items, _ = read_content(
             ROOT / "networks" / "wendelrad" / "content" / f"{name}.csv", network
         )
-        runs[name] = check_network(network, items, period, model=recorded)
+        run = check_network(network, items, period, model=recorded)
         code_runs[name] = check_network(network, items, period)
-        months[name] = {
-            "from": period[0].isoformat(),
-            "to": period[1].isoformat(),
-            "items": [i.model_dump(mode="json") for i in items],
-            "model_findings": [
-                f.model_dump(mode="json", exclude={"case"})
-                for p in runs[name].locations
-                for f in p.findings
-                if f.rule_type == "judgement"
-            ],
-        }
-    judgement = runs["2026-11"].judgement
-    data = {
-        "id": network.id,
-        "name": network.name,
-        "brand": network.brand.model_dump(mode="json"),
-        "settings": network.settings.model_dump(mode="json"),
-        "channels": network.channels,
-        "shared_contacts": network.shared_contacts.model_dump(mode="json"),
-        "rules": [r.model_dump(mode="json") for r in network.rules],
-        "offers": [o.model_dump(mode="json") for o in network.offers],
-        "changes": [
-            {"target": str(c.target)}
-            | c.model_dump(mode="json", include={"adjust"}, exclude_none=True)
-            for c in network.changes
-        ],
-        "locations": [
-            p.model_dump(mode="json", exclude={"pages"})
-            | {"stretches": effective_rules(network, p)}
-            for p in network.locations
-        ],
-        "months": months,
-        "model": judgement.model,
-        "recorded_on": judgement.recorded_on,
-        "message": {"texts": TEXTS, "german": GERMAN, "words": WORDS_DE},
-    }
-    dump(DATA / "network.json", data)
+        texts += [i.model_dump(mode="json") | {"added": period[1].isoformat()} for i in items]
+        found = [f for p in run.locations for f in p.findings if f.rule_type == "judgement"]
+        for i in items:
+            if i.channel == "imprint":
+                continue  # the model never reads these
+            mine = [f.model_dump(mode="json", exclude={"case", "item", "fix"}) for f in found]
+            mine = [m for m, f in zip(mine, found, strict=True) if f.item == i.id]
+            for m in mine:
+                m["start"], m["end"] = utf16(i.text, m["start"]), utf16(i.text, m["end"])
+            tone.append({"item": i.id, "findings": mine})
+        judgement = run.judgement
+    # The same shape as a set-up file that a visitor saves on the website.
+    setup = network.model_dump(mode="json", by_alias=True)
+    setup |= {"texts": texts}
+    dump(
+        DATA / "example.json",
+        {
+            "setup": setup,
+            "tone": {
+                "model": judgement.model,
+                "recorded_on": judgement.recorded_on,
+                "items": tone,
+            },
+        },
+    )
+    dump(
+        DATA / "message.json",
+        {"texts": TEXTS, "german": GERMAN, "words": WORDS_DE, "channels": CHANNELS},
+    )
 
     # The browser has to come to the same findings, numbers and messages.
     rng = random.Random(5)  # noqa: S311 - test data, not a secret
@@ -229,9 +211,11 @@ def main() -> None:
         saved = (ROOT / "evals" / f"{source}.json").read_text("utf-8")
         dump(DATA / target, json.loads(saved))
     export_network(RecordedModel(ROOT / "evals" / "network_recordings.json"))
-    # The page offers the last month as a sample file.
-    sample = ROOT / "networks" / "wendelrad" / "content" / "2026-11.csv"
-    (ROOT / "web" / "public" / "sample.csv").write_bytes(sample.read_bytes())
+    schemas = {"find_batch": RawBatchFindings, "draft": DraftRules}
+    dump(
+        DATA / "prompts.json",
+        {"text": PROMPTS, "schemas": {k: v.model_json_schema() for k, v in schemas.items()}},
+    )
 
     # Every evaluation text plus random mixtures of awkward pieces, with what Python finds.
     rng = random.Random(7)  # noqa: S311 - test data, not a secret

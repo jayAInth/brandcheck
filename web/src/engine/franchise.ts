@@ -1,7 +1,7 @@
 /** Rules that need the location record or the offer list. Same logic as franchise.py. */
 import { matchRules, phrase, S, sentences, type Span, spans, term, W, WORDS } from "./matcher";
-import type { Location, Network, NetworkRule, Offer } from "./network";
-import type { Brand, Finding, Lang } from "./types";
+import { brandFor } from "./local";
+import type { Finding, Lang, Location, Network, NetworkRule, Offer } from "./types";
 
 const NUMBER = "\\d+(?:[.,]\\d+)*";
 const GAP = "[ \\u00a0\\u202f]?";
@@ -17,6 +17,7 @@ const PHONE = new RegExp(
   "gu",
 );
 const EMAIL = new RegExp(`${W}(?:${W}|[.+\\-])*@${W}(?:${W}|[.\\-])*${W}`, "gu");
+const POSTCODE = /^[0-9]{4,5}$/;
 const ONCE_PER_TEXT = new Set(["address", "character_limit"]);
 
 type Hit = [Span, string];
@@ -36,6 +37,15 @@ export function normalPhone(value: string): string {
   return digits.replace(/^0+/, "0");
 }
 
+/** Both normalised. "+44 20 7946 0000" and "020 7946 0000" are the same line. */
+export function samePhone(a: string, b: string): boolean {
+  const [short, long] = [a, b]
+    .map((n) => n.replace(/^0+/, ""))
+    .sort((x, y) => x.length - y.length) as [string, string];
+  const more = long.length - short.length;
+  return short === long || (short.length >= 7 && more >= 1 && more <= 3 && long.endsWith(short));
+}
+
 export function splitStreet(street: string): [string, string] {
   const at = street.lastIndexOf(" ");
   const number = street.slice(at + 1);
@@ -46,12 +56,8 @@ const has = (pattern: RegExp, text: string) => spans(pattern, text).length > 0;
 
 function notNow(offer: Offer, on: string, place: Location): string | null {
   const scope = offer.only_for;
-  // Nobody can say which region an unknown shop of a visitor's own file belongs to.
   const released =
-    !scope ||
-    place.unknown ||
-    scope.regions.includes(place.region) ||
-    scope.locations.includes(place.id);
+    !scope || scope.regions.includes(place.region) || scope.locations.includes(place.id);
   if (!released) return `The offer "${offer.name}" is not released for this location.`;
   if (offer.valid_to && on > offer.valid_to) {
     return `The offer "${offer.name}" ended on ${offer.valid_to}.`;
@@ -119,19 +125,26 @@ function offerHits(
   return hits;
 }
 
+/** Compares with what the record says. An empty field in the record says nothing. */
 function contactHits(text: string, place: Location, network: Network): Hit[] {
   const hits: Hit[] = [];
   const says = (value: string) => `The location record says ${value}.`;
-  const phones = new Set([...place.phones, ...network.shared_contacts.phones].map(normalPhone));
-  for (const span of spans(PHONE, text)) {
-    const number = normalPhone(text.slice(...span));
-    if (number.length >= 7 && !phones.has(number)) hits.push([span, says(place.phones[0]!)]);
+  const [phone] = place.phones;
+  const [email] = place.emails;
+  if (phone !== undefined) {
+    const known = [...place.phones, ...network.shared_contacts.phones].map(normalPhone);
+    for (const span of spans(PHONE, text)) {
+      const number = normalPhone(text.slice(...span));
+      if (number.length >= 7 && !known.some((k) => samePhone(number, k))) {
+        hits.push([span, says(phone)]);
+      }
+    }
   }
-  const emails = new Set(
-    [...place.emails, ...network.shared_contacts.emails].map((e) => e.toLowerCase()),
-  );
-  for (const span of spans(EMAIL, text)) {
-    if (!emails.has(text.slice(...span).toLowerCase())) hits.push([span, says(place.emails[0]!)]);
+  if (email !== undefined) {
+    const known = [...place.emails, ...network.shared_contacts.emails].map((e) => e.toLowerCase());
+    for (const span of spans(EMAIL, text)) {
+      if (!known.includes(text.slice(...span).toLowerCase())) hits.push([span, says(email)]);
+    }
   }
   const each = (pattern: string, wrong: (group: string) => boolean, right: string) => {
     for (const m of text.matchAll(new RegExp(pattern, "giu"))) {
@@ -146,35 +159,32 @@ function contactHits(text: string, place: Location, network: Network): Hit[] {
       place.street,
     );
   }
-  each(
-    `(?<!${W})(\\d{4,5})${S}+${phrase(place.city)}(?!${W})`,
-    (found) => found !== place.postcode,
-    `${place.postcode} ${place.city}`,
-  );
+  if (place.city.trim() && POSTCODE.test(place.postcode)) {
+    each(
+      `(?<!${W})(\\d{4,5})${S}+${phrase(place.city)}(?!${W})`,
+      (found) => found !== place.postcode,
+      `${place.postcode} ${place.city}`,
+    );
+  }
   return hits;
 }
 
 function detailHits(details: string[], text: string, place: Location): Hit[] {
+  const [street] = splitStreet(place.street);
+  const numeric = !place.postcode || POSTCODE.test(place.postcode);
   const there: Record<string, boolean> = {
-    legal_name: has(term(place.legal_name), text),
-    street: has(term(splitStreet(place.street)[0]), text),
-    postcode: has(new RegExp(`(?<!${W})\\d{4,5}(?!${W})`, "gu"), text),
+    // Without an entry in the record there is nothing to look for.
+    legal_name: !place.legal_name || has(term(place.legal_name), text),
+    street: !street || has(term(street), text),
+    postcode: has(
+      numeric ? new RegExp(`(?<!${W})\\d{4,5}(?!${W})`, "gu") : term(place.postcode),
+      text,
+    ),
     phone: has(PHONE, text),
     email: has(EMAIL, text),
   };
   const missing = details.filter((d) => !there[d]).map((d) => d.replace("_", " "));
   return missing.length ? [[[0, 0], `Missing: ${missing.join(", ")}.`]] : [];
-}
-
-/** The brand rules that apply to one location on one day. */
-export function brandFor(place: Location, on: string, network: Network): Brand {
-  const stretch = place.stretches.find((s) => s.until === null || on <= s.until)!;
-  const changed = new Map(stretch.rules.map((r) => [r.id, r]));
-  const base = network.brand.rules
-    .filter((r) => !stretch.off.includes(r.id))
-    .map((r) => changed.get(r.id) ?? r);
-  const known = new Set(network.brand.rules.map((r) => r.id));
-  return { ...network.brand, rules: [...base, ...stretch.rules.filter((r) => !known.has(r.id))] };
 }
 
 export function matchItem(
@@ -206,8 +216,6 @@ export function matchItem(
     if (rule.channels && !rule.channels.includes(channel)) continue;
     let hits: Hit[] = [];
     if (rule.type === "offers") hits = offerHits(rule, text, lang, on, place, network);
-    else if (place.unknown)
-      continue; // there is no record to compare with
     else if (rule.type === "contact") hits = contactHits(text, place, network);
     else if (rule.type === "required_details") hits = detailHits(rule.details, text, place);
     for (const [[start, end], message] of hits) {

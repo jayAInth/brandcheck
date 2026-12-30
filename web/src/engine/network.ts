@@ -1,82 +1,6 @@
-/** Runs, decisions and numbers of a network. Same logic as network_run.py and cases.py. */
+/** Findings, decisions and numbers of a network. Same logic as network_run.py and cases.py. */
 import { countWords, matchItem } from "./franchise";
-import type { Brand, DeterministicRule, Finding, JudgementRule, Lang, Severity } from "./types";
-
-export interface Location {
-  id: string;
-  name: string;
-  region: string;
-  lang: Lang;
-  channels: string[];
-  legal_name: string;
-  street: string;
-  postcode: string;
-  city: string;
-  phones: string[];
-  emails: string[];
-  stretches: {
-    until: string | null;
-    off: string[];
-    rules: (DeterministicRule | JudgementRule)[];
-  }[];
-  /** From a visitor's own file: there is no record, so contact details cannot be checked. */
-  unknown?: boolean;
-}
-
-export interface Offer {
-  id: string;
-  name: string;
-  terms: string[];
-  prices: number[];
-  discounts: number[];
-  valid_from: string;
-  valid_to: string | null;
-  only_for: { regions: string[]; locations: string[] } | null;
-}
-
-export type NetworkRule = {
-  id: string;
-  severity: Severity;
-  why: string;
-  why_de: string | null;
-  channels: string[] | null;
-} & (
-  | { type: "offers"; price_words: string[]; discount_words: string[] }
-  | { type: "contact" }
-  | { type: "location_name" }
-  | { type: "required_details"; details: string[] }
-);
-
-export interface StatusRule {
-  min_items: number;
-  min_words: number;
-  frequent_above: number;
-}
-
-export interface Network {
-  name: string;
-  brand: Brand;
-  settings: { answer_within_days: Record<Severity, number>; status: StatusRule };
-  channels: string[];
-  shared_contacts: { phones: string[]; emails: string[] };
-  rules: NetworkRule[];
-  offers: Offer[];
-  message: {
-    texts: Record<Lang, Record<string, string>>;
-    german: [string, string][];
-    words: Record<string, string>;
-  };
-}
-
-export interface Item {
-  id: string;
-  location: string;
-  channel: string;
-  date: string;
-  url: string;
-  lang: Lang;
-  text: string;
-}
+import type { Finding, Item, Location, Network, StatusRule } from "./types";
 
 export type State = "open" | "accepted" | "disputed" | "fixed" | "waived" | "withdrawn";
 export type Action =
@@ -287,11 +211,11 @@ export function viewLocation(
 ): LocationView {
   const read = ({ period, checked }: Round) => {
     const items = period.items.filter((i) => i.location === place.id);
-    const ids = new Set(items.map((i) => i.id));
+    const added = new Map(items.map((i) => [i.id, i.added]));
     const cases = checked
-      .filter((f) => ids.has(f.item))
+      .filter((f) => added.has(f.item))
       .map((f): Case => {
-        const found: CaseEvent = { on: period.to, action: "found", by: "brandcheck" };
+        const found: CaseEvent = { on: added.get(f.item)!, action: "found", by: "brandcheck" };
         const days = network.settings.answer_within_days[f.severity];
         const history = [found, ...(events[f.key] ?? [])];
         return { ...f, status: statusOf(history, f.rule_type === "judgement", days, today) };
@@ -330,74 +254,4 @@ export function viewLocation(
     toConfirm,
     cases: a.cases,
   };
-}
-
-// --- The draft of a message. Nothing is sent. ------------------------------------------------
-
-const fill = (template: string, values: Record<string, string>) =>
-  template.replace(/\{(\w+)\}/g, (_, name: string) => values[name] ?? "");
-
-function inGerman(message: string, network: Network): string {
-  const amount = /^(.+ is not on the current offer list\.) (.+)$/.exec(message);
-  if (amount) return `${inGerman(amount[1]!, network)} ${inGerman(amount[2]!, network)}`;
-  for (const [pattern, german] of network.message.german) {
-    const found = new RegExp(pattern, "s").exec(message);
-    if (!found) continue;
-    let values = found.slice(1);
-    if (pattern.startsWith("^Missing")) {
-      values = [
-        values[0]!
-          .split(", ")
-          .map((w) => network.message.words[w]!)
-          .join(", "),
-      ];
-    }
-    values = values.map((v) => v.replace(/^(\d{4})-(\d\d)-(\d\d)$/, "$3.$2.$1"));
-    return fill(german, Object.fromEntries(values.map((v, i) => [String(i + 1), v])));
-  }
-  return message;
-}
-
-export function reasonFor(ruleId: string, place: Location, network: Network, lang: Lang): string {
-  const all = [
-    ...place.stretches.flatMap((s) => s.rules),
-    ...network.brand.rules,
-    ...network.rules,
-  ];
-  const rule = all.find((r) => r.id === ruleId);
-  return (lang === "de" ? rule?.why_de : null) || rule?.why || "";
-}
-
-export function draftMessage(
-  view: LocationView,
-  period: Period,
-  network: Network,
-  lang: Lang,
-): string {
-  const t = network.message.texts[lang];
-  const day = (d: string) => (lang === "de" ? d.split("-").reverse().join(".") : d);
-  const base = {
-    name: view.place.name,
-    start: day(period.from),
-    end: day(period.to),
-    items: String(view.items.length),
-  };
-  const points = view.cases.filter(
-    (c) => !c.status.needsConfirmation && ["open", "accepted"].includes(c.status.state),
-  );
-  const lines = [fill(t.subject!, base), "", fill(t.hello!, base), ""];
-  if (!points.length) return [...lines, fill(t.nothing!, base), "", t.bye].join("\n") + "\n";
-  lines.push(fill(t.intro!, base), "");
-  points.forEach((c, i) => {
-    const item = view.items.find((x) => x.id === c.item)!;
-    const where = { quote: c.quote, day: day(item.date), channel: item.channel };
-    lines.push(`${i + 1}. ${fill((c.quote ? t.words : t.whole)!, where)}`);
-    if (item.url) lines.push(`   ${item.url}`);
-    const message = lang === "de" ? inGerman(c.message, network) : c.message;
-    lines.push(`   ${fill(t.rule!, { rule: c.rule_id, message })}`);
-    lines.push(`   ${fill(t.why!, { why: reasonFor(c.rule_id, view.place, network, lang) })}`);
-    if (c.status.answerBy) lines.push(`   ${fill(t.answer!, { day: day(c.status.answerBy) })}`);
-    lines.push("");
-  });
-  return [...lines, t.fair, "", t.bye].join("\n") + "\n";
 }

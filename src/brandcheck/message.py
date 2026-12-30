@@ -20,7 +20,7 @@ TEXTS = {
         "nothing": "in den {items} geprüften Texten ist derzeit nichts offen. Vielen Dank.",
         "whole": "Ganzer Text vom {day} ({channel})",
         "words": "„{quote}“ im Text vom {day} ({channel})",
-        "rule": "Regel: {rule}. {message}",
+        "rule": "{message}",
         "why": "Grund: {why}",
         "answer": "Antwort bis: {day}",
         "fair": "Ihr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. "
@@ -35,7 +35,7 @@ TEXTS = {
         "nothing": "nothing is open in the {items} texts we checked. Thank you.",
         "whole": "Whole text of {day} ({channel})",
         "words": "“{quote}” in the text of {day} ({channel})",
-        "rule": "Rule: {rule}. {message}",
+        "rule": "{message}",
         "why": "Reason: {why}",
         "answer": "Please answer by {day}",
         "fair": "You can accept each point, or dispute it and say why. "
@@ -73,6 +73,24 @@ GERMAN: list[tuple[str, str]] = [
     (r"^The location record says (.+)\.$", "Im Standortverzeichnis steht {1}."),
     (r"^Missing: (.+)\.$", "Es fehlt: {1}."),
 ]
+CHANNELS: dict[str, dict[str, str]] = {
+    "en": {
+        "website": "Website",
+        "social": "Social media",
+        "offer": "Offer or ad",
+        "newsletter": "Newsletter",
+        "imprint": "Imprint",
+        "other": "Other",
+    },
+    "de": {
+        "website": "Website",
+        "social": "Social Media",
+        "offer": "Angebot oder Anzeige",
+        "newsletter": "Newsletter",
+        "imprint": "Impressum",
+        "other": "Sonstiges",
+    },
+}
 WORDS_DE = {
     "legal name": "Firmenname",
     "street": "Straße",
@@ -136,12 +154,16 @@ def _point(n: int, case: Case, view: LocationView, why: str, lang: Lang) -> list
     t = TEXTS[lang]
     item = next(i for i in view.items if i.id == case.item)
     where = t["words"] if case.quote else t["whole"]
-    values = {"quote": case.quote, "day": _day(item.date, lang), "channel": item.channel}
+    values = {
+        "quote": case.quote,
+        "day": _day(item.date, lang),
+        "channel": CHANNELS[lang].get(item.channel, item.channel),
+    }
     lines = [f"{n}. " + where.format(**values)]
     if item.url:
         lines.append(f"   {item.url}")
     message = in_german(case.message) if lang == "de" else case.message
-    lines.append("   " + t["rule"].format(rule=case.rule_id, message=message))
+    lines.append("   " + t["rule"].format(message=message))
     lines.append("   " + t["why"].format(why=why))
     if case.status.answer_by:
         lines.append("   " + t["answer"].format(day=_day(case.status.answer_by, lang)))

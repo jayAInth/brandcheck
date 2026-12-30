@@ -1,0 +1,105 @@
+{
+ "t1": [
+  [
+   "no-gratis",
+   "Gratis",
+   "Write \"ohne Aufpreis\" instead of \"Gratis\"."
+  ],
+  [
+   "no-gratis",
+   "einzigartiges",
+   "\"einzigartiges\" is on the list of words to avoid."
+  ],
+  [
+   "no-gratis",
+   "🔥",
+   "\"🔥\" is on the list of words to avoid."
+  ],
+  [
+   "say-sie",
+   "dich",
+   "This brand says \"Sie\"."
+  ],
+  [
+   "exclamation-marks",
+   "!!",
+   "At most 1 \"!\" per text."
+  ],
+  [
+   "contact",
+   "0221 5550199",
+   "The location record says 0221 5550100."
+  ]
+ ],
+ "t2": [
+  [
+   "required-details",
+   "",
+   "Missing: phone."
+  ]
+ ],
+ "t3": [
+  [
+   "offers",
+   "Winterkaffee",
+   "The offer \"Winterkaffee\" ended on 2026-11-15."
+  ],
+  [
+   "name-mueller-toechter",
+   "müller & töchter",
+   "The name is written \"Müller & Töchter\"."
+  ]
+ ],
+ "t4": [
+  [
+   "offers",
+   "5,90 €",
+   "The offer list says 4.90 for \"Winterkaffee\", not 5,90 €."
+  ],
+  [
+   "offers",
+   "10 %",
+   "10 % is not on the current offer list."
+  ],
+  [
+   "note-rabatt",
+   "Rabatt",
+   "\"Rabatt\" needs this note in the same text: \"Nicht mit anderen Aktionen kombinierbar.\""
+  ]
+ ],
+ "t5": [
+  [
+   "offers",
+   "Winterkaffee",
+   "The offer \"Winterkaffee\" is not released for this location."
+  ],
+  [
+   "contact",
+   "+44 20 7946 0001",
+   "The location record says +44 20 7946 0000."
+  ],
+  [
+   "offers",
+   "3 €",
+   "3 € is not on the current offer list."
+  ],
+  [
+   "offers",
+   "3 €",
+   "3 € is not on the current offer list."
+  ]
+ ],
+ "t6": [],
+ "t7": [
+  [
+   "sentence-length",
+   "Wir haben am Sonntag und am Montag für alle Gäste aus der Stadt und dem Umland geöffnet.",
+   "17 words. The limit is 12."
+  ],
+  [
+   "location-name",
+   "Köln Süd",
+   "The name is written \"Köln-Süd\"."
+  ]
+ ]
+}

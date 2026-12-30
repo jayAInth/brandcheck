@@ -1,0 +1,1 @@
+Brandcheck: a list of franchise locations grouped by result, with the open points of each one as labels

@@ -1,0 +1,179 @@
+:root {
+  color-scheme: light dark;
+  --ground: light-dark(#f5f5f6, #0b0b0c);
+  --panel: light-dark(#ffffff, #121214);
+  --raised: light-dark(#ffffff, #1b1b1f);
+  --soft: light-dark(#f7f7f8, #17171a);
+  --hover: light-dark(#f2f2f4, #1c1c20);
+  --chosen: light-dark(#e9e9ed, #25252a);
+  --line: light-dark(#e7e7ea, #232327);
+  --line-2: light-dark(#d6d6db, #34343a);
+  --edge: light-dark(#8c8c96, #6f6f7a);
+  --ink: light-dark(#18181b, #ededf0);
+  --ink-2: light-dark(#54545e, #b0b0ba);
+  --ink-3: light-dark(#61616c, #92929d);
+  --accent: light-dark(#1d1d21, #ececef);
+  --accent-2: light-dark(#3a3a41, #ffffff);
+  --on-accent: light-dark(#ffffff, #141416);
+  --brick: light-dark(#b8331f, #f08a74);
+  --brick-line: light-dark(#c9402b, #e0604a);
+  --brick-wash: light-dark(#fbe6e1, #431d16);
+  --amber: light-dark(#8a5700, #ebb95c);
+  --amber-line: light-dark(#d08a00, #d79b2e);
+  --amber-wash: light-dark(#fdf0d3, #3c2d0c);
+  --blue: light-dark(#2a5cbf, #8fb3f7);
+  --blue-line: light-dark(#4b7fe5, #6795ee);
+  --blue-wash: light-dark(#e6eefd, #18294a);
+  --green: light-dark(#1c7a3c, #6cc78b);
+  --shadow: 0 1px 2px light-dark(#0000000d, #0006), 0 8px 28px light-dark(#0000001f, #000a);
+  --side: 244px;
+  --r: 6px;
+  --head: 48px;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: var(--ground);
+}
+body {
+  margin: 0;
+  font-family: "Inter Variable", system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  letter-spacing: -0.003em;
+  color: var(--ink);
+  background: var(--ground);
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+h1,
+h2,
+h3 {
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.4;
+}
+p,
+li,
+q,
+ins,
+del {
+  overflow-wrap: anywhere;
+}
+b,
+strong {
+  font-weight: 550;
+}
+small {
+  font-size: 12px;
+}
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--edge);
+}
+a:hover {
+  text-decoration-color: currentColor;
+}
+.quiet {
+  color: var(--ink-3);
+}
+svg.lucide {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.75;
+  flex: none;
+}
+:focus {
+  outline: none;
+}
+:focus-visible {
+  outline: 2px solid var(--blue-line);
+  outline-offset: 1px;
+}
+main:focus-visible,
+h2:focus-visible,
+[tabindex="-1"]:focus-visible {
+  outline: none;
+}
+.skip {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 50;
+  padding: 8px 12px;
+  border-radius: var(--r);
+  color: var(--on-accent);
+  background: var(--accent);
+  transform: translateY(-60px);
+}
+.skip:focus {
+  transform: none;
+}
+p.error {
+  color: var(--brick);
+}
+.lead {
+  font-size: 15px;
+  color: var(--ink-2);
+}
+.status {
+  color: var(--ink-3);
+}
+.status.fix {
+  color: var(--panel);
+  fill: var(--brick-line);
+}
+.status.look {
+  color: var(--panel);
+  fill: var(--blue-line);
+}
+.status.clear {
+  color: var(--panel);
+  fill: var(--green);
+}
+svg.bars {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: currentColor;
+}
+.bars {
+  color: var(--ink-3);
+}
+.bars.error {
+  color: var(--brick);
+}
+.bars.none {
+  width: 16px;
+  text-align: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

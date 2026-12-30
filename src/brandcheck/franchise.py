@@ -34,6 +34,8 @@ DATE = r"\d\d[-/ ]\d\d[-/ ]\d{4}(?!\d)"  # 01-05-2026 also starts with a zero
 PHONE = re.compile(rf"(?<!{W})(?!{DATE})(?:\+|\(?0)[\d ()/\u00a0-]{{5,}}\d(?!{W})")
 EMAIL = re.compile(rf"{W}(?:{W}|[.+-])*@{W}(?:{W}|[.-])*{W}")
 
+POSTCODE = re.compile(r"[0-9]{4,5}")
+
 Hit = tuple[Span, str]
 ONCE_PER_TEXT = {"address", "character_limit"}
 
@@ -59,6 +61,14 @@ def normal_phone(value: str) -> str:
     elif digits.startswith("0049"):
         digits = "0" + digits[4:]
     return re.sub(r"^0+", "0", digits)
+
+
+def same_phone(a: str, b: str) -> bool:
+    """Both normalised. "+44 20 7946 0000" and "020 7946 0000" are the same line."""
+    short, long = sorted((a.lstrip("0"), b.lstrip("0")), key=len)
+    return short == long or (
+        len(short) >= 7 and 1 <= len(long) - len(short) <= 3 and long.endswith(short)
+    )
 
 
 class _Item:
@@ -124,35 +134,45 @@ class _Item:
             yield span, f"{quote} is not on the current offer list." + (f" {reason}" * bool(reason))
 
     def contact(self, _: ContactRule) -> Iterator[Hit]:
-        shared = self.network.shared_contacts
-        phones = {normal_phone(p) for p in [*self.place.phones, *shared.phones]}
-        for m in PHONE.finditer(self.text):
+        """Compares with what the record says. An empty field in the record says nothing."""
+        place, shared = self.place, self.network.shared_contacts
+        phones = {normal_phone(p) for p in [*place.phones, *shared.phones]}
+        for m in PHONE.finditer(self.text) if place.phones else ():
             number = normal_phone(m.group())
-            if len(number) >= 7 and number not in phones:
-                yield m.span(), f"The location record says {self.place.phones[0]}."
-        emails = {e.lower() for e in [*self.place.emails, *shared.emails]}
-        for m in EMAIL.finditer(self.text):
+            if len(number) >= 7 and not any(same_phone(number, p) for p in phones):
+                yield m.span(), f"The location record says {place.phones[0]}."
+        emails = {e.lower() for e in [*place.emails, *shared.emails]}
+        for m in EMAIL.finditer(self.text) if place.emails else ():
             if m.group().lower() not in emails:
-                yield m.span(), f"The location record says {self.place.emails[0]}."
-        street, number = split_street(self.place.street)
+                yield m.span(), f"The location record says {place.emails[0]}."
+        street, number = split_street(place.street)
         if number:
             pattern = re.compile(
                 rf"(?<!{W}){phrase_pattern(street)}{S}+(\d+{GAP}[a-z]?)(?!{W})", re.I
             )
             for m in pattern.finditer(self.text):
                 if re.sub("[ \u00a0\u202f]", "", m.group(1)).lower() != number:
-                    yield m.span(), f"The location record says {self.place.street}."
-        city = re.compile(rf"(?<!{W})(\d{{4,5}}){S}+{phrase_pattern(self.place.city)}(?!{W})", re.I)
-        for m in city.finditer(self.text):
-            if m.group(1) != self.place.postcode:
-                yield m.span(), f"The location record says {self.place.postcode} {self.place.city}."
+                    yield m.span(), f"The location record says {place.street}."
+        if place.city.strip() and POSTCODE.fullmatch(place.postcode):
+            city = re.compile(rf"(?<!{W})(\d{{4,5}}){S}+{phrase_pattern(place.city)}(?!{W})", re.I)
+            for m in city.finditer(self.text):
+                if m.group(1) != place.postcode:
+                    yield m.span(), f"The location record says {place.postcode} {place.city}."
 
     def details(self, rule: RequiredDetailsRule) -> Iterator[Hit]:
         """Only whether a detail is there. Whether it is right is the contact rule's job."""
+        place = self.place
+        street = split_street(place.street)[0]
+        numeric = not place.postcode or POSTCODE.fullmatch(place.postcode)
         there = {
-            "legal_name": term_pattern(self.place.legal_name).search(self.text),
-            "street": term_pattern(split_street(self.place.street)[0]).search(self.text),
-            "postcode": re.search(rf"(?<!{W})\d{{4,5}}(?!{W})", self.text),
+            # Without an entry in the record there is nothing to look for.
+            "legal_name": not place.legal_name or term_pattern(place.legal_name).search(self.text),
+            "street": not street or term_pattern(street).search(self.text),
+            "postcode": (
+                re.search(rf"(?<!{W})\d{{4,5}}(?!{W})", self.text)
+                if numeric
+                else term_pattern(place.postcode).search(self.text)
+            ),
             "phone": PHONE.search(self.text),
             "email": EMAIL.search(self.text),
         }

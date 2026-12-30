@@ -54,14 +54,41 @@ Rules drafted by a model from a guideline document are not enforced until a pers
 
 ## 8. Two implementations of the matching, one set of fixtures
 
-The website checks files without uploading them, so the matching exists in Python and in TypeScript. Both must pass the hand-written cases in `fixtures/rules.json`. TypeScript must also give the same findings, ranges, deadlines and messages as Python in `fixtures/parity.json` and `fixtures/network.json`, many of them random mixtures of awkward pieces.
+The website checks texts without uploading them, so the matching exists in Python and in TypeScript. Both must pass the hand-written cases in `fixtures/rules.json`. TypeScript must also give the same findings, ranges, deadlines and messages as Python in `fixtures/parity.json` and `fixtures/network.json`, many of them random mixtures of awkward pieces.
+
+People type their own words into the forms, and these end up in patterns. They are escaped, limited to 500 characters and need more than a star, because a star alone matches everywhere. A test feeds typical attack patterns and 20,000 repeated characters through every rule.
 
 Rejected: Python in the browser through WebAssembly, which is a download of several megabytes for a text field. Also rejected: free regular expressions as a rule type, because the two languages disagree on what they mean.
 
 Details that cost time: Python counts code points and the browser counts UTF-16 units, so positions differ after an emoji. German umlauts can arrive as two characters. CMS text contains invisible soft hyphens.
 
+## 9. The set-up stays in the browser, in the format of the command line
+
+A company will not type its price list into an unknown website that stores it. So rules, locations, texts and decisions live in the browser storage, and one file saves them. It has the fields of `network.yml` with the brand inside. A company can start on the site and move to the command line, its own computers and its own model without redoing anything. `fixtures/setups.json` holds files that both sides must accept or refuse, and `fixtures/site-setup.json` is made through the forms and must give the same findings in Python.
+
+The server does only what needs the key. It takes tone rules and texts, or a guide, and nothing else: unknown fields are refused, instructions and model are chosen on the server, and an answer without a quote from the text is thrown away. So it is not useful as a free chat. One batch of up to eight texts is one request. The visitor sees how many texts and requests it will be before starting, and can stop between them. Every batch that came back is kept.
+
+For tone, texts of several locations can share a request, unlike on the command line. The names of the locations are not in it, and one request per location would use up the daily limit with ten shops.
+
+Price: no work in teams, and a cleared browser is an empty set-up. The page offers the file for both.
+
+Rejected: accounts and a database. They would add personal data, passwords and a duty to protect them, for a tool that can do without.
+
+## 10. The interface is built like the tools people already know
+
+Earlier versions of the website read like a report with a form. The work itself is known from two kinds of software: going through a list of open points, and correcting a text. So lists, filters, side panels and a command menu follow issue trackers, and the check of one text follows writing assistants, with underlines and cards.
+
+The editor is a plain text field. The lines are drawn on an invisible copy of the text behind it, which wraps the same way. Typing, selecting and screen readers work as in any text field, and there is no editor library.
+
+Exact rules cost nothing, so they run with every key. A tone check costs a request, so it starts only with a button. Afterwards its remarks have to follow the edits: `follow` in `quick.ts` compares the text before and after a change and moves each remark with its words. If the words themselves changed, the remark goes, because its evidence is gone. A test makes 500 random edits and checks that no remark ever points at other words.
+
+What was not taken over is the score on top. The result says how many things there are to look at (see decision 1).
+
+Dialogs, menus and tooltips come from Radix, the command menu from cmdk. Focus, escape and screen reader names are easy to get wrong by hand. The styles are plain CSS with one set of variables for light and dark.
+
 ## What was left out on purpose
 
+- **A share or a trend as the headline of the website.** The overview sorts into groups and uses the alphabet inside them. The command line prints the share with its range from decision 5.
 - **Logins.** The API has none. A login built for a demo is worse than none, because somebody will trust it. Put your own access control in front, also for who may open which location. The code only guarantees that a location view contains nothing about other locations, and a test checks that.
 - **Social networks.** Their posts sit behind logins and terms of use. Export them and check the file.
 - **Images and shop visits.** Text only.

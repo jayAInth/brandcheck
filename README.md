@@ -2,30 +2,31 @@
 
 For head offices with many franchise locations that want to know whether each one follows the brand rules. It checks the texts a location publishes, points to the exact words and the rule, and says when there is too little to judge. People decide, not the tool. German and English.
 
-![Overview of twelve fictional locations with the share of texts that had a violation and its range](docs/screenshot.png)
+**Use it: [brandcheck.amplify.app](https://brandcheck.amplify.app).** No account, no download.
 
-## Quick start
+![The overview of the made-up example: locations grouped by result, with the open points by rule](docs/screens/desktop-result.png)
 
-You need [uv](https://docs.astral.sh/uv/getting-started/installation/). It fetches Python 3.12 if necessary.
+- **One text:** paste it and name a few rules. What breaks a rule is underlined while you type, with a card that explains it and puts in the correction.
+- **All locations:** set up rules, locations and texts in three steps, or take the made-up example. The overview groups locations by what they need and can be filtered by rule, result and month. For each location there are the marked words, your rule, a correction, a decision and a draft message in German or English. Ctrl or Cmd K finds everything. Report to print or as CSV.
+- **From a brand guide:** an AI service drafts rules. Each comes with the sentence it was taken from, and applies only after you accept it.
+
+Your set-up stays in your browser. Exact rules run there too. Only a tone check or a guide goes to an AI service, when you start it. Up to eight short texts are one request, with 10 free requests per day.
+
+## From the website to the command line
+
+"Save set-up as a file", in the menu at the top left, writes one JSON file with rules, locations, offers and texts. The command line reads it as it is. You need [uv](https://docs.astral.sh/uv/getting-started/installation/), which fetches Python 3.12 if necessary.
 
 ```bash
 git clone https://github.com/jayAInth/brandcheck.git
 cd brandcheck
 uv sync
-uv run brandcheck network demo
+uv run brandcheck network demo                               # made-up example, no key
+uv run brandcheck network check ~/Downloads/brandcheck-my-company.json
 ```
 
-This needs no key. It shows a fictional network with synthetic texts and saved model answers, and says so.
+## Check every month, on the command line
 
-The website does the same in the browser, without a server. It also opens your own CSV and checks it there (Node 24):
-
-```bash
-cd web && npm ci && npm run dev
-```
-
-## Check your own network
-
-1. Copy `networks/wendelrad/network.yml` and `brands/wendelrad.yml` and change them. The network file holds locations, offers with their dates, and local exceptions. The brand file holds the rules, each with a reason.
+1. Take the file from the website, or copy `networks/wendelrad/network.yml` and `brands/wendelrad.yml` and change them. The network file holds locations, offers with their dates, and local exceptions. Only a name is needed for each location. The brand file holds the rules, each with a reason.
 2. Export what the locations published as CSV or JSONL, with the columns `location, channel, date, text` and, if you have them, `id, url, lang`.
 3. Check a month. The run is saved, and the next one is compared with it.
 
@@ -74,6 +75,8 @@ flowchart LR
 
 ## Measured results
 
+These numbers are from the command line. The tone check on the website uses the same instructions and also asks for a new wording. Its accuracy was not measured.
+
 **The network.** 175 synthetic texts, 103 of them different, from 12 fictional locations in two months. The texts and their known mistakes were written before the network rules. Two small rule changes after the first run did not change these numbers.
 
 | | Found | False alarms |
@@ -96,6 +99,8 @@ Every mistake is listed in [`evals/network_results.json`](evals/network_results.
 
 - Text only. Logos, photos, colours and shop visits are out of scope.
 - **The API has no login.** It is for local or internal use behind your company's own access control. A location view contains only that location's data, but nothing here checks who is asking.
+- The website keeps your set-up in one browser. To work together, pass the file on. It holds up to 5,000 texts.
+- Prices are in euros. Texts are German or English.
 - It judges what it is given. A location that sends only its best posts looks good.
 - Prices only count in sentences with one of your `price_words`. Required notes must appear word for word.
 - Posts can contain personal data, and saved runs contain the posts. Decide how long you keep them.
@@ -118,10 +123,27 @@ Every mistake is listed in [`evals/network_results.json`](evals/network_results.
 ```bash
 uv run pytest && uv run ruff check && uv run mypy
 uv run python scripts/export_web.py      # after changing rules, networks or results
-cd web && npm test && npm run build
 ```
 
-The site is static. AWS Amplify builds it from `web/` after each change on the main branch.
+## Run the website yourself
+
+Node 24. Without settings, everything except tone checks and drafts works.
+
+```bash
+cd web && npm ci
+cp .env.example .env.local     # optional: endpoint, key and model for tone checks and drafts
+npm run dev
+```
+
+`npm test` runs the unit tests. `npm run build && npm run e2e` runs the main journeys in a browser against a local stand-in for the AI service. It uses four ports from 4962, or from `E2E_PORT`.
+
+| Setting | What it does |
+|---|---|
+| `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | Any OpenAI-compatible endpoint with `json_schema` output |
+| `LIMIT_PER_VISITOR`, `LIMIT_PER_DAY` | Free requests per day, 10 and 150 by default |
+| `QUOTA_TABLE`, `LIVE_SECRET` | Needed in public: a DynamoDB table for the counters, and a random text of at least 32 characters |
+
+[`web/.env.example`](web/.env.example) explains all of them. In production the live routes stay off until `QUOTA_TABLE` and `LIVE_SECRET` are set. AWS Amplify builds the site from `web/` after each change on the main branch.
 
 ## Licence
 

@@ -3,7 +3,7 @@
  * run fixtures/rules.json and fixtures/parity.json. Offsets here are UTF-16 units, as the DOM
  * counts them. Python counts code points: convert with offsets.ts.
  */
-import type { Brand, DeterministicRule, Edit, Finding, Lang } from "./types";
+import type { Brand, DeterministicRule, Edit, Finding, Lang, Rule } from "./types";
 
 export type Span = [number, number];
 type Hit = { span: Span; message: string; fix: Edit | null };
@@ -227,9 +227,14 @@ function run(rule: DeterministicRule, text: string, lang: Lang): Hit[] {
   }
 }
 
+/** Drafts wait for a person. Rules without an approval block were written by hand. */
+export const active = (rule: Rule) => !rule.approval || rule.approval.status === "approved";
+
 export function matchRules(text: string, brand: Brand, lang: Lang): Finding[] {
   return brand.rules
-    .filter((r): r is DeterministicRule => r.type !== "judgement" && r.lang.includes(lang))
+    .filter(
+      (r): r is DeterministicRule => r.type !== "judgement" && active(r) && r.lang.includes(lang),
+    )
     .flatMap((rule) =>
       run(rule, text, lang).map(({ span: [start, end], message, fix }): Finding => ({
         rule_id: rule.id,

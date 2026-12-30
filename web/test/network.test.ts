@@ -1,24 +1,27 @@
-// @vitest-environment node
 /** The browser has to agree with Python on findings, numbers, deadlines and messages. */
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { months, network } from "../src/data";
-import { parseCsv, readContent } from "../src/engine/csv";
+import example from "../src/data/example.json";
+import { parseTable, toCsv, toDay } from "../src/engine/csv";
 import { matchItem } from "../src/engine/franchise";
+import { draftMessage, inGerman } from "../src/engine/message";
 import {
   actionsFor,
   type CaseEvent,
   checkPeriod,
-  draftMessage,
+  type Period,
   share,
   statusOf,
   viewLocation,
 } from "../src/engine/network";
 import { convertFinding, toCodePoints } from "../src/engine/offsets";
+import type { Item, Network } from "../src/engine/types";
 
 const fixture = JSON.parse(
   readFileSync(new URL("../../fixtures/network.json", import.meta.url), "utf8"),
 );
+const { texts, ...rest } = example.setup as unknown as Network & { texts: Item[] };
+const network: Network = rest;
 const places = new Map(network.locations.map((p) => [p.id, p]));
 
 describe("same answer as Python", () => {
@@ -33,8 +36,10 @@ describe("same answer as Python", () => {
   });
 
   it("for numbers, status, trend, deadlines and messages", () => {
-    const rounds = months.map((m) => {
-      const period = { ...m, modelFindings: [] };
+    const rounds = ["2026-10", "2026-11"].map((m) => {
+      const items = texts.filter((t) => t.date.startsWith(m));
+      const to = items[0]!.added;
+      const period: Period = { from: `${m}-01`, to, items, modelFindings: [] };
       return { period, checked: checkPeriod(period, network.locations, network) };
     });
     for (const expected of fixture.locations) {
@@ -54,6 +59,16 @@ describe("same answer as Python", () => {
         message_en: draftMessage(view, rounds[1]!.period, network, "en"),
       }).toEqual(expected);
     }
+  });
+
+  it("has a German sentence for everything the exact rules can say", () => {
+    const messages = new Set<string>(
+      fixture.items.flatMap((i: { findings: [string, number, number, string][] }) =>
+        i.findings.map((f) => f[3]),
+      ),
+    );
+    expect(messages.size).toBeGreaterThan(20);
+    for (const m of messages) expect(inGerman(m), m).not.toBe(m);
   });
 });
 
@@ -92,33 +107,26 @@ it("shows how little a small sample says", () => {
   expect(share(1, 10)).toEqual({ hits: 1, total: 10, low: 0.018, high: 0.404 });
 });
 
-describe("a visitor's own file", () => {
-  it("reads quotes, line breaks, semicolons and a byte order mark", () => {
-    expect(parseCsv('\uFEFFa;b\r\n"x;""y""\r\nz";2,5\r\n\r\n')).toEqual([
+describe("tables", () => {
+  it("reads quotes, line breaks, semicolons, tabs and a byte order mark", () => {
+    expect(parseTable('\uFEFFa;b\r\n"x;""y""\r\nz";2,5\r\n\r\n')).toEqual([
       ["a", "b"],
       ['x;"y"\r\nz', "2,5"],
     ]);
-  });
-
-  it("reports every row it cannot use", () => {
-    const { items, problems } = readContent(
-      [
-        "id,location,channel,date,text",
-        "a,shop-1,social,03.11.2026,Hallo du",
-        "b,shop-1,radio,2026-11-03,x",
-        "c,shop-1,social,2026-02-31,x",
-        "d,shop-1,social,2026-11-03,",
-        "a,shop-1,social,2026-11-03,x",
-      ].join("\n"),
-      network.channels,
-    );
-    expect(items.map((i) => [i.date, i.lang])).toEqual([["2026-11-03", "de"]]);
-    expect(problems).toEqual([
-      { row: 3, problem: "unknown channel radio" },
-      { row: 4, problem: "not a date: 2026-02-31" },
-      { row: 5, problem: "empty: text" },
-      { row: 6, problem: "the id a was already used" },
+    expect(parseTable("Ort\tText\nKiel\tHallo, du; ja")).toEqual([
+      ["Ort", "Text"],
+      ["Kiel", "Hallo, du; ja"],
     ]);
-    expect(() => readContent("location,text\n", network.channels)).toThrow("channel, date");
+  });
+  it("knows real days only", () => {
+    expect(["03.11.2026", "2026-11-03T10:00", "2026-02-31", "soon"].map(toDay)).toEqual([
+      "2026-11-03",
+      "2026-11-03",
+      null,
+      null,
+    ]);
+  });
+  it("does not write a cell that a spreadsheet would run", () => {
+    expect(toCsv([["=1+1", 'a"b', "x;y"]], ",")).toBe('\uFEFF\'=1+1,"a""b","x;y"\r\n');
   });
 });

@@ -1,0 +1,653 @@
+{
+ "about": "Set-up files that src/brandcheck/network.py and web/src/setup/schema.ts must both accept or both refuse. `value` replaces what is at `path` in `base`.",
+ "base": {
+  "schema_version": 1,
+  "id": "acme",
+  "name": "Acme",
+  "brand": {
+   "schema_version": 1,
+   "id": "acme",
+   "name": "Acme",
+   "version": "1.0.0",
+   "rules": [
+    {
+     "id": "no-free",
+     "type": "banned_terms",
+     "why": "x",
+     "terms": [
+      {
+       "term": "gratis"
+      }
+     ]
+    },
+    {
+     "id": "short",
+     "type": "sentence_length",
+     "why": "x",
+     "max_words": 20,
+     "adjustable": true
+    },
+    {
+     "id": "calm",
+     "type": "character_limit",
+     "why": "x",
+     "char": "!",
+     "max": 1
+    }
+   ]
+  },
+  "channels": [
+   "social",
+   "imprint"
+  ],
+  "rules": [
+   {
+    "id": "contact",
+    "type": "contact",
+    "why": "x"
+   },
+   {
+    "id": "offers",
+    "type": "offers",
+    "why": "x"
+   }
+  ],
+  "offers": [
+   {
+    "id": "autumn",
+    "name": "Autumn",
+    "terms": [
+     "Autumn"
+    ],
+    "prices": [
+     89.9
+    ],
+    "valid_from": "2026-09-01",
+    "valid_to": "2026-10-31"
+   }
+  ],
+  "locations": [
+   {
+    "id": "kiel",
+    "name": "Acme Kiel"
+   },
+   {
+    "id": "husum",
+    "name": "Acme Husum",
+    "region": "coast"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "name": "only what is needed",
+   "valid": true,
+   "path": [],
+   "value": null
+  },
+  {
+   "name": "a term that is only a star",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "terms",
+    0,
+    "term"
+   ],
+   "value": "*"
+  },
+  {
+   "name": "a term that is only spaces and stars",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "terms",
+    0,
+    "term"
+   ],
+   "value": "  ** "
+  },
+  {
+   "name": "a term that is an emoji",
+   "valid": true,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "terms",
+    0,
+    "term"
+   ],
+   "value": "🔥"
+  },
+  {
+   "name": "a term that looks like a pattern",
+   "valid": true,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "terms",
+    0,
+    "term"
+   ],
+   "value": "(a+)+$"
+  },
+  {
+   "name": "a term of 501 characters",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "terms",
+    0,
+    "term"
+   ],
+   "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+   "name": "no terms",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "terms"
+   ],
+   "value": []
+  },
+  {
+   "name": "an unknown field",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "colour"
+   ],
+   "value": "red"
+  },
+  {
+   "name": "an unknown kind of rule",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "type"
+   ],
+   "value": "regex"
+  },
+  {
+   "name": "an id with spaces",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    0,
+    "id"
+   ],
+   "value": "no free"
+  },
+  {
+   "name": "two rules with one id",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    1,
+    "id"
+   ],
+   "value": "no-free"
+  },
+  {
+   "name": "a network rule with the id of a brand rule",
+   "valid": false,
+   "path": [
+    "rules",
+    0,
+    "id"
+   ],
+   "value": "short"
+  },
+  {
+   "name": "a limit of two characters",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    2,
+    "char"
+   ],
+   "value": "!!"
+  },
+  {
+   "name": "an emoji as the limited character",
+   "valid": true,
+   "path": [
+    "brand",
+    "rules",
+    2,
+    "char"
+   ],
+   "value": "🔥"
+  },
+  {
+   "name": "a sentence length of zero",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    1,
+    "max_words"
+   ],
+   "value": 0
+  },
+  {
+   "name": "no reason",
+   "valid": false,
+   "path": [
+    "brand",
+    "rules",
+    1,
+    "why"
+   ],
+   "value": ""
+  },
+  {
+   "name": "a draft with its source",
+   "valid": true,
+   "path": [
+    "brand",
+    "rules",
+    1,
+    "approval"
+   ],
+   "value": {
+    "status": "draft",
+    "source_quote": "Keep it short."
+   }
+  },
+  {
+   "name": "a location without a name",
+   "valid": false,
+   "path": [
+    "locations",
+    0,
+    "name"
+   ],
+   "value": "-"
+  },
+  {
+   "name": "two locations with one id",
+   "valid": false,
+   "path": [
+    "locations",
+    1,
+    "id"
+   ],
+   "value": "kiel"
+  },
+  {
+   "name": "a location in an unknown channel",
+   "valid": false,
+   "path": [
+    "locations",
+    0,
+    "channels"
+   ],
+   "value": [
+    "radio"
+   ]
+  },
+  {
+   "name": "a postcode with letters",
+   "valid": true,
+   "path": [
+    "locations",
+    0,
+    "postcode"
+   ],
+   "value": "SW1A 1AA"
+  },
+  {
+   "name": "a rule for an unknown channel",
+   "valid": false,
+   "path": [
+    "rules",
+    0,
+    "channels"
+   ],
+   "value": [
+    "radio"
+   ]
+  },
+  {
+   "name": "an offer that ends before it starts",
+   "valid": false,
+   "path": [
+    "offers",
+    0,
+    "valid_to"
+   ],
+   "value": "2026-08-01"
+  },
+  {
+   "name": "an offer without an end",
+   "valid": true,
+   "path": [
+    "offers",
+    0,
+    "valid_to"
+   ],
+   "value": null
+  },
+  {
+   "name": "a price with three decimals",
+   "valid": false,
+   "path": [
+    "offers",
+    0,
+    "prices"
+   ],
+   "value": [
+    1.005
+   ]
+  },
+  {
+   "name": "a price of zero",
+   "valid": false,
+   "path": [
+    "offers",
+    0,
+    "prices"
+   ],
+   "value": [
+    0
+   ]
+  },
+  {
+   "name": "an offer for an unknown location",
+   "valid": false,
+   "path": [
+    "offers",
+    0,
+    "only_for"
+   ],
+   "value": {
+    "locations": [
+     "berlin"
+    ]
+   }
+  },
+  {
+   "name": "an offer for one location",
+   "valid": true,
+   "path": [
+    "offers",
+    0,
+    "only_for"
+   ],
+   "value": {
+    "locations": [
+     "kiel"
+    ]
+   }
+  },
+  {
+   "name": "a day that does not exist",
+   "valid": false,
+   "path": [
+    "offers",
+    0,
+    "valid_from"
+   ],
+   "value": "2026-02-31"
+  },
+  {
+   "name": "an exception from an adjustable rule",
+   "valid": true,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "adjust": [
+      {
+       "rule": "short",
+       "set": {
+        "max_words": 30
+       },
+       "reason": "x",
+       "approved_by": "Kim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "an adjustable rule switched off",
+   "valid": true,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "adjust": [
+      {
+       "rule": "short",
+       "set": {
+        "off": true
+       },
+       "reason": "x",
+       "approved_by": "Kim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "a loosened rule that is not adjustable",
+   "valid": false,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "adjust": [
+      {
+       "rule": "calm",
+       "set": {
+        "max": 3
+       },
+       "reason": "x",
+       "approved_by": "Kim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "a stricter rule that is not adjustable",
+   "valid": true,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "adjust": [
+      {
+       "rule": "calm",
+       "set": {
+        "max": 0
+       },
+       "reason": "x",
+       "approved_by": "Kim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "a setting the rule does not have",
+   "valid": false,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "adjust": [
+      {
+       "rule": "short",
+       "set": {
+        "max": 3
+       },
+       "reason": "x",
+       "approved_by": "Kim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "an exception from an unknown rule",
+   "valid": false,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "adjust": [
+      {
+       "rule": "nothing",
+       "set": {
+        "max": 3
+       },
+       "reason": "x",
+       "approved_by": "Kim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "two exceptions from one rule",
+   "valid": false,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "adjust": [
+      {
+       "rule": "short",
+       "set": {
+        "max_words": 30
+       },
+       "reason": "x",
+       "approved_by": "Kim"
+      }
+     ]
+    },
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "adjust": [
+      {
+       "rule": "short",
+       "set": {
+        "max_words": 31
+       },
+       "reason": "x",
+       "approved_by": "Kim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "a change for an unknown region",
+   "valid": false,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "region": "moon"
+     },
+     "adjust": []
+    }
+   ]
+  },
+  {
+   "name": "a change for a region and a location",
+   "valid": false,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "region": "coast",
+      "location": "kiel"
+     },
+     "adjust": []
+    }
+   ]
+  },
+  {
+   "name": "a local rule with the id of an office rule",
+   "valid": false,
+   "path": [
+    "changes"
+   ],
+   "value": [
+    {
+     "for": {
+      "location": "kiel"
+     },
+     "add": [
+      {
+       "id": "no-free",
+       "type": "banned_terms",
+       "why": "x",
+       "terms": [
+        {
+         "term": "gratis"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
