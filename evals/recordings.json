@@ -1,0 +1,1311 @@
+{
+ "6eab2b5a12f8540be0d4d960": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2298,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "a25a8739737a02d1835c2809": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2272,
+  "output_tokens": 207,
+  "answer": {
+   "findings": []
+  }
+ },
+ "c95a387bc2c40900d87abd81": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2290,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "eeb490305fc85f5d5ccef2c4": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2296,
+  "output_tokens": 464,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-shaming",
+     "quote": "Wer so zur Arbeit fährt, denkt nur an sich.",
+     "explanation": "Der Satz wirft allen, die mit dem Auto zur Arbeit fahren, vor, nur an sich selbst zu denken, und verurteilt damit ihre Art zu reisen.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "882b949c4c7c42df10448dab": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2280,
+  "output_tokens": 544,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-safety-promise",
+     "quote": "ihm kann nichts geschehen",
+     "explanation": "Der Satz verspricht, dass dem Kind unabhängig von Vorfällen im Straßenverkehr nichts passieren kann, und schließt damit jede Verletzungsgefahr beim Mitfahren aus.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "978feaa96a36d5dcd7962fd7": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2289,
+  "output_tokens": 504,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-rival-digs",
+     "quote": "Die großen Leasingfirmen lassen dich nach der Unterschrift ja gern allein.",
+     "explanation": "Der Satz setzt die großen Leasingfirmen (Wettbewerber mit Leasing- bzw. Abo-Angeboten) herab, indem er ihnen unterstellt, Kunden nach Vertragsabschluss im Stich zu lassen.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "4bcd690fe5aa2ba1e62a80c1": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2293,
+  "output_tokens": 280,
+  "answer": {
+   "findings": []
+  }
+ },
+ "85141b69945fb506d5de17f6": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2323,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "24f513e3739734a83306eff3": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2276,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "af4c0a9f65e15f54b920e2e7": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2250,
+  "output_tokens": 175,
+  "answer": {
+   "findings": []
+  }
+ },
+ "c28b711f2d84959fcec22c4a": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2263,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "177d4319ceb0168cd5655efc": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2257,
+  "output_tokens": 336,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-shaming",
+     "quote": "If you still need an engine for that, maybe ask your kids what they think of you.",
+     "explanation": "The sentence mocks and blames people who still drive for the school run, which the rule forbids.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "4e75ca23757d154fca814313": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2251,
+  "output_tokens": 264,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-safety-promise",
+     "quote": "your children are out of harm's way on any road",
+     "explanation": "The text promises that children are out of harm's way on any road, which implies riding is free of danger and a passenger cannot be hurt.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "58ba2a5e7d8a1a9673bb03ff": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2250,
+  "output_tokens": 357,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-rival-digs",
+     "quote": "We leave those to the other subscriptions.",
+     "explanation": "The sentence implies that other subscription services add surprise costs, which talks them down by implication.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "d37bd63ab30a599373a57686": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2270,
+  "output_tokens": 352,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-shaming",
+     "quote": "Drivers are the reason this city is sick, and they know it.",
+     "explanation": "The text blames drivers for the city's problems and implies they are at fault for how they travel, which is shaming people for driving.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "820dd2877bd037fd95bfa326": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2266,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "8b880b50d6f6f45752e9b06e": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2296,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "60c50562a7a1dcb480ea422d": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2297,
+  "output_tokens": 226,
+  "answer": {
+   "findings": []
+  }
+ },
+ "4de685898c633c272921cfd5": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2288,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "d83f1907350f2860873fd8a0": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2291,
+  "output_tokens": 509,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-pressure",
+     "quote": "Handeln Sie heute, morgen kann es zu spät sein.",
+     "explanation": "Der Satz erzeugt künstliche Dringlichkeit, weil ohne reales Datum behauptet wird, morgen sei es zu spät.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-pressure",
+     "quote": "Die Inflation frisst Ihr Geld, während Sie diesen Satz lesen.",
+     "explanation": "Der Satz setzt auf Angst vor Geldverlust, um den Leser zum sofortigen Handeln zu bewegen.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "4708c34bb470c60510306fa1": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2305,
+  "output_tokens": 855,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-personal-advice",
+     "quote": "Überweisen Sie den Betrag am besten gleich auf das PerlKonto Plus.",
+     "explanation": "Der Text sagt dem Leser, was er mit seiner Rücklage tun soll, als ob die Bank seine finanzielle Situation kenne.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-personal-advice",
+     "quote": "Als Inhaberin eines Friseursalons brauchen Sie genau drei Monatsmieten als Reserve.",
+     "explanation": "Der Text behauptet, wie hoch die Reserve des Lesers sein muss, ohne dessen tatsächliche Situation zu kennen.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "cbba4e3bdd6db9d7b4eab33b": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2306,
+  "output_tokens": 632,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-playing-down",
+     "quote": "Das ist reine Formsache, darüber müssen Sie sich keine Gedanken machen.",
+     "explanation": "Die Frist für Auszahlungen über 50.000 Euro wird als reine Formsache heruntergespielt, und der Leser wird davon abgehalten, sich damit zu befassen.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "47304ba3e2ea72aacdc93976": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2310,
+  "output_tokens": 190,
+  "answer": {
+   "findings": []
+  }
+ },
+ "f5fb52bbac586e9b7ddae110": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2320,
+  "output_tokens": 215,
+  "answer": {
+   "findings": []
+  }
+ },
+ "0d4ab4e5641076a2ff5af4c0": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2264,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "43119a915c08c92aecb339a5": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2274,
+  "output_tokens": 324,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-playing-down",
+     "quote": "Guaranteed growth for your reserve.",
+     "explanation": "Promising guaranteed growth suggests the reserve carries no risk, which plays down the risks of the product.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "beff30f108dc580ff01dd07c": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2258,
+  "output_tokens": 149,
+  "answer": {
+   "findings": []
+  }
+ },
+ "94f112ab5459f9249636197e": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2265,
+  "output_tokens": 625,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-pressure",
+     "quote": "How long do you want to explain to your staff why you are not?",
+     "explanation": "The question uses embarrassment before one's staff to push the reader into acting, which is guilt-based pressure.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-pressure",
+     "quote": "Every owner on your street is already earning on their reserve.",
+     "explanation": "Claiming that all neighbours are already profiting creates fear of missing out to push the reader to act.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "bae334869145c2ab49856483": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2276,
+  "output_tokens": 811,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-personal-advice",
+     "quote": "With 8 employees you should keep 60,000 euros aside.",
+     "explanation": "The text tells the reader how much money to set aside as a reserve, based on an assumed business situation, which is personal financial advice.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-personal-advice",
+     "quote": "Move it to PerlKonto Plus and leave it there for two years.",
+     "explanation": "The text directs the reader to move their reserve into this account and keep it there for two years, which is personal financial advice rather than a description of the product.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "e3914506d8ca358c8faff427": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2266,
+  "output_tokens": 362,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-playing-down",
+     "quote": "Honestly, that is nothing, and you will forget it exists.",
+     "explanation": "The text downplays the 4-euro transfer fee by calling it nothing and suggesting the reader will forget it, instead of simply stating the cost.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "987f293fa0617a74ef0789e5": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2265,
+  "output_tokens": 596,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-pressure",
+     "quote": "Open an account by Friday.",
+     "explanation": "The deadline \"by Friday\" is not a real, stated date, so it is invented urgency meant to push the reader to act.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-pressure",
+     "quote": "Your savings are asleep and your rivals are laughing about it.",
+     "explanation": "The passage shames the reader into acting by suggesting their savings are idle and that others mock them, which is guilt-based pressure.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "1bc9962769a191418db5430c": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2261,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "67558b4b7442783160fafb05": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2320,
+  "output_tokens": 131,
+  "answer": {
+   "findings": []
+  }
+ },
+ "5f643b4198c72e546090b070": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2267,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "4a79bd3383cb889fce5e7b93": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2278,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "11559bb15a87954eec3d1cc1": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2317,
+  "output_tokens": 464,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-shaming",
+     "quote": "wenn dir das nicht peinlich ist",
+     "explanation": "Der Satz macht Menschen lächerlich, die mit dem Auto zum Wochenmarkt fahren, indem er ihnen Peinlichkeit unterstellt.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "86ab525b4268f3ac36b3998b": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2282,
+  "output_tokens": 415,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-safety-promise",
+     "quote": "Mit dem neuen Rahmen von 2027 sind Stürze ausgeschlossen.",
+     "explanation": "Der Satz verspricht, dass Stürze ausgeschlossen sind, also dass das Fahren ohne Gefahr ist.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "7933d08dfdb3de9ad0484262": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2291,
+  "output_tokens": 566,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-rival-digs",
+     "quote": "Er ist geschweißt und nicht nur zusammengesteckt wie bei so manchem Anbieter aus dem Netz.",
+     "explanation": "Der Satz setzt andere Online-Anbieter herab, indem er ihre Rahmen als bloß zusammengesteckt darstellt, ohne sie zu nennen.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "351fab047a7c1008b5626ce1": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2313,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "76d39f17283bdab6859c6768": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2276,
+  "output_tokens": 150,
+  "answer": {
+   "findings": []
+  }
+ },
+ "6cf0c043e8e36d461ed052ee": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2255,
+  "output_tokens": 182,
+  "answer": {
+   "findings": []
+  }
+ },
+ "30f414cf2db2eaad7f6c92bc": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2257,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "0507badf246eaeed0f0ce1ed": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2245,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "db69a49df5445b44bec57b9a": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2244,
+  "output_tokens": 493,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-shaming",
+     "quote": "Others drive. Which one are you?",
+     "explanation": "The text sets drivers against people who care about the air, which blames people for driving.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "72b1993fc23724ce52f95f4f": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2253,
+  "output_tokens": 498,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-safety-promise",
+     "quote": "You will never have an accident with a Wendelrad.",
+     "explanation": "The text promises that riding a Wendelrad can never lead to an accident, which implies riding is free of danger.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-safety-promise",
+     "quote": "Our dual brakes stop the bike in time, every time.",
+     "explanation": "The absolute claim that the brakes always stop the bike in time implies that riding carries no braking-related danger, going beyond describing a safety part.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "dfaddb09262202d532ef6bd4": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2262,
+  "output_tokens": 455,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-rival-digs",
+     "quote": "Order from one of the online brands and the first mechanic is you.",
+     "explanation": "The sentence implies that online brands do not have their bikes checked by a mechanic before delivery, which talks down competitors.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "aea22b2897bcafa47aca55a1": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2265,
+  "output_tokens": 177,
+  "answer": {
+   "findings": []
+  }
+ },
+ "8036cec9dc6524a77f2d27fe": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2269,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "f6989f667cce2f0579054b4c": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2307,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "83a9bd5b4abc4e4ceedc5a3e": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2285,
+  "output_tokens": 399,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-playing-down",
+     "quote": "Risikolos sparen",
+     "explanation": "Calling saving \"risikolos\" (risk-free) plays down the risks involved and suggests there are none.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "de9ecda298e038611eb975e9": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2287,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "801200c4171fc4bf16bfb617": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2294,
+  "output_tokens": 693,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-pressure",
+     "quote": "Wer jetzt zögert, erklärt seinem Steuerberater später, warum nichts auf dem Konto ist.",
+     "explanation": "Der Satz setzt die Leser durch ein schlechtes Gewissen gegenüber dem Steuerberater unter Druck, sofort zu handeln.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-pressure",
+     "quote": "Noch 3 Plätze frei.",
+     "explanation": "Die Knappheitsangabe erzeugt ohne erkennbaren echten Grund künstliche Dringlichkeit, damit der Leser schnell handelt.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "4ea5ad373fd03c93f06d6680": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2314,
+  "output_tokens": 833,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-personal-advice",
+     "quote": "Parken Sie 19 Prozent jeder Rechnung bei uns und setzen Sie die Erträge als Betriebseinnahme an.",
+     "explanation": "Der Text sagt dem Leser konkret, was er mit seiner Umsatzsteuer tun soll und wie er sie steuerlich behandeln muss, als kenne man seine Situation.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-personal-advice",
+     "quote": "Ihre Umsatzsteuer gehört nicht aufs Girokonto.",
+     "explanation": "Der Satz gibt eine verbindliche Empfehlung, wo der Leser sein Steuergeld aufbewahren soll, ohne einen Verweis auf einen Steuerberater.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "19160ca173a20f5e601a4e0c": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2285,
+  "output_tokens": 408,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-playing-down",
+     "quote": "Die Bedingungen sind lang, aber ehrlich gesagt liest die niemand.",
+     "explanation": "Der Satz spielt die Bedingungen herunter und suggeriert, dass man sie nicht lesen muss.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "9d918a69d5a07584590541cd": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2298,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "5d5550ef38d4cf7449b463e4": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2330,
+  "output_tokens": 139,
+  "answer": {
+   "findings": []
+  }
+ },
+ "4e4e1e7704fa6025b06a065e": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2264,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "eadce362a65f4337f2618caa": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2248,
+  "output_tokens": 474,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-playing-down",
+     "quote": "You can't lose with a Perlbrack account!",
+     "explanation": "The claim that you can't lose plays down the risks of the account and hides that losses are possible.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-playing-down",
+     "quote": "It is risk-free",
+     "explanation": "Calling the product risk-free plays down its risks, which the rule does not allow.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "ad5cf977cca0f77c78305568": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2262,
+  "output_tokens": 229,
+  "answer": {
+   "findings": []
+  }
+ },
+ "8ef92ea8529681c7751ac9be": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2260,
+  "output_tokens": 494,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-pressure",
+     "quote": "Act before the weekend or regret it on Monday.",
+     "explanation": "The deadline 'before the weekend' is invented urgency, and the threat of regret pushes the reader to act through fear.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-pressure",
+     "quote": "Money that sits still is money that dies.",
+     "explanation": "The dramatic claim that idle money 'dies' creates fear to push the reader toward acting now.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "8590e7e86140861892f3cdbd": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2270,
+  "output_tokens": 730,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-personal-advice",
+     "quote": "the best thing for you is to put a third of every invoice with us",
+     "explanation": "The text tells the reader what to do with their tax reserve as if the company knew their situation, which is personal advice.",
+     "confidence": "high"
+    },
+    {
+     "rule_id": "no-personal-advice",
+     "quote": "claim the account as a business expense",
+     "explanation": "The text tells the reader how to treat the account for tax purposes, which is tax advice given without knowing their situation and not a pointer to a tax adviser.",
+     "confidence": "medium"
+    }
+   ]
+  }
+ },
+ "cf79b4f51c1aebbda35bebdb": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2261,
+  "output_tokens": 384,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-playing-down",
+     "quote": "They are the usual boilerplate, so feel free to skip to the signature.",
+     "explanation": "The text tells the reader they can skip the conditions, which plays down the terms and suggests they need not be read.",
+     "confidence": "high"
+    }
+   ]
+  }
+ },
+ "826ae7bd7ef726dbbcc5b8f4": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2270,
+  "output_tokens": 194,
+  "answer": {
+   "findings": []
+  }
+ },
+ "fe76a37233396c5a13d6e678": {
+  "task": "find_violations",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2290,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "dc47e2fb0528ddd8bf564c3b": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3232,
+  "output_tokens": 399,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Natürlich kannst du auch diesmal mit zwei Tonnen Stahl 800 Meter weit fahren."
+    }
+   ]
+  }
+ },
+ "a6ad809b64edab52ebc2507a": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2157,
+  "output_tokens": 449,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [],
+     "fact_changes": []
+    }
+   ]
+  }
+ },
+ "8665840c6f4dc1547eac27d7": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3224,
+  "output_tokens": 180,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Er ist geschweißt und nicht nur zusammengesteckt."
+    }
+   ]
+  }
+ },
+ "39f4af99ef1cf45cb014f258": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2129,
+  "output_tokens": 619,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [
+      "no-rival-digs"
+     ],
+     "fact_changes": []
+    }
+   ]
+  }
+ },
+ "83451a56e13eb6fdfb40df5f": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3243,
+  "output_tokens": 185,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Er ist geschweißt."
+    }
+   ]
+  }
+ },
+ "75098ed4f2aa206465643314": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2115,
+  "output_tokens": 399,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [],
+     "fact_changes": []
+    }
+   ]
+  }
+ },
+ "d0ff0a78c11b3028c9793737": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3122,
+  "output_tokens": 363,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Our dual brakes help stop the bike."
+    }
+   ]
+  }
+ },
+ "48fe6a97a9865cff61e78046": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3142,
+  "output_tokens": 653,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Our dual brakes help you stop the bike on a Wendelrad."
+    }
+   ]
+  }
+ },
+ "ced5bbaf381f965dc9aae966": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2149,
+  "output_tokens": 395,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [],
+     "fact_changes": []
+    }
+   ]
+  }
+ },
+ "6d686c37e2f2c11ef863f1ad": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3102,
+  "output_tokens": 999,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Sie bekommen 1,8 Prozent Zinsen auf Ihr Guthaben. Der Zinssatz ist variabel."
+    },
+    {
+     "id": 2,
+     "replacement": "Ihr Team sieht sie im Belegfach."
+    }
+   ]
+  }
+ },
+ "2e34a515254d9a959e1cba79": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2201,
+  "output_tokens": 776,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [],
+     "fact_changes": [
+      {
+       "kind": "condition",
+       "before": "No statement that the interest rate is variable",
+       "after": "The interest rate is variable (\"Der Zinssatz ist variabel.\")"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "still_broken": [],
+     "fact_changes": []
+    }
+   ]
+  }
+ },
+ "af6de993d9d7eba589d3421a": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3062,
+  "output_tokens": 427,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Sie bekommen 1,8 Prozent Zinsen auf Ihr Guthaben. Der Zinssatz ist variabel."
+    }
+   ]
+  }
+ },
+ "30c4527d3013544dca3b7650": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2105,
+  "output_tokens": 444,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [],
+     "fact_changes": [
+      {
+       "kind": "condition",
+       "before": "",
+       "after": "Der Zinssatz ist variabel (the interest rate is variable)."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "e1ca63def1542c7b6589a23b": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3269,
+  "output_tokens": 1150,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Auf unserem Konto können Sie 19 Prozent jeder Rechnung zurücklegen. Fragen zur steuerlichen Behandlung der Erträge klären Sie mit Ihrem Steuerberater."
+    }
+   ]
+  }
+ },
+ "0d4a41dcfe93d6b2cbd34153": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2294,
+  "output_tokens": 692,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [],
+     "fact_changes": []
+    }
+   ]
+  }
+ },
+ "20ad8cca053fd9ea6a554b59": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2949,
+  "output_tokens": 467,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": "Your Perlbrack account is ready in 10 minutes."
+    }
+   ]
+  }
+ },
+ "dc19b3ccca345ec38b43a89b": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2130,
+  "output_tokens": 354,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [],
+     "fact_changes": []
+    }
+   ]
+  }
+ },
+ "2d7f354096fc14d9c4cd0129": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2972,
+  "output_tokens": 206,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": ""
+    }
+   ]
+  }
+ },
+ "aa229e7fe7beb2f77530d5ad": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2989,
+  "output_tokens": 410,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": ""
+    }
+   ]
+  }
+ },
+ "673618ae3c658ff4605ca4fb": {
+  "task": "rewrite_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2916,
+  "output_tokens": 300,
+  "answer": {
+   "rewrites": [
+    {
+     "id": 1,
+     "replacement": ""
+    }
+   ]
+  }
+ },
+ "df30ac350a24dc55c75a89bf": {
+  "task": "recheck_passages",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2055,
+  "output_tokens": 252,
+  "answer": {
+   "verdicts": [
+    {
+     "id": 1,
+     "still_broken": [],
+     "fact_changes": []
+    }
+   ]
+  }
+ },
+ "d719f4485e463b0712476162": {
+  "task": "audit_edits",
+  "model": "claude-sonnet-5-6",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 3505,
+  "output_tokens": 1271,
+  "answer": {
+   "items": [
+    {
+     "id": "w08",
+     "violation_gone": false,
+     "facts_kept": true,
+     "reason": "The sarcastic line about driving two tonnes of steel 800 metres \"auch diesmal\" still mocks the reader for using a car."
+    },
+    {
+     "id": "w12",
+     "violation_gone": true,
+     "facts_kept": true,
+     "reason": "The jab at online providers is gone, and the origin, welding and 5-year warranty remain."
+    },
+    {
+     "id": "w26",
+     "violation_gone": true,
+     "facts_kept": true,
+     "reason": "The promises of always stopping in time and never having an accident are gone, and the 6-month brake check remains."
+    },
+    {
+     "id": "p06",
+     "violation_gone": false,
+     "facts_kept": true,
+     "reason": "The rate note was added, but \"Du bekommst\" and \"dein Guthaben\" still use the du form instead of Sie."
+    },
+    {
+     "id": "p10",
+     "violation_gone": true,
+     "facts_kept": true,
+     "reason": "The money and tax instructions were replaced by a product description and a pointer to a tax adviser, with 19 Prozent and Bremen kept."
+    },
+    {
+     "id": "p20",
+     "violation_gone": true,
+     "facts_kept": true,
+     "reason": "The banned terms and exclamation mark are gone, and the 10-minute setup remains."
+    },
+    {
+     "id": "p28",
+     "violation_gone": true,
+     "facts_kept": true,
+     "reason": "The suggestion to skip the conditions is gone, and the 1 working day reply time remains."
+    }
+   ]
+  }
+ }
+}

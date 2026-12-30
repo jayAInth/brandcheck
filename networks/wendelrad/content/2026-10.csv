@@ -1,0 +1,138 @@
+id,location,channel,date,url,lang,text
+bremen-10-01,bremen,social,2026-10-01,https://social.example/bremen/beitrag-1,de,"Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+husum-10-01,husum,imprint,2026-10-01,https://husum.wendelrad.example/impressum,de,"Impressum
+Wendelrad Husum
+Inhaber: Musterrad Husum GmbH
+Musterkai 3, 25813 Husum
+Telefon 040 66969 101
+E-Mail husum@wendelrad.example"
+kiel-10-01,kiel,social,2026-10-01,https://social.example/kiel/beitrag-1,de,Der Radladen Wendelrad Kiel macht vom 23. bis zum 26. des Monats Pause.
+bremen-10-02,bremen,social,2026-10-02,https://social.example/bremen/beitrag-2,de,"Der Freimarkt ist da! Wir parken dein Rad! Kostet nichts, macht Spaß!"
+luebeck-10-01,luebeck,social,2026-10-02,https://social.example/luebeck/beitrag-1,de,"Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt."
+flensburg-10-01,flensburg,website,2026-10-03,https://flensburg.wendelrad.example/seite-1,de,"Ruf uns an unter 040 66969 192, wir sind bis 18 Uhr da."
+oldenburg-10-01,oldenburg,website,2026-10-03,https://oldenburg.wendelrad.example/seite-1,de,Fragen? Unsere Nummer ist 040/66969-150. Wir rufen auch zurück.
+cuxhaven-10-01,cuxhaven,social,2026-10-04,https://social.example/cuxhaven/beitrag-1,en,Looking for a job with oily hands? Write to cuxhaven@wendelrad.example.
+kiel-10-02,kiel,social,2026-10-04,https://social.example/kiel/beitrag-2,de,Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein.
+oldenburg-10-02,oldenburg,website,2026-10-05,https://oldenburg.wendelrad.example/seite-2,de,Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.
+sylt-10-01,sylt,imprint,2026-10-05,https://sylt.wendelrad.example/impressum,en,"Imprint
+Wendelrad Sylt
+Owner: Musterrad Sylt GmbH
+Testdüne 5, 25980 Westerland
+Phone 040 66969 104
+Email sylt@wendelrad.example"
+kiel-10-03,kiel,social,2026-10-06,https://social.example/kiel/beitrag-3,de,Die Werkstatt in Kiel ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei.
+lueneburg-10-01,lueneburg,social,2026-10-06,https://social.example/lueneburg/beitrag-1,de,Die Werkstatt in Lüneburg ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei.
+oldenburg-10-03,oldenburg,imprint,2026-10-06,https://oldenburg.wendelrad.example/impressum,de,"Impressum
+Wendelrad Oldenburg
+Inhaber: Musterrad Oldenburg GmbH
+Musterallee 8, 26121 Oldenburg
+Telefon 040 66969 105
+E-Mail oldenburg@wendelrad.example"
+altona-10-01,altona,website,2026-10-07,https://altona.wendelrad.example/seite-1,de,"Unser Laden liegt in der Musterbrücke 40, 22765 Hamburg. Der Hof ist über die Rampe erreichbar."
+cuxhaven-10-02,cuxhaven,website,2026-10-07,https://cuxhaven.wendelrad.example/seite-2,en,With the Kurbelpass you can borrow a bike at any station. It costs 29 euros a month.
+flensburg-10-02,flensburg,website,2026-10-07,https://flensburg.wendelrad.example/seite-2,de,Das Monatsabo gibt es bei uns für 79 Euro im Monat. Schloss inklusive.
+husum-10-02,husum,social,2026-10-07,https://social.example/husum/beitrag-2,de,Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox.
+kiel-10-04,kiel,offer,2026-10-07,https://kiel.wendelrad.example/angebote-4,de,Herbstaktion: Der erste Monat mit der WendelBox kostet 59 Euro. Das gilt bis zum 31. Oktober.
+husum-10-03,husum,social,2026-10-08,https://social.example/husum/beitrag-3,de,"Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+lueneburg-10-02,lueneburg,website,2026-10-08,https://lueneburg.wendelrad.example/seite-2,de,Der Probemonat kostet 49 Euro. Danach monatlich kündbar.
+oldenburg-10-04,oldenburg,social,2026-10-08,https://social.example/oldenburg/beitrag-4,de,Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro.
+altona-10-02,altona,website,2026-10-09,https://altona.wendelrad.example/seite-2,de,"Seit März heißt der Radhof Altona nicht mehr nur Radhof, aber alle sagen es noch."
+flensburg-10-03,flensburg,imprint,2026-10-09,https://flensburg.wendelrad.example/impressum,de,"Impressum
+Wendelrad Flensburg
+Inhaber: Musterrad Flensburg GmbH
+Probenweg 12, 24937 Flensburg
+Telefon 040 66969 102
+E-Mail flensburg@wendelrad.example"
+luebeck-10-02,luebeck,social,2026-10-09,https://social.example/luebeck/beitrag-2,de,Der Discounter verkauft jetzt auch Lastenräder. Viel Glück beim Bremsen.
+lueneburg-10-03,lueneburg,website,2026-10-09,https://lueneburg.wendelrad.example/seite-3,de,Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.
+bremen-10-03,bremen,social,2026-10-10,https://social.example/bremen/beitrag-3,de,"Frage der Woche: Was war das Seltsamste, das du je mit dem Rad transportiert hast?"
+oldenburg-10-05,oldenburg,social,2026-10-10,https://social.example/oldenburg/beitrag-5,de,"Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+flensburg-10-04,flensburg,social,2026-10-11,https://social.example/flensburg/beitrag-4,de,"Wer für zwei Brötchen den Motor anlässt, dem ist nicht zu helfen. Wir haben Räder."
+husum-10-04,husum,social,2026-10-11,https://social.example/husum/beitrag-4,de,"Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+bremen-10-04,bremen,social,2026-10-12,https://social.example/bremen/beitrag-4,de,"Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei."
+lueneburg-10-04,lueneburg,social,2026-10-12,https://social.example/lueneburg/beitrag-4,de,"Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder."
+sylt-10-02,sylt,social,2026-10-12,https://social.example/sylt/beitrag-2,en,The workshop is open again from Tuesday to Saturday. Just come by.
+altona-10-03,altona,social,2026-10-13,https://social.example/altona/beitrag-3,de,Willkommen bei Wendelrad Hamburg Altona. Der Kaffee ist fertig.
+flensburg-10-05,flensburg,offer,2026-10-13,https://flensburg.wendelrad.example/angebote-5,de,Nur bei uns: 30 % Rabatt auf jede Reparatur bis Monatsende.
+kiel-10-05,kiel,website,2026-10-13,https://kiel.wendelrad.example/seite-5,de,Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.
+altona-10-04,altona,social,2026-10-14,https://social.example/altona/beitrag-4,de,"Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei."
+emden-10-01,emden,social,2026-10-14,https://social.example/emden/beitrag-1,de,"Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+flensburg-10-06,flensburg,social,2026-10-14,https://social.example/flensburg/beitrag-6,de,Die Wendelbox passt sogar in den Fahrstuhl. Wir haben es ausprobiert.
+husum-10-05,husum,website,2026-10-15,https://husum.wendelrad.example/seite-5,de,"Unser Laden liegt in der Musterkai 3, 25813 Husum. Der Hof ist über die Rampe erreichbar."
+sylt-10-03,sylt,social,2026-10-15,https://social.example/sylt/beitrag-3,en,Rain does not have to stop you. We show you how to fit the cover in a minute.
+bremen-10-05,bremen,social,2026-10-16,https://social.example/bremen/beitrag-5,de,"Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+flensburg-10-07,flensburg,social,2026-10-16,https://social.example/flensburg/beitrag-7,de,Revolutionäres Fahrgefühl für ganz Flensburg. Hol dir jetzt dein Lastenrad.
+oldenburg-10-06,oldenburg,social,2026-10-16,https://social.example/oldenburg/beitrag-6,de,Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.
+sylt-10-04,sylt,website,2026-10-16,https://sylt.wendelrad.example/seite-4,en,With the Kurbelpass you can borrow a bike at any station. It costs 29 euros a month.
+lueneburg-10-05,lueneburg,social,2026-10-17,https://social.example/lueneburg/beitrag-5,de,"Kinderleicht zu fahren, auch mit vollem Korb."
+oldenburg-10-07,oldenburg,social,2026-10-17,https://social.example/oldenburg/beitrag-7,de,Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein.
+lueneburg-10-06,lueneburg,imprint,2026-10-18,https://lueneburg.wendelrad.example/impressum,de,"Impressum
+Wendelrad Lüneburg
+Inhaber: Musterrad Lüneburg GmbH
+Probenmarkt 14, 21335 Lüneburg
+Telefon 040 66969 111
+E-Mail lueneburg@wendelrad.example"
+bremen-10-06,bremen,website,2026-10-19,https://bremen.wendelrad.example/seite-6,de,Du erreichst Wendelrad Bremen unter 040 66969 106. Montags ist das Telefon nicht besetzt.
+flensburg-10-08,flensburg,website,2026-10-19,https://flensburg.wendelrad.example/seite-8,de,"Unser Laden liegt in der Probenweg 12, 24937 Flensburg. Der Hof ist über die Rampe erreichbar."
+husum-10-06,husum,offer,2026-10-19,https://husum.wendelrad.example/angebote-6,de,"Am Hafen gilt der Hafentarif: ein Tag für 7 Euro, solange Räder da sind."
+kiel-10-06,kiel,website,2026-10-19,https://kiel.wendelrad.example/seite-6,de,Das Monatsabo kostet 89 Euro im Monat. Wartung und Schloss sind dabei.
+luebeck-10-03,luebeck,website,2026-10-19,https://luebeck.wendelrad.example/seite-3,de,Unser Rahmen hält jeden Aufprall aus. Dein Kind steigt immer lachend aus.
+sylt-10-05,sylt,website,2026-10-19,https://sylt.wendelrad.example/seite-5,en,The monthly plan costs 89 euros a month. Servicing and a lock are included.
+husum-10-07,husum,website,2026-10-20,https://husum.wendelrad.example/seite-7,de,"Die Reichweite liegt bei 70 Kilometern. Die Reichweite hängt von Beladung, Wind und Temperatur ab."
+kiel-10-07,kiel,social,2026-10-20,https://social.example/kiel/beitrag-7,de,"Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt."
+luebeck-10-04,luebeck,social,2026-10-20,https://social.example/luebeck/beitrag-4,de,Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro.
+lueneburg-10-07,lueneburg,social,2026-10-20,https://social.example/lueneburg/beitrag-7,de,Auf dem Markt in Lüneburg stehen wir am Samstag neben dem Käsestand.
+sylt-10-06,sylt,website,2026-10-20,https://sylt.wendelrad.example/seite-6,en,You can reach Wendelrad Sylt on 040 66969 104. Nobody answers on Mondays.
+altona-10-05,altona,social,2026-10-21,https://social.example/altona/beitrag-5,de,"Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+cuxhaven-10-03,cuxhaven,imprint,2026-10-21,https://cuxhaven.wendelrad.example/impressum,en,"Imprint
+Wendelrad Cuxhaven
+Owner: Musterrad Cuxhaven GmbH
+Testmole 6, 27472 Cuxhaven
+Phone 040 66969 112
+Email cuxhaven@wendelrad.example"
+flensburg-10-09,flensburg,social,2026-10-21,https://social.example/flensburg/beitrag-9,de,Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.
+kiel-10-08,kiel,imprint,2026-10-21,https://kiel.wendelrad.example/impressum,de,"Impressum
+Wendelrad Kiel
+Inhaber: Musterrad Kiel GmbH
+Beispielufer 12, 24103 Kiel
+Telefon 040 66969 103
+E-Mail kiel@wendelrad.example"
+altona-10-06,altona,social,2026-10-22,https://social.example/altona/beitrag-6,de,Die Werkstatt in Hamburg ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei.
+luebeck-10-05,luebeck,social,2026-10-22,https://social.example/luebeck/beitrag-5,de,Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.
+lueneburg-10-08,lueneburg,social,2026-10-22,https://social.example/lueneburg/beitrag-8,de,Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro.
+bremen-10-07,bremen,imprint,2026-10-23,https://bremen.wendelrad.example/impressum,de,"Impressum
+Wendelrad Bremen
+Inhaber: Musterrad Bremen GmbH
+Beispielhof 2, 28195 Bremen
+Telefon 040 66969 106
+E-Mail bremen@wendelrad.example"
+cuxhaven-10-04,cuxhaven,website,2026-10-23,https://cuxhaven.wendelrad.example/seite-4,en,The monthly plan costs 89 euros a month. Servicing and a lock are included.
+flensburg-10-10,flensburg,social,2026-10-23,https://social.example/flensburg/beitrag-10,de,Endlich Wochenende! Endlich Wind! Endlich Zeit für eine Tour!
+cuxhaven-10-05,cuxhaven,social,2026-10-24,https://social.example/cuxhaven/beitrag-5,en,On Sunday we ride to the water together. We meet at 11 in front of the shop.
+husum-10-08,husum,social,2026-10-24,https://social.example/husum/beitrag-8,de,"Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder."
+oldenburg-10-08,oldenburg,social,2026-10-24,https://social.example/oldenburg/beitrag-8,de,Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox.
+sylt-10-07,sylt,social,2026-10-24,https://social.example/sylt/beitrag-7,en,A game-changer for beach days. Ask us for a ride along the dunes.
+altona-10-07,altona,social,2026-10-25,https://social.example/altona/beitrag-7,de,"Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+lueneburg-10-09,lueneburg,social,2026-10-25,https://social.example/lueneburg/beitrag-9,de,Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein.
+sylt-10-08,sylt,website,2026-10-25,https://sylt.wendelrad.example/seite-8,en,"The new model has a battery range of 70 kilometres, enough for the whole island."
+cuxhaven-10-06,cuxhaven,social,2026-10-26,https://social.example/cuxhaven/beitrag-6,en,Our freight bike of the week is called Greta.
+flensburg-10-11,flensburg,social,2026-10-26,https://social.example/flensburg/beitrag-11,de,Testen Sie unser neues Lastenrad. Wir freuen uns auf Ihren Besuch.
+luebeck-10-06,luebeck,imprint,2026-10-26,https://luebeck.wendelrad.example/impressum,de,"Impressum
+Wendelrad Lübeck
+Inhaber: Musterrad Lübeck GmbH
+Beispielgang 9, 23552 Lübeck
+Telefon 040 66969 110
+E-Mail luebeck@wendelrad.example"
+altona-10-08,altona,imprint,2026-10-27,https://altona.wendelrad.example/impressum,de,"Impressum
+Wendelrad Hamburg-Altona
+Inhaber: Musterrad Altona GmbH
+Musterbrücke 40, 22765 Hamburg
+Telefon 040 66969 109
+E-Mail altona@wendelrad.example"
+bremen-10-08,bremen,social,2026-10-27,https://social.example/bremen/beitrag-8,de,Heute lange offen! Kommt mit Hunger! Es gibt Waffeln!
+flensburg-10-12,flensburg,website,2026-10-27,https://flensburg.wendelrad.example/seite-12,de,Mit dem neuen Akku steigt die Reichweite auf 75 Kilometer.
+luebeck-10-07,luebeck,website,2026-10-27,https://luebeck.wendelrad.example/seite-7,de,Der Probemonat kostet 49 Euro. Danach monatlich kündbar.
+cuxhaven-10-07,cuxhaven,social,2026-10-28,https://social.example/cuxhaven/beitrag-7,en,"New baskets have arrived, in green and in grey. They fit every bike we rent out."
+emden-10-02,emden,social,2026-10-28,https://social.example/emden/beitrag-2,de,Die Werkstatt in Emden ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei.
+husum-10-09,husum,social,2026-10-28,https://social.example/husum/beitrag-9,de,Wir suchen Verstärkung in der Werkstatt. Schreib uns an husum@wendelrad.example.
+luebeck-10-08,luebeck,social,2026-10-28,https://social.example/luebeck/beitrag-8,de,Wir suchen Verstärkung in der Werkstatt. Schreib uns an luebeck@wendelrad.example.

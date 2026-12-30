@@ -1,0 +1,9 @@
+- id: brandcheck
+  name: brandcheck
+  description: Check marketing texts against your brand rules.
+  entry: brandcheck check
+  language: python
+  language_version: python3.12
+  types_or: [markdown, plain-text]
+  args: [--no-judge]
+  require_serial: true

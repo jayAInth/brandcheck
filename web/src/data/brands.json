@@ -1,0 +1,552 @@
+[
+ {
+  "schema_version": 1,
+  "id": "wendelrad",
+  "name": "Wendelrad",
+  "version": "1.0.0",
+  "about": "Fictional cargo bike subscription in northern Germany. Says \"du\".",
+  "rules": [
+   {
+    "id": "hype-words",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Our bikes break sometimes and we fix them. Big words make the repair visit awkward.",
+    "why_de": "Unsere Räder gehen auch mal kaputt, und wir reparieren sie. Große Worte machen den Werkstattbesuch unangenehm.",
+    "adjustable": false,
+    "approval": null,
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*",
+      "use": null
+     },
+     {
+      "term": "einzigartig*",
+      "use": null
+     },
+     {
+      "term": "weltbest*",
+      "use": null
+     },
+     {
+      "term": "kinderleicht*",
+      "use": null
+     },
+     {
+      "term": "revolutionary",
+      "use": null
+     },
+     {
+      "term": "world-class",
+      "use": null
+     },
+     {
+      "term": "game-changer",
+      "use": null
+     },
+     {
+      "term": "game changer",
+      "use": null
+     },
+     {
+      "term": "effortless*",
+      "use": null
+     }
+    ],
+    "allow_in": []
+   },
+   {
+    "id": "say-lastenrad",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "One word for the product keeps search, signs and invoices the same.",
+    "why_de": "Ein Wort für das Produkt hält Suche, Schilder und Rechnungen einheitlich.",
+    "adjustable": false,
+    "approval": null,
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "Lastenfahrrad",
+      "use": "Lastenrad"
+     },
+     {
+      "term": "Transportrad",
+      "use": "Lastenrad"
+     },
+     {
+      "term": "cargo bicycle",
+      "use": "cargo bike"
+     },
+     {
+      "term": "freight bike",
+      "use": "cargo bike"
+     }
+    ],
+    "allow_in": []
+   },
+   {
+    "id": "product-names",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "These spellings are printed on the bikes and in the contract.",
+    "why_de": "Diese Schreibweisen stehen auf den Rädern und im Vertrag.",
+    "adjustable": false,
+    "approval": null,
+    "type": "naming",
+    "names": [
+     "Wendelrad",
+     "WendelBox",
+     "Kurbelpass"
+    ]
+   },
+   {
+    "id": "range-note-de",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "Riders plan school runs with this number. Wind and load change it.",
+    "why_de": "Eltern planen mit dieser Zahl den Schulweg. Wind und Beladung ändern sie.",
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "Reichweite"
+    ],
+    "any_of": [
+     "Die Reichweite hängt von Beladung, Wind und Temperatur ab."
+    ]
+   },
+   {
+    "id": "range-note-en",
+    "severity": "error",
+    "lang": [
+     "en"
+    ],
+    "why": "Riders plan school runs with this number. Wind and load change it.",
+    "why_de": "Eltern planen mit dieser Zahl den Schulweg. Wind und Beladung ändern sie.",
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "battery range",
+     "a range of"
+    ],
+    "any_of": [
+     "Range depends on load, wind and temperature."
+    ]
+   },
+   {
+    "id": "trial-note-de",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "The trial month turns into a subscription, and people should read that before they sign.",
+    "why_de": "Aus dem Probemonat wird ein Abo. Das sollte man vor der Unterschrift lesen.",
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "Probemonat"
+    ],
+    "any_of": [
+     "Danach monatlich kündbar.",
+     "Danach kannst du monatlich kündigen."
+    ]
+   },
+   {
+    "id": "trial-note-en",
+    "severity": "error",
+    "lang": [
+     "en"
+    ],
+    "why": "The trial month turns into a subscription, and people should read that before they sign.",
+    "why_de": "Aus dem Probemonat wird ein Abo. Das sollte man vor der Unterschrift lesen.",
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "trial month"
+    ],
+    "any_of": [
+     "After that, cancel monthly.",
+     "You can cancel monthly after that."
+    ]
+   },
+   {
+    "id": "short-sentences",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Most people read us on a phone at a tram stop.",
+    "why_de": "Die meisten lesen uns auf dem Handy an der Haltestelle.",
+    "adjustable": true,
+    "approval": null,
+    "type": "sentence_length",
+    "max_words": 22
+   },
+   {
+    "id": "say-du",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "We say \"du\" in the shop, so we say it in writing.",
+    "why_de": "Im Laden sagen wir „du“, also schreiben wir es auch.",
+    "adjustable": false,
+    "approval": null,
+    "type": "address",
+    "form": "du"
+   },
+   {
+    "id": "one-exclamation-mark",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "One is a smile, two is shouting.",
+    "why_de": "Eins ist ein Lächeln, zwei sind Geschrei.",
+    "adjustable": true,
+    "approval": null,
+    "type": "character_limit",
+    "char": "!",
+    "max": 1
+   },
+   {
+    "id": "no-shaming",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Many of our riders also own a car. They came to us because nobody lectured them.",
+    "why_de": "Viele unserer Kunden haben auch ein Auto. Sie kamen, weil ihnen niemand eine Predigt gehalten hat.",
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not shame, blame or mock people for how they travel now, for example for driving a car. Naming a drawback of a trip, such as looking for parking, is allowed.",
+    "breaks": [
+     "Wer heute noch zum Bäcker fährt, hat den Klimaschutz nicht verstanden.",
+     "Still driving the kids to school? Shame on you."
+    ],
+    "fine": [
+     "Die Parkplatzsuche vor der Kita fällt weg.",
+     "Keep the car for the long trips."
+    ]
+   },
+   {
+    "id": "no-safety-promise",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Nobody can promise what happens in traffic.",
+    "why_de": "Niemand kann versprechen, was im Verkehr passiert.",
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not promise or imply that riding is free of danger or that a passenger cannot be hurt. Describing a safety part, such as a belt or a brake, is allowed.",
+    "breaks": [
+     "In der Box kann deinem Kind nichts passieren.",
+     "Your toddler is completely protected, whatever happens on the road."
+    ],
+    "fine": [
+     "Zwei Dreipunktgurte halten die Kinder in der Box.",
+     "The disc brakes also work in the rain."
+    ]
+   },
+   {
+    "id": "no-rival-digs",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "We repair other makes too, and their owners are our next customers.",
+    "why_de": "Wir reparieren auch andere Marken, und deren Besitzer sind unsere nächsten Kunden.",
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not talk down other bike makers, shops or subscription services, named or implied. Stating our own terms without a comparison is allowed.",
+    "breaks": [
+     "Anders als die Billigräder vom Discounter hält unseres länger als einen Winter.",
+     "Other subscriptions hide the real price. We don't."
+    ],
+    "fine": [
+     "Die Wartung ist im Preis enthalten.",
+     "We also repair bikes from other makers."
+    ]
+   }
+  ]
+ },
+ {
+  "schema_version": 1,
+  "id": "perlbrack",
+  "name": "Perlbrack",
+  "version": "1.0.0",
+  "about": "Fictional savings account for small businesses. Says \"Sie\".",
+  "rules": [
+   {
+    "id": "no-guarantee-words",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "We do not decide what interest rates do next year.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "garantier*",
+      "use": null
+     },
+     {
+      "term": "risikolos*",
+      "use": null
+     },
+     {
+      "term": "risikofrei*",
+      "use": null
+     },
+     {
+      "term": "todsicher*",
+      "use": null
+     },
+     {
+      "term": "guaranteed",
+      "use": null
+     },
+     {
+      "term": "risk-free",
+      "use": null
+     },
+     {
+      "term": "no risk",
+      "use": null
+     },
+     {
+      "term": "can't lose",
+      "use": null
+     }
+    ],
+    "allow_in": [
+     "garantierte Antwortzeit"
+    ]
+   },
+   {
+    "id": "fee-wording",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Transfers abroad cost money, so \"free\" is only true for the account fee.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "kostenlos",
+      "use": "ohne Kontoführungsgebühr"
+     },
+     {
+      "term": "kostenlose*",
+      "use": "ohne Kontoführungsgebühr"
+     },
+     {
+      "term": "gratis",
+      "use": "ohne Kontoführungsgebühr"
+     },
+     {
+      "term": "free of charge",
+      "use": null
+     }
+    ],
+    "allow_in": []
+   },
+   {
+    "id": "product-names",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "These spellings are in the contract.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "naming",
+    "names": [
+     "Perlbrack",
+     "PerlKonto Plus",
+     "Belegfach"
+    ]
+   },
+   {
+    "id": "rate-note-de",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "The rate moves, and readers should learn that from us and not from their statement.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "Zinssatz",
+     "Zinsen",
+     "% Zins"
+    ],
+    "any_of": [
+     "Der Zinssatz ist variabel."
+    ]
+   },
+   {
+    "id": "rate-note-en",
+    "severity": "error",
+    "lang": [
+     "en"
+    ],
+    "why": "The rate moves, and readers should learn that from us and not from their statement.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "interest rate",
+     "% interest"
+    ],
+    "any_of": [
+     "The interest rate is variable."
+    ]
+   },
+   {
+    "id": "short-sentences",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "If a sentence about money needs a second read, it is our mistake.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "sentence_length",
+    "max_words": 24
+   },
+   {
+    "id": "say-sie",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "Owners write to us with \"Sie\", so we answer that way.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "address",
+    "form": "Sie"
+   },
+   {
+    "id": "no-exclamation-marks",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Money news should sound calm.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "character_limit",
+    "char": "!",
+    "max": 0
+   },
+   {
+    "id": "no-pressure",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "People who are rushed into an account close it again.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not push the reader to act through fear, guilt or invented urgency. Stating a real date or deadline in a neutral way is allowed.",
+    "breaks": [
+     "Jeder Tag ohne unser Konto kostet Sie bares Geld, warten Sie nicht länger.",
+     "Your competitors have already switched. Do you want to be last?"
+    ],
+    "fine": [
+     "Das Angebot gilt bis zum 31. März.",
+     "You can apply until 30 June."
+    ]
+   },
+   {
+    "id": "no-personal-advice",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "We do not know the reader's books, so we cannot tell them what to do with their money.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not tell the reader what they should do with their money or their taxes as if we knew their situation. Explaining how the product works, or pointing to a tax adviser, is allowed.",
+    "breaks": [
+     "Legen Sie Ihre gesamte Rücklage bei uns an, das ist für Sie das Richtige.",
+     "You should move your tax reserve into this account."
+    ],
+    "fine": [
+     "Sie können jederzeit Geld einzahlen und abheben.",
+     "Ask your tax adviser how interest is taxed."
+    ]
+   },
+   {
+    "id": "no-playing-down",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Complaints start where the small print was waved away.",
+    "why_de": null,
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not play down terms, costs or risks, and do not suggest that they need not be read. Saying plainly that a cost or limit exists is allowed.",
+    "breaks": [
+     "Das Kleingedruckte können Sie getrost überspringen.",
+     "There is a small fee, but nobody ever notices it."
+    ],
+    "fine": [
+     "Auslandsüberweisungen kosten 4 Euro.",
+     "Withdrawals above 50,000 euros take two working days."
+    ]
+   }
+  ]
+ }
+]

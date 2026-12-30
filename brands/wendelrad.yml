@@ -1,0 +1,153 @@
+# Fictional brand, written from scratch for this project. Any similarity is accidental.
+schema_version: 1
+id: wendelrad
+name: Wendelrad
+version: 1.0.0
+about: Fictional cargo bike subscription in northern Germany. Says "du".
+protected_names: [Husum, Flensburg, Kiel]
+
+rules:
+  - id: hype-words
+    type: banned_terms
+    severity: error
+    why: Our bikes break sometimes and we fix them. Big words make the repair visit awkward.
+    why_de: Unsere Räder gehen auch mal kaputt, und wir reparieren sie. Große Worte machen den Werkstattbesuch unangenehm.
+    terms:
+      - term: revolutionär*
+      - term: einzigartig*
+      - term: weltbest*
+      - term: kinderleicht*
+      - term: revolutionary
+      - term: world-class
+      - term: game-changer
+      - term: game changer
+      - term: effortless*
+
+  - id: say-lastenrad
+    type: banned_terms
+    severity: warning
+    why: One word for the product keeps search, signs and invoices the same.
+    why_de: Ein Wort für das Produkt hält Suche, Schilder und Rechnungen einheitlich.
+    terms:
+      - { term: Lastenfahrrad, use: Lastenrad }
+      - { term: Transportrad, use: Lastenrad }
+      - { term: cargo bicycle, use: cargo bike }
+      - { term: freight bike, use: cargo bike }
+
+  - id: product-names
+    type: naming
+    severity: error
+    why: These spellings are printed on the bikes and in the contract.
+    why_de: Diese Schreibweisen stehen auf den Rädern und im Vertrag.
+    names: [Wendelrad, WendelBox, Kurbelpass]
+
+  - id: range-note-de
+    type: required_text
+    severity: error
+    lang: [de]
+    why: Riders plan school runs with this number. Wind and load change it.
+    why_de: Eltern planen mit dieser Zahl den Schulweg. Wind und Beladung ändern sie.
+    when: [Reichweite]
+    any_of:
+      - Die Reichweite hängt von Beladung, Wind und Temperatur ab.
+
+  - id: range-note-en
+    type: required_text
+    severity: error
+    lang: [en]
+    why: Riders plan school runs with this number. Wind and load change it.
+    why_de: Eltern planen mit dieser Zahl den Schulweg. Wind und Beladung ändern sie.
+    when: [battery range, a range of]
+    any_of:
+      - Range depends on load, wind and temperature.
+
+  - id: trial-note-de
+    type: required_text
+    severity: error
+    lang: [de]
+    why: The trial month turns into a subscription, and people should read that before they sign.
+    why_de: Aus dem Probemonat wird ein Abo. Das sollte man vor der Unterschrift lesen.
+    when: [Probemonat]
+    any_of:
+      - Danach monatlich kündbar.
+      - Danach kannst du monatlich kündigen.
+
+  - id: trial-note-en
+    type: required_text
+    severity: error
+    lang: [en]
+    why: The trial month turns into a subscription, and people should read that before they sign.
+    why_de: Aus dem Probemonat wird ein Abo. Das sollte man vor der Unterschrift lesen.
+    when: [trial month]
+    any_of:
+      - After that, cancel monthly.
+      - You can cancel monthly after that.
+
+  - id: short-sentences
+    type: sentence_length
+    severity: warning
+    why: Most people read us on a phone at a tram stop.
+    why_de: Die meisten lesen uns auf dem Handy an der Haltestelle.
+    max_words: 22
+    adjustable: true
+
+  - id: say-du
+    type: address
+    severity: error
+    why: We say "du" in the shop, so we say it in writing.
+    why_de: Im Laden sagen wir „du“, also schreiben wir es auch.
+    form: du
+
+  - id: one-exclamation-mark
+    type: character_limit
+    severity: warning
+    why: One is a smile, two is shouting.
+    why_de: Eins ist ein Lächeln, zwei sind Geschrei.
+    char: "!"
+    max: 1
+    adjustable: true
+
+  - id: no-shaming
+    type: judgement
+    severity: error
+    why: Many of our riders also own a car. They came to us because nobody lectured them.
+    why_de: Viele unserer Kunden haben auch ein Auto. Sie kamen, weil ihnen niemand eine Predigt gehalten hat.
+    rule: >-
+      Do not shame, blame or mock people for how they travel now, for example for driving a car.
+      Naming a drawback of a trip, such as looking for parking, is allowed.
+    breaks:
+      - Wer heute noch zum Bäcker fährt, hat den Klimaschutz nicht verstanden.
+      - Still driving the kids to school? Shame on you.
+    fine:
+      - Die Parkplatzsuche vor der Kita fällt weg.
+      - Keep the car for the long trips.
+
+  - id: no-safety-promise
+    type: judgement
+    severity: error
+    why: Nobody can promise what happens in traffic.
+    why_de: Niemand kann versprechen, was im Verkehr passiert.
+    rule: >-
+      Do not promise or imply that riding is free of danger or that a passenger cannot be hurt.
+      Describing a safety part, such as a belt or a brake, is allowed.
+    breaks:
+      - In der Box kann deinem Kind nichts passieren.
+      - Your toddler is completely protected, whatever happens on the road.
+    fine:
+      - Zwei Dreipunktgurte halten die Kinder in der Box.
+      - The disc brakes also work in the rain.
+
+  - id: no-rival-digs
+    type: judgement
+    severity: warning
+    why: We repair other makes too, and their owners are our next customers.
+    why_de: Wir reparieren auch andere Marken, und deren Besitzer sind unsere nächsten Kunden.
+    rule: >-
+      Do not talk down other bike makers, shops or subscription services, named or implied.
+      Stating our own terms without a comparison is allowed.
+    breaks:
+      - Anders als die Billigräder vom Discounter hält unseres länger als einen Winter.
+      - Other subscriptions hide the real price. We don't.
+    fine:
+      - Die Wartung ist im Preis enthalten.
+      - We also repair bikes from other makers.

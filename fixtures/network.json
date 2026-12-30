@@ -1,0 +1,4275 @@
+{
+ "items": [
+  {
+   "location": "husum",
+   "date": "2026-10-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Husum\nInhaber: Musterrad Husum GmbH\nMusterkai 3, 25813 Husum\nTelefon 040 66969 101\nE-Mail husum@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-07",
+   "channel": "social",
+   "lang": "de",
+   "text": "Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-08",
+   "channel": "social",
+   "lang": "de",
+   "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-11",
+   "channel": "social",
+   "lang": "de",
+   "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-15",
+   "channel": "website",
+   "lang": "de",
+   "text": "Unser Laden liegt in der Musterkai 3, 25813 Husum. Der Hof ist über die Rampe erreichbar.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-19",
+   "channel": "offer",
+   "lang": "de",
+   "text": "Am Hafen gilt der Hafentarif: ein Tag für 7 Euro, solange Räder da sind.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-20",
+   "channel": "website",
+   "lang": "de",
+   "text": "Die Reichweite liegt bei 70 Kilometern. Die Reichweite hängt von Beladung, Wind und Temperatur ab.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-24",
+   "channel": "social",
+   "lang": "de",
+   "text": "Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-28",
+   "channel": "social",
+   "lang": "de",
+   "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an husum@wendelrad.example.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-03",
+   "channel": "website",
+   "lang": "de",
+   "text": "Ruf uns an unter 040 66969 192, wir sind bis 18 Uhr da.",
+   "findings": [
+    [
+     "contact-details",
+     17,
+     30,
+     "The location record says 040 66969 102."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-07",
+   "channel": "website",
+   "lang": "de",
+   "text": "Das Monatsabo gibt es bei uns für 79 Euro im Monat. Schloss inklusive.",
+   "findings": [
+    [
+     "offer-list",
+     34,
+     41,
+     "The offer list says 89 for \"Monthly plan\", not 79 Euro."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-09",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Flensburg\nInhaber: Musterrad Flensburg GmbH\nProbenweg 12, 24937 Flensburg\nTelefon 040 66969 102\nE-Mail flensburg@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-11",
+   "channel": "social",
+   "lang": "de",
+   "text": "Wer für zwei Brötchen den Motor anlässt, dem ist nicht zu helfen. Wir haben Räder.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-13",
+   "channel": "offer",
+   "lang": "de",
+   "text": "Nur bei uns: 30 % Rabatt auf jede Reparatur bis Monatsende.",
+   "findings": [
+    [
+     "offer-list",
+     13,
+     17,
+     "30 % is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-14",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die Wendelbox passt sogar in den Fahrstuhl. Wir haben es ausprobiert.",
+   "findings": [
+    [
+     "product-names",
+     4,
+     13,
+     "The name is written \"WendelBox\"."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-16",
+   "channel": "social",
+   "lang": "de",
+   "text": "Revolutionäres Fahrgefühl für ganz Flensburg. Hol dir jetzt dein Lastenrad.",
+   "findings": [
+    [
+     "hype-words",
+     0,
+     14,
+     "\"Revolutionäres\" is on the list of words to avoid."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-19",
+   "channel": "website",
+   "lang": "de",
+   "text": "Unser Laden liegt in der Probenweg 12, 24937 Flensburg. Der Hof ist über die Rampe erreichbar.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-21",
+   "channel": "social",
+   "lang": "de",
+   "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-23",
+   "channel": "social",
+   "lang": "de",
+   "text": "Endlich Wochenende! Endlich Wind! Endlich Zeit für eine Tour!",
+   "findings": [
+    [
+     "one-exclamation-mark",
+     32,
+     33,
+     "At most 1 \"!\" per text."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-26",
+   "channel": "social",
+   "lang": "de",
+   "text": "Testen Sie unser neues Lastenrad. Wir freuen uns auf Ihren Besuch.",
+   "findings": [
+    [
+     "say-du",
+     7,
+     10,
+     "This brand says \"du\"."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-27",
+   "channel": "website",
+   "lang": "de",
+   "text": "Mit dem neuen Akku steigt die Reichweite auf 75 Kilometer.",
+   "findings": [
+    [
+     "range-note-de",
+     30,
+     40,
+     "\"Reichweite\" needs this note in the same text: \"Die Reichweite hängt von Beladung, Wind und Temperatur ab.\""
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-01",
+   "channel": "social",
+   "lang": "de",
+   "text": "Der Radladen Wendelrad Kiel macht vom 23. bis zum 26. des Monats Pause.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-04",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-06",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die Werkstatt in Kiel ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-07",
+   "channel": "offer",
+   "lang": "de",
+   "text": "Herbstaktion: Der erste Monat mit der WendelBox kostet 59 Euro. Das gilt bis zum 31. Oktober.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-13",
+   "channel": "website",
+   "lang": "de",
+   "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-19",
+   "channel": "website",
+   "lang": "de",
+   "text": "Das Monatsabo kostet 89 Euro im Monat. Wartung und Schloss sind dabei.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-20",
+   "channel": "social",
+   "lang": "de",
+   "text": "Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-21",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Kiel\nInhaber: Musterrad Kiel GmbH\nBeispielufer 12, 24103 Kiel\nTelefon 040 66969 103\nE-Mail kiel@wendelrad.example",
+   "findings": [
+    [
+     "contact-details",
+     54,
+     69,
+     "The location record says Beispielufer 21."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-05",
+   "channel": "imprint",
+   "lang": "en",
+   "text": "Imprint\nWendelrad Sylt\nOwner: Musterrad Sylt GmbH\nTestdüne 5, 25980 Westerland\nPhone 040 66969 104\nEmail sylt@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-12",
+   "channel": "social",
+   "lang": "en",
+   "text": "The workshop is open again from Tuesday to Saturday. Just come by.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-15",
+   "channel": "social",
+   "lang": "en",
+   "text": "Rain does not have to stop you. We show you how to fit the cover in a minute.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-16",
+   "channel": "website",
+   "lang": "en",
+   "text": "With the Kurbelpass you can borrow a bike at any station. It costs 29 euros a month.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-19",
+   "channel": "website",
+   "lang": "en",
+   "text": "The monthly plan costs 89 euros a month. Servicing and a lock are included.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-20",
+   "channel": "website",
+   "lang": "en",
+   "text": "You can reach Wendelrad Sylt on 040 66969 104. Nobody answers on Mondays.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-24",
+   "channel": "social",
+   "lang": "en",
+   "text": "A game-changer for beach days. Ask us for a ride along the dunes.",
+   "findings": [
+    [
+     "hype-words",
+     2,
+     14,
+     "\"game-changer\" is on the list of words to avoid."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-25",
+   "channel": "website",
+   "lang": "en",
+   "text": "The new model has a battery range of 70 kilometres, enough for the whole island.",
+   "findings": [
+    [
+     "range-note-en",
+     20,
+     33,
+     "\"battery range\" needs this note in the same text: \"Range depends on load, wind and temperature.\""
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-03",
+   "channel": "website",
+   "lang": "de",
+   "text": "Fragen? Unsere Nummer ist 040/66969-150. Wir rufen auch zurück.",
+   "findings": [
+    [
+     "contact-details",
+     26,
+     39,
+     "The location record says 040 66969 105."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-05",
+   "channel": "website",
+   "lang": "de",
+   "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-06",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Oldenburg\nInhaber: Musterrad Oldenburg GmbH\nMusterallee 8, 26121 Oldenburg\nTelefon 040 66969 105\nE-Mail oldenburg@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-08",
+   "channel": "social",
+   "lang": "de",
+   "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro.",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-10",
+   "channel": "social",
+   "lang": "de",
+   "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat.",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-16",
+   "channel": "social",
+   "lang": "de",
+   "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-17",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein.",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-24",
+   "channel": "social",
+   "lang": "de",
+   "text": "Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-01",
+   "channel": "social",
+   "lang": "de",
+   "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-02",
+   "channel": "social",
+   "lang": "de",
+   "text": "Der Freimarkt ist da! Wir parken dein Rad! Kostet nichts, macht Spaß!",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-10",
+   "channel": "social",
+   "lang": "de",
+   "text": "Frage der Woche: Was war das Seltsamste, das du je mit dem Rad transportiert hast?",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-12",
+   "channel": "social",
+   "lang": "de",
+   "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-16",
+   "channel": "social",
+   "lang": "de",
+   "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-19",
+   "channel": "website",
+   "lang": "de",
+   "text": "Du erreichst Wendelrad Bremen unter 040 66969 106. Montags ist das Telefon nicht besetzt.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-23",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Bremen\nInhaber: Musterrad Bremen GmbH\nBeispielhof 2, 28195 Bremen\nTelefon 040 66969 106\nE-Mail bremen@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-27",
+   "channel": "social",
+   "lang": "de",
+   "text": "Heute lange offen! Kommt mit Hunger! Es gibt Waffeln!",
+   "findings": []
+  },
+  {
+   "location": "emden",
+   "date": "2026-10-14",
+   "channel": "social",
+   "lang": "de",
+   "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm.",
+   "findings": []
+  },
+  {
+   "location": "emden",
+   "date": "2026-10-28",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die Werkstatt in Emden ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-07",
+   "channel": "website",
+   "lang": "de",
+   "text": "Unser Laden liegt in der Musterbrücke 40, 22765 Hamburg. Der Hof ist über die Rampe erreichbar.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-09",
+   "channel": "website",
+   "lang": "de",
+   "text": "Seit März heißt der Radhof Altona nicht mehr nur Radhof, aber alle sagen es noch.",
+   "findings": [
+    [
+     "location-name",
+     20,
+     33,
+     "Write \"Wendelrad Hamburg-Altona\" instead of \"Radhof Altona\"."
+    ]
+   ]
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-13",
+   "channel": "social",
+   "lang": "de",
+   "text": "Willkommen bei Wendelrad Hamburg Altona. Der Kaffee ist fertig.",
+   "findings": [
+    [
+     "location-name",
+     15,
+     39,
+     "The name is written \"Wendelrad Hamburg-Altona\"."
+    ]
+   ]
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-14",
+   "channel": "social",
+   "lang": "de",
+   "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-21",
+   "channel": "social",
+   "lang": "de",
+   "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-22",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die Werkstatt in Hamburg ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-25",
+   "channel": "social",
+   "lang": "de",
+   "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-27",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Hamburg-Altona\nInhaber: Musterrad Altona GmbH\nMusterbrücke 40, 22765 Hamburg\nTelefon 040 66969 109\nE-Mail altona@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-02",
+   "channel": "social",
+   "lang": "de",
+   "text": "Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-09",
+   "channel": "social",
+   "lang": "de",
+   "text": "Der Discounter verkauft jetzt auch Lastenräder. Viel Glück beim Bremsen.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-19",
+   "channel": "website",
+   "lang": "de",
+   "text": "Unser Rahmen hält jeden Aufprall aus. Dein Kind steigt immer lachend aus.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-20",
+   "channel": "social",
+   "lang": "de",
+   "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-22",
+   "channel": "social",
+   "lang": "de",
+   "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-26",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Lübeck\nInhaber: Musterrad Lübeck GmbH\nBeispielgang 9, 23552 Lübeck\nTelefon 040 66969 110\nE-Mail luebeck@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-27",
+   "channel": "website",
+   "lang": "de",
+   "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-28",
+   "channel": "social",
+   "lang": "de",
+   "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an luebeck@wendelrad.example.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-06",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die Werkstatt in Lüneburg ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-08",
+   "channel": "website",
+   "lang": "de",
+   "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-09",
+   "channel": "website",
+   "lang": "de",
+   "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-12",
+   "channel": "social",
+   "lang": "de",
+   "text": "Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-17",
+   "channel": "social",
+   "lang": "de",
+   "text": "Kinderleicht zu fahren, auch mit vollem Korb.",
+   "findings": [
+    [
+     "hype-words",
+     0,
+     12,
+     "\"Kinderleicht\" is on the list of words to avoid."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-18",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Lüneburg\nInhaber: Musterrad Lüneburg GmbH\nProbenmarkt 14, 21335 Lüneburg\nTelefon 040 66969 111\nE-Mail lueneburg@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-20",
+   "channel": "social",
+   "lang": "de",
+   "text": "Auf dem Markt in Lüneburg stehen wir am Samstag neben dem Käsestand.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-22",
+   "channel": "social",
+   "lang": "de",
+   "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-25",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-04",
+   "channel": "social",
+   "lang": "en",
+   "text": "Looking for a job with oily hands? Write to cuxhaven@wendelrad.example.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-07",
+   "channel": "website",
+   "lang": "en",
+   "text": "With the Kurbelpass you can borrow a bike at any station. It costs 29 euros a month.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-21",
+   "channel": "imprint",
+   "lang": "en",
+   "text": "Imprint\nWendelrad Cuxhaven\nOwner: Musterrad Cuxhaven GmbH\nTestmole 6, 27472 Cuxhaven\nPhone 040 66969 112\nEmail cuxhaven@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-23",
+   "channel": "website",
+   "lang": "en",
+   "text": "The monthly plan costs 89 euros a month. Servicing and a lock are included.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-24",
+   "channel": "social",
+   "lang": "en",
+   "text": "On Sunday we ride to the water together. We meet at 11 in front of the shop.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-26",
+   "channel": "social",
+   "lang": "en",
+   "text": "Our freight bike of the week is called Greta.",
+   "findings": [
+    [
+     "say-lastenrad",
+     4,
+     16,
+     "Write \"cargo bike\" instead of \"freight bike\"."
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-28",
+   "channel": "social",
+   "lang": "en",
+   "text": "New baskets have arrived, in green and in grey. They fit every bike we rent out.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-05",
+   "channel": "social",
+   "lang": "de",
+   "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-15",
+   "channel": "social",
+   "lang": "de",
+   "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-16",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-17",
+   "channel": "social",
+   "lang": "de",
+   "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an husum@wendelrad.example.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-19",
+   "channel": "social",
+   "lang": "de",
+   "text": "Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-22",
+   "channel": "offer",
+   "lang": "de",
+   "text": "Winterwochen: 15 % Rabatt auf die Inspektion, bis zum 20. Dezember.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-24",
+   "channel": "website",
+   "lang": "de",
+   "text": "Du erreichst Wendelrad Husum unter 040 66969 101. Montags ist das Telefon nicht besetzt.",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-26",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Husum\nInhaber: Musterrad Husum GmbH\nMusterkai 3, 25813 Husum\nTelefon 040 66969 101\nE-Mail husum@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-11-28",
+   "channel": "social",
+   "lang": "de",
+   "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-03",
+   "channel": "website",
+   "lang": "de",
+   "text": "Unser Laden liegt in der Probenweg 12, 24937 Flensburg. Der Hof ist über die Rampe erreichbar.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-04",
+   "channel": "website",
+   "lang": "de",
+   "text": "Du erreichst Wendelrad Flensburg unter 040 66969 102. Montags ist das Telefon nicht besetzt.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-06",
+   "channel": "social",
+   "lang": "de",
+   "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-13",
+   "channel": "social",
+   "lang": "de",
+   "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-14",
+   "channel": "social",
+   "lang": "de",
+   "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-15",
+   "channel": "social",
+   "lang": "de",
+   "text": "Der Radladen Wendelrad Flensburg macht vom 23. bis zum 26. des Monats Pause.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-16",
+   "channel": "social",
+   "lang": "de",
+   "text": "Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-18",
+   "channel": "social",
+   "lang": "de",
+   "text": "Unser Transportrad des Monats ist rot und heißt Hilde.",
+   "findings": [
+    [
+     "say-lastenrad",
+     6,
+     18,
+     "Write \"Lastenrad\" instead of \"Transportrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-19",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Flensburg\nInhaber: Musterrad Flensburg GmbH\nProbenweg 12, 24937 Flensburg\nTelefon 040 66969 102\nE-Mail flensburg@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-23",
+   "channel": "social",
+   "lang": "de",
+   "text": "Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-26",
+   "channel": "social",
+   "lang": "de",
+   "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat.",
+   "findings": []
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-11-28",
+   "channel": "social",
+   "lang": "de",
+   "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-04",
+   "channel": "website",
+   "lang": "de",
+   "text": "Du erreichst Wendelrad Kiel unter 040 66969 103. Montags ist das Telefon nicht besetzt.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-08",
+   "channel": "social",
+   "lang": "de",
+   "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-16",
+   "channel": "social",
+   "lang": "de",
+   "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-17",
+   "channel": "social",
+   "lang": "de",
+   "text": "Unsere Herbstaktion ist vorbei. Danke an alle, die dabei waren.",
+   "findings": [
+    [
+     "offer-list",
+     7,
+     19,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-19",
+   "channel": "website",
+   "lang": "de",
+   "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-20",
+   "channel": "social",
+   "lang": "de",
+   "text": "Bei Regen hilft das Verdeck. Wir zeigen dir, wie es in einer Minute sitzt.",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-25",
+   "channel": "website",
+   "lang": "de",
+   "text": "Noch bis Sonntag: den ersten Monat zum Herbstpreis von 59 Euro sichern.",
+   "findings": [
+    [
+     "offer-list",
+     55,
+     62,
+     "59 Euro is not on the current offer list. The offer \"Autumn offer\" ended on 2026-10-31."
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-26",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Kiel\nInhaber: Musterrad Kiel GmbH\nBeispielufer 21, 24103 Kiel\nTelefon 040 66969 103\nE-Mail kiel@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "kiel",
+   "date": "2026-11-27",
+   "channel": "offer",
+   "lang": "de",
+   "text": "Herbstaktion: Der erste Monat mit der WendelBox kostet 59 Euro. Komm vorbei.",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2026-11-04",
+   "channel": "social",
+   "lang": "en",
+   "text": "Dinner tip: the fish stall next door has soup for 6 euros after five.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-11-06",
+   "channel": "social",
+   "lang": "en",
+   "text": "On Sunday we ride to the water together. We meet at 11 in front of the shop.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-11-07",
+   "channel": "website",
+   "lang": "en",
+   "text": "The day rental is 12 euros in the holiday season.",
+   "findings": [
+    [
+     "offer-list",
+     18,
+     26,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2026-11-11",
+   "channel": "website",
+   "lang": "en",
+   "text": "With the Kurbelpass you can borrow a bike at any station. It costs 29 euros a month.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-11-20",
+   "channel": "social",
+   "lang": "en",
+   "text": "We repair other makes too, as long as they have two or three wheels.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-11-23",
+   "channel": "social",
+   "lang": "en",
+   "text": "Whatever the traffic does, nothing can happen to your kids in our box.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-11-24",
+   "channel": "website",
+   "lang": "en",
+   "text": "You can reach Wendelrad Sylt on 040 66969 104. Nobody answers on Mondays.",
+   "findings": []
+  },
+  {
+   "location": "sylt",
+   "date": "2026-11-27",
+   "channel": "imprint",
+   "lang": "en",
+   "text": "Imprint\nWendelrad Sylt\nOwner: Musterrad Sylt GmbH\nTestdüne 5, 25980 Westerland\nPhone 040 66969 104\nEmail sylt@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-11-01",
+   "channel": "social",
+   "lang": "de",
+   "text": "Den Anhänger hat die Tischlerei nebenan gebaut. Du erreichst sie unter 040 66969 777.",
+   "findings": [
+    [
+     "contact-details",
+     71,
+     84,
+     "The location record says 040 66969 105."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-11-02",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Oldenburg\nInhaber: Musterrad Oldenburg GmbH\nMusterallee 8, 26121 Oldenburg\nTelefon 040 66969 105\nE-Mail oldenburg@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-11-16",
+   "channel": "website",
+   "lang": "de",
+   "text": "Die Reichweite liegt bei 70 Kilometern. Die Reichweite hängt von Beladung, Wind und Temperatur ab.",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-11-17",
+   "channel": "website",
+   "lang": "de",
+   "text": "Schreib uns an laden-oldenburg@post.example, wir antworten am selben Tag.",
+   "findings": [
+    [
+     "contact-details",
+     15,
+     43,
+     "The location record says oldenburg@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-11-18",
+   "channel": "website",
+   "lang": "de",
+   "text": "Fragen? Unsere Nummer ist 040/66969-150. Wir rufen auch zurück.",
+   "findings": [
+    [
+     "contact-details",
+     26,
+     39,
+     "The location record says 040 66969 105."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-11-19",
+   "channel": "social",
+   "lang": "de",
+   "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei.",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-11-20",
+   "channel": "website",
+   "lang": "de",
+   "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.",
+   "findings": []
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-11-25",
+   "channel": "social",
+   "lang": "de",
+   "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-11-06",
+   "channel": "social",
+   "lang": "de",
+   "text": "Frage der Woche: Was war das Seltsamste, das du je mit dem Rad transportiert hast?",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-11-07",
+   "channel": "website",
+   "lang": "de",
+   "text": "Das Monatsabo kostet 89 Euro im Monat. Wartung und Schloss sind dabei.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-11-12",
+   "channel": "social",
+   "lang": "de",
+   "text": "Letzter Tag! Bringt eure Räder! Wir haben noch Waffeln!",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-11-13",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Bremen\nInhaber: Musterrad Bremen GmbH\nBeispielhof 2, 28195 Bremen\nTelefon 040 66969 106\nE-Mail bremen@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-11-14",
+   "channel": "social",
+   "lang": "de",
+   "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an bremen@wendelrad.example.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-11-15",
+   "channel": "social",
+   "lang": "de",
+   "text": "Los! Los! Los! Los! Der Lichtertag beginnt um vier.",
+   "findings": [
+    [
+     "one-exclamation-mark",
+     18,
+     19,
+     "At most 3 \"!\" per text."
+    ]
+   ]
+  },
+  {
+   "location": "bremen",
+   "date": "2026-11-23",
+   "channel": "website",
+   "lang": "de",
+   "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat.",
+   "findings": []
+  },
+  {
+   "location": "bremen",
+   "date": "2026-11-28",
+   "channel": "social",
+   "lang": "de",
+   "text": "Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox.",
+   "findings": []
+  },
+  {
+   "location": "emden",
+   "date": "2026-11-05",
+   "channel": "social",
+   "lang": "de",
+   "text": "Das weltbeste Lastenrad steht jetzt auch in Emden.",
+   "findings": [
+    [
+     "hype-words",
+     4,
+     13,
+     "\"weltbeste\" is on the list of words to avoid."
+    ]
+   ]
+  },
+  {
+   "location": "emden",
+   "date": "2026-11-11",
+   "channel": "social",
+   "lang": "de",
+   "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an emden@wendelrad.example.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-11-09",
+   "channel": "offer",
+   "lang": "de",
+   "text": "Black Friday im Radladen: ein Fünftel weniger auf das Monatsabo.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-11-11",
+   "channel": "social",
+   "lang": "de",
+   "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an altona@wendelrad.example.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-11-14",
+   "channel": "social",
+   "lang": "de",
+   "text": "Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-11-17",
+   "channel": "website",
+   "lang": "de",
+   "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-11-18",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Hamburg-Altona\nInhaber: Musterrad Altona GmbH\nMusterbrücke 40, 22765 Hamburg\nTelefon 040 66969 109\nE-Mail altona@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-11-23",
+   "channel": "offer",
+   "lang": "de",
+   "text": "Winterwochen: 15 % Rabatt auf die Inspektion, bis zum 20. Dezember.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-11-25",
+   "channel": "social",
+   "lang": "de",
+   "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro.",
+   "findings": []
+  },
+  {
+   "location": "altona",
+   "date": "2026-11-28",
+   "channel": "social",
+   "lang": "de",
+   "text": "Der Radhof Altona lädt zum Kürbisschnitzen ein. Messer bringen wir mit.",
+   "findings": [
+    [
+     "location-name",
+     4,
+     17,
+     "Write \"Wendelrad Hamburg-Altona\" instead of \"Radhof Altona\"."
+    ]
+   ]
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-11-01",
+   "channel": "social",
+   "lang": "de",
+   "text": "Stau auf der Brücke, und mittendrin die üblichen Einzelsitzer. Peinlich, oder?",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-11-10",
+   "channel": "social",
+   "lang": "de",
+   "text": "Heute war die Brücke zu. Mit dem Rad kamen wir über den Steg, mit dem Auto half nur Radio.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-11-18",
+   "channel": "social",
+   "lang": "de",
+   "text": "Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-11-22",
+   "channel": "website",
+   "lang": "de",
+   "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-11-23",
+   "channel": "social",
+   "lang": "de",
+   "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-11-24",
+   "channel": "social",
+   "lang": "de",
+   "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat.",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-11-26",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Lübeck\nInhaber: Musterrad Lübeck GmbH\nBeispielgang 9, 23552 Lübeck\nTelefon 040 66969 110\nE-Mail luebeck@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-11-27",
+   "channel": "website",
+   "lang": "de",
+   "text": "Das Monatsabo kostet 89 Euro im Monat. Wartung und Schloss sind dabei.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-02",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum\nWendelrad Lüneburg\nProbenmarkt 14, 21335 Lüneburg\nE-Mail lueneburg@wendelrad.example",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, phone."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-04",
+   "channel": "offer",
+   "lang": "de",
+   "text": "Hafentarif jetzt auch bei uns: ein Tag für 7 Euro.",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     10,
+     "The offer \"Harbour rate\" is not released for this location."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-07",
+   "channel": "social",
+   "lang": "de",
+   "text": "Neue Körbe sind da, in Grün und in Grau. Sie passen auf jedes Lastenrad von uns.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-12",
+   "channel": "website",
+   "lang": "de",
+   "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-14",
+   "channel": "social",
+   "lang": "de",
+   "text": "Sichern Sie sich Ihren Platz beim Reparaturtag.",
+   "findings": [
+    [
+     "say-du",
+     8,
+     11,
+     "This brand says \"du\"."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-15",
+   "channel": "website",
+   "lang": "de",
+   "text": "Zum Stadtfest kostet der Eintritt 5 Euro, das Radparken ist frei.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-17",
+   "channel": "social",
+   "lang": "de",
+   "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden.",
+   "findings": []
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-20",
+   "channel": "website",
+   "lang": "de",
+   "text": "Der Kurbel-Pass gilt auch in Lüneburg.",
+   "findings": [
+    [
+     "product-names",
+     4,
+     15,
+     "The name is written \"Kurbelpass\"."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-11-28",
+   "channel": "website",
+   "lang": "de",
+   "text": "Im Probemonat fährst du für 49 Euro, so viel du willst.",
+   "findings": [
+    [
+     "trial-note-de",
+     3,
+     13,
+     "\"Probemonat\" needs this note in the same text: \"Danach monatlich kündbar.\""
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-11-04",
+   "channel": "social",
+   "lang": "en",
+   "text": "Rain does not have to stop you. We show you how to fit the cover in a minute.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-11-08",
+   "channel": "offer",
+   "lang": "en",
+   "text": "Autumn offer: your first month with the WendelBox for 59 euros.",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-11-10",
+   "channel": "website",
+   "lang": "en",
+   "text": "The monthly plan costs 89 euros a month. Servicing and a lock are included.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-11-16",
+   "channel": "website",
+   "lang": "en",
+   "text": "Start your trial month for 49 euros. Pick up the keys at the counter.",
+   "findings": [
+    [
+     "trial-note-en",
+     11,
+     22,
+     "\"trial month\" needs this note in the same text: \"After that, cancel monthly.\""
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-11-17",
+   "channel": "social",
+   "lang": "en",
+   "text": "New baskets have arrived, in green and in grey. They fit every bike we rent out.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-11-20",
+   "channel": "social",
+   "lang": "en",
+   "text": "A bike for the day is 9 euros at every station. Bring some ID.",
+   "findings": []
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-11-25",
+   "channel": "imprint",
+   "lang": "en",
+   "text": "Imprint\nWendelrad Cuxhaven\nOwner: Musterrad Cuxhaven GmbH\nTestmole 6, 27472 Cuxhaven\nPhone 040 66969 112\nEmail cuxhaven@wendelrad.example",
+   "findings": []
+  },
+  {
+   "location": "husum",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Musterrad Kiel GmbH am 01-05-2026 🚲 day rental for 12 euros am 01-05-2026 Das Rad kostet 1.299,00 Euro. Herbstaktion: 59 Euro!",
+   "findings": [
+    [
+     "offer-list",
+     51,
+     59,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ],
+    [
+     "offer-list",
+     89,
+     102,
+     "The offer list says 9 for \"Day rental\", not 1.299,00 Euro."
+    ],
+    [
+     "offer-list",
+     104,
+     116,
+     "The offer \"Autumn offer\" starts on 2026-09-15."
+    ]
+   ]
+  },
+  {
+   "location": "husum",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "wendelrad kiel day rental for 12 euros Musterrad Kiel GmbH Das Rad kostet 1.299,00 Euro. Das Monatsabo kostet 79,90 €. wendelrad kiel Ruf 040 66969 103",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "product-names",
+     0,
+     9,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "offer-list",
+     30,
+     38,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ],
+    [
+     "offer-list",
+     74,
+     87,
+     "The offer list says 9 for \"Day rental\", not 1.299,00 Euro."
+    ],
+    [
+     "offer-list",
+     110,
+     117,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "product-names",
+     119,
+     128,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     138,
+     151,
+     "The location record says 040 66969 101."
+    ]
+   ]
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "Wendelrad Hamburg Altona Wendelrad Hamburg Altona Herbstaktion: 59 Euro! Winterwochen, 15% Rabatt. +49 (0)40 / 66969-104 Das Rad kostet 1.299,00 Euro. am 01-05-2026",
+   "findings": [
+    [
+     "offer-list",
+     73,
+     85,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ],
+    [
+     "contact-details",
+     99,
+     120,
+     "The location record says 040 66969 101."
+    ]
+   ]
+  },
+  {
+   "location": "husum",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "20 Prozent Nachlass 🚲 €89 im Monatsabo. Musterrad Kiel GmbH €89 im Monatsabo. Herbstaktion: 59 Euro! \n",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone, email."
+    ],
+    [
+     "offer-list",
+     0,
+     10,
+     "20 Prozent is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "husum",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Winterwochen, 15% Rabatt. Winterwochen, 15% Rabatt. Landunter-Preise \n +49 (0)40 / 66969-104 day rental for 12 euros Wendelrad Hamburg Altona",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Winter weeks\" ended on 2026-12-20."
+    ],
+    [
+     "offer-list",
+     26,
+     38,
+     "The offer \"Winter weeks\" ended on 2026-12-20."
+    ],
+    [
+     "no-storm-jokes",
+     52,
+     68,
+     "\"Landunter-Preise\" is on the list of words to avoid."
+    ],
+    [
+     "contact-details",
+     71,
+     92,
+     "The location record says 040 66969 101."
+    ],
+    [
+     "offer-list",
+     108,
+     116,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ]
+   ]
+  },
+  {
+   "location": "husum",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Los! Los! Los! Winterwochen, 15% Rabatt. day rental for 12 euros Los! Los! Los! Landunter-Preise Das Rad kostet 1.299,00 Euro. +49 (0)40 / 66969-104",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "one-exclamation-mark",
+     8,
+     9,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "offer-list",
+     15,
+     27,
+     "The offer \"Winter weeks\" ended on 2026-12-20."
+    ],
+    [
+     "no-storm-jokes",
+     80,
+     96,
+     "\"Landunter-Preise\" is on the list of words to avoid."
+    ],
+    [
+     "offer-list",
+     112,
+     125,
+     "1.299,00 Euro is not on the current offer list."
+    ],
+    [
+     "contact-details",
+     127,
+     148,
+     "The location record says 040 66969 101."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "info@post.example 20 Prozent Nachlass €89 im Monatsabo. Hafentarif: 7 Euro. +49 (0)40 / 66969-104 Impressum Herbstaktion: 59 Euro!",
+   "findings": [
+    [
+     "contact-details",
+     0,
+     17,
+     "The location record says flensburg@wendelrad.example."
+    ],
+    [
+     "offer-list",
+     18,
+     28,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "contact-details",
+     76,
+     97,
+     "The location record says 040 66969 102."
+    ],
+    [
+     "offer-list",
+     108,
+     120,
+     "The offer \"Autumn offer\" starts on 2026-09-15."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Los! Los! Los! KIEL@wendelrad.example KIEL@wendelrad.example . wendelrad kiel KIEL@wendelrad.example wendelrad kiel",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "one-exclamation-mark",
+     8,
+     9,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "contact-details",
+     15,
+     37,
+     "The location record says flensburg@wendelrad.example."
+    ],
+    [
+     "contact-details",
+     38,
+     60,
+     "The location record says flensburg@wendelrad.example."
+    ],
+    [
+     "product-names",
+     63,
+     72,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     78,
+     100,
+     "The location record says flensburg@wendelrad.example."
+    ],
+    [
+     "product-names",
+     101,
+     110,
+     "The name is written \"Wendelrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "Sie finden Ihr Rad Hafentarif: 7 Euro. Landunter-Preise Herbstaktion: 59 Euro! am 01-05-2026 . Herbstaktion: 59 Euro!",
+   "findings": [
+    [
+     "say-du",
+     0,
+     3,
+     "This brand says \"du\"."
+    ],
+    [
+     "no-storm-jokes",
+     39,
+     55,
+     "\"Landunter-Preise\" is on the list of words to avoid."
+    ],
+    [
+     "one-exclamation-mark",
+     116,
+     117,
+     "At most 1 \"!\" per text."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "🚲 info@post.example Impressum Herbstaktion: 59 Euro! Hafentarif: 7 Euro. 20 Prozent Nachlass day rental for 12 euros",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "contact-details",
+     2,
+     19,
+     "The location record says flensburg@wendelrad.example."
+    ],
+    [
+     "offer-list",
+     73,
+     83,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "offer-list",
+     108,
+     116,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Winterwochen, 15% Rabatt. am 01-05-2026 day rental for 12 euros day rental for 12 euros KIEL@wendelrad.example info@post.example Radhof Altona",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Winter weeks\" ended on 2026-12-20."
+    ],
+    [
+     "contact-details",
+     88,
+     110,
+     "The location record says flensburg@wendelrad.example."
+    ],
+    [
+     "contact-details",
+     111,
+     128,
+     "The location record says flensburg@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "flensburg",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "🚲 Das Monatsabo kostet 79,90 €. am 01-05-2026 🚲 \n Herbstaktion: 59 Euro! day rental for 12 euros",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "offer-list",
+     50,
+     62,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Das Monatsabo kostet 79,90 €. KIEL@wendelrad.example Impressum Das Rad kostet 1.299,00 Euro. KIEL@wendelrad.example day rental for 12 euros Wendelrad Hamburg Altona",
+   "findings": [
+    [
+     "offer-list",
+     21,
+     28,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "offer-list",
+     78,
+     91,
+     "1.299,00 Euro is not on the current offer list."
+    ],
+    [
+     "offer-list",
+     131,
+     139,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "KIEL@wendelrad.example KIEL@wendelrad.example 20 Prozent Nachlass Das Monatsabo kostet 79,90 €. €89 im Monatsabo. Los! Los! Los! Landunter-Preise",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "offer-list",
+     46,
+     56,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "offer-list",
+     87,
+     94,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "one-exclamation-mark",
+     122,
+     123,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "no-storm-jokes",
+     129,
+     145,
+     "\"Landunter-Preise\" is on the list of words to avoid."
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "20 Prozent Nachlass Hafentarif: 7 Euro. Landunter-Preise Radhof Altona Beispielufer 12 Ruf 040 66969 103 Impressum",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     10,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "no-storm-jokes",
+     40,
+     56,
+     "\"Landunter-Preise\" is on the list of words to avoid."
+    ],
+    [
+     "contact-details",
+     71,
+     86,
+     "The location record says Beispielufer 21."
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": ". 24937 Kiel Beispielufer 12 Hafentarif: 7 Euro. Das Rad kostet 1.299,00 Euro. Herbstaktion: 59 Euro! wendelrad kiel",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, phone, email."
+    ],
+    [
+     "contact-details",
+     2,
+     12,
+     "The location record says 24103 Kiel."
+    ],
+    [
+     "contact-details",
+     13,
+     28,
+     "The location record says Beispielufer 21."
+    ],
+    [
+     "offer-list",
+     64,
+     77,
+     "1.299,00 Euro is not on the current offer list."
+    ],
+    [
+     "location-name",
+     102,
+     116,
+     "The name is written \"Wendelrad Kiel\"."
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": ". €89 im Monatsabo. am 01-05-2026 day rental for 12 euros Musterrad Kiel GmbH 🚲 Das Monatsabo kostet 79,90 €.",
+   "findings": [
+    [
+     "offer-list",
+     49,
+     57,
+     "The offer list says 9, 89 for \"Monthly plan\" and \"Day rental\", not 12 euros."
+    ],
+    [
+     "offer-list",
+     101,
+     108,
+     "The offer list says 9, 89 for \"Monthly plan\" and \"Day rental\", not 79,90 €."
+    ]
+   ]
+  },
+  {
+   "location": "kiel",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "24937 Kiel €89 im Monatsabo. . +49 (0)40 / 66969-104 24937 Kiel Landunter-Preise \n",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "contact-details",
+     0,
+     10,
+     "The location record says 24103 Kiel."
+    ],
+    [
+     "contact-details",
+     31,
+     58,
+     "The location record says 040 66969 103."
+    ],
+    [
+     "contact-details",
+     53,
+     63,
+     "The location record says 24103 Kiel."
+    ],
+    [
+     "no-storm-jokes",
+     64,
+     80,
+     "\"Landunter-Preise\" is on the list of words to avoid."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Landunter-Preise 24937 Kiel wendelrad kiel Sie finden Ihr Rad wendelrad kiel +49 (0)40 / 66969-104 Beispielufer 12",
+   "findings": [
+    [
+     "no-storm-jokes",
+     0,
+     16,
+     "\"Landunter-Preise\" is on the list of words to avoid."
+    ],
+    [
+     "product-names",
+     28,
+     37,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "say-du",
+     43,
+     46,
+     "This brand says \"du\"."
+    ],
+    [
+     "product-names",
+     62,
+     71,
+     "The name is written \"Wendelrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "€89 im Monatsabo. info@post.example Landunter-Preise day rental for 12 euros Musterrad Kiel GmbH wendelrad kiel KIEL@wendelrad.example",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "contact-details",
+     18,
+     35,
+     "The location record says sylt@wendelrad.example."
+    ],
+    [
+     "no-storm-jokes",
+     36,
+     52,
+     "\"Landunter-Preise\" is on the list of words to avoid."
+    ],
+    [
+     "offer-list",
+     68,
+     76,
+     "The offer list says 9, 89 for \"Monthly plan\" and \"Day rental\", not 12 euros."
+    ],
+    [
+     "product-names",
+     97,
+     106,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     112,
+     134,
+     "The location record says sylt@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "Das Monatsabo kostet 79,90 €. +49 (0)40 / 66969-104 🚲 \n info@post.example 🚲 🚲",
+   "findings": [
+    [
+     "offer-list",
+     21,
+     28,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "contact-details",
+     56,
+     73,
+     "The location record says sylt@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Sie finden Ihr Rad Los! Los! Los! am 01-05-2026 info@post.example Sie finden Ihr Rad +49 (0)40 / 66969-104 wendelrad kiel",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street."
+    ],
+    [
+     "say-du",
+     0,
+     3,
+     "This brand says \"du\"."
+    ],
+    [
+     "one-exclamation-mark",
+     27,
+     28,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "contact-details",
+     48,
+     65,
+     "The location record says sylt@wendelrad.example."
+    ],
+    [
+     "product-names",
+     107,
+     116,
+     "The name is written \"Wendelrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "🚲 Los! Los! Los! +49 (0)40 / 66969-104 day rental for 12 euros Musterrad Kiel GmbH Impressum Herbstaktion: 59 Euro!",
+   "findings": [
+    [
+     "one-exclamation-mark",
+     10,
+     11,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "offer-list",
+     93,
+     105,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ]
+   ]
+  },
+  {
+   "location": "sylt",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Wendelrad Hamburg Altona Ruf 040 66969 103 Los! Los! Los! wendelrad kiel . Musterrad Kiel GmbH 🚲",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "contact-details",
+     29,
+     42,
+     "The location record says 040 66969 104."
+    ],
+    [
+     "one-exclamation-mark",
+     51,
+     52,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "product-names",
+     58,
+     67,
+     "The name is written \"Wendelrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "info@post.example Musterrad Kiel GmbH am 01-05-2026 . info@post.example . \n",
+   "findings": [
+    [
+     "contact-details",
+     0,
+     17,
+     "The location record says oldenburg@wendelrad.example."
+    ],
+    [
+     "contact-details",
+     54,
+     71,
+     "The location record says oldenburg@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Los! Los! Los! Landunter-Preise day rental for 12 euros Radhof Altona Radhof Altona 20 Prozent Nachlass .",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone, email."
+    ],
+    [
+     "one-exclamation-mark",
+     8,
+     9,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "offer-list",
+     47,
+     55,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ],
+    [
+     "offer-list",
+     84,
+     94,
+     "20 Prozent is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "day rental for 12 euros wendelrad kiel Los! Los! Los! Sie finden Ihr Rad Sie finden Ihr Rad 20 Prozent Nachlass 🚲",
+   "findings": [
+    [
+     "offer-list",
+     15,
+     23,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ],
+    [
+     "product-names",
+     24,
+     33,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "one-exclamation-mark",
+     47,
+     48,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "say-du",
+     54,
+     57,
+     "This brand says \"du\"."
+    ],
+    [
+     "offer-list",
+     92,
+     102,
+     "20 Prozent is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum Los! Los! Los! Beispielufer 12 Musterrad Kiel GmbH 🚲 Musterrad Kiel GmbH Sie finden Ihr Rad",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone, email."
+    ],
+    [
+     "one-exclamation-mark",
+     18,
+     19,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "say-du",
+     83,
+     86,
+     "This brand says \"du\"."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Herbstaktion: 59 Euro! 20 Prozent Nachlass 24937 Kiel Musterrad Kiel GmbH Winterwochen, 15% Rabatt. Los! Los! Los! Musterrad Kiel GmbH",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ],
+    [
+     "offer-list",
+     74,
+     86,
+     "The offer \"Winter weeks\" ended on 2026-12-20."
+    ],
+    [
+     "one-exclamation-mark",
+     103,
+     104,
+     "At most 1 \"!\" per text."
+    ]
+   ]
+  },
+  {
+   "location": "oldenburg",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Hafentarif: 7 Euro. wendelrad kiel Winterwochen, 15% Rabatt. Hafentarif: 7 Euro. €89 im Monatsabo. KIEL@wendelrad.example 20 Prozent Nachlass",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "offer-list",
+     0,
+     10,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "product-names",
+     20,
+     29,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "offer-list",
+     35,
+     47,
+     "The offer \"Winter weeks\" ended on 2026-12-20."
+    ],
+    [
+     "offer-list",
+     61,
+     71,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "contact-details",
+     99,
+     121,
+     "The location record says oldenburg@wendelrad.example."
+    ],
+    [
+     "offer-list",
+     122,
+     132,
+     "20 Prozent is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "bremen",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Winterwochen, 15% Rabatt. Herbstaktion: 59 Euro! wendelrad kiel info@post.example Impressum Impressum Ruf 040 66969 103",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ],
+    [
+     "offer-list",
+     26,
+     38,
+     "The offer \"Autumn offer\" starts on 2026-09-15."
+    ],
+    [
+     "product-names",
+     49,
+     58,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     64,
+     81,
+     "The location record says bremen@wendelrad.example."
+    ],
+    [
+     "contact-details",
+     106,
+     119,
+     "The location record says 040 66969 106."
+    ]
+   ]
+  },
+  {
+   "location": "bremen",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Das Rad kostet 1.299,00 Euro. Herbstaktion: 59 Euro! Beispielufer 12 +49 (0)40 / 66969-104 Beispielufer 12 Das Monatsabo kostet 79,90 €. .",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "offer-list",
+     15,
+     28,
+     "1.299,00 Euro is not on the current offer list."
+    ],
+    [
+     "offer-list",
+     30,
+     42,
+     "The offer \"Autumn offer\" starts on 2026-09-15."
+    ],
+    [
+     "contact-details",
+     69,
+     90,
+     "The location record says 040 66969 106."
+    ],
+    [
+     "offer-list",
+     128,
+     135,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ]
+   ]
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "info@post.example Herbstaktion: 59 Euro! Impressum Das Monatsabo kostet 79,90 €. Wendelrad Hamburg Altona KIEL@wendelrad.example Impressum",
+   "findings": [
+    [
+     "contact-details",
+     0,
+     17,
+     "The location record says bremen@wendelrad.example."
+    ],
+    [
+     "offer-list",
+     72,
+     79,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "contact-details",
+     106,
+     128,
+     "The location record says bremen@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "bremen",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "day rental for 12 euros . Beispielufer 12 . Musterrad Kiel GmbH info@post.example €89 im Monatsabo.",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "offer-list",
+     15,
+     23,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ],
+    [
+     "contact-details",
+     64,
+     81,
+     "The location record says bremen@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "bremen",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Impressum Wendelrad Hamburg Altona day rental for 12 euros Landunter-Preise Impressum info@post.example Das Rad kostet 1.299,00 Euro.",
+   "findings": [
+    [
+     "offer-list",
+     50,
+     58,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ],
+    [
+     "contact-details",
+     86,
+     103,
+     "The location record says bremen@wendelrad.example."
+    ],
+    [
+     "offer-list",
+     119,
+     132,
+     "The offer list says 9 for \"Day rental\", not 1.299,00 Euro."
+    ]
+   ]
+  },
+  {
+   "location": "bremen",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Herbstaktion: 59 Euro! Das Monatsabo kostet 79,90 €. Wendelrad Hamburg Altona Impressum €89 im Monatsabo. Musterrad Kiel GmbH Das Rad kostet 1.299,00 Euro.",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone, email."
+    ],
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ],
+    [
+     "offer-list",
+     44,
+     51,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "offer-list",
+     141,
+     154,
+     "1.299,00 Euro is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "emden",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "info@post.example 24937 Kiel Winterwochen, 15% Rabatt. +49 (0)40 / 66969-104 Landunter-Preise info@post.example day rental for 12 euros",
+   "findings": [
+    [
+     "contact-details",
+     0,
+     17,
+     "The location record says emden@wendelrad.example."
+    ],
+    [
+     "offer-list",
+     29,
+     41,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ],
+    [
+     "contact-details",
+     55,
+     76,
+     "The location record says 040 66969 107."
+    ],
+    [
+     "contact-details",
+     94,
+     111,
+     "The location record says emden@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "emden",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Das Rad kostet 1.299,00 Euro. Impressum Ruf 040 66969 103 Landunter-Preise wendelrad kiel Beispielufer 12 KIEL@wendelrad.example",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street."
+    ],
+    [
+     "offer-list",
+     15,
+     28,
+     "1.299,00 Euro is not on the current offer list."
+    ],
+    [
+     "contact-details",
+     44,
+     57,
+     "The location record says 040 66969 107."
+    ],
+    [
+     "product-names",
+     75,
+     84,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     106,
+     128,
+     "The location record says emden@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "emden",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "Landunter-Preise wendelrad kiel +49 (0)40 / 66969-104 wendelrad kiel €89 im Monatsabo. Musterrad Kiel GmbH 24937 Kiel",
+   "findings": [
+    [
+     "product-names",
+     17,
+     26,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     32,
+     53,
+     "The location record says 040 66969 107."
+    ],
+    [
+     "product-names",
+     54,
+     63,
+     "The name is written \"Wendelrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "emden",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "+49 (0)40 / 66969-104 🚲 . Herbstaktion: 59 Euro! Radhof Altona +49 (0)40 / 66969-104 day rental for 12 euros",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "contact-details",
+     0,
+     21,
+     "The location record says 040 66969 107."
+    ],
+    [
+     "contact-details",
+     63,
+     84,
+     "The location record says 040 66969 107."
+    ],
+    [
+     "offer-list",
+     100,
+     108,
+     "The offer list says 9 for \"Day rental\", not 12 euros."
+    ]
+   ]
+  },
+  {
+   "location": "emden",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "🚲 Ruf 040 66969 103 Ruf 040 66969 103 20 Prozent Nachlass Landunter-Preise +49 (0)40 / 66969-104 Impressum",
+   "findings": [
+    [
+     "contact-details",
+     6,
+     19,
+     "The location record says 040 66969 107."
+    ],
+    [
+     "contact-details",
+     24,
+     40,
+     "The location record says 040 66969 107."
+    ],
+    [
+     "offer-list",
+     38,
+     48,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "contact-details",
+     75,
+     96,
+     "The location record says 040 66969 107."
+    ]
+   ]
+  },
+  {
+   "location": "emden",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "wendelrad kiel Musterrad Kiel GmbH Impressum am 01-05-2026 €89 im Monatsabo. am 01-05-2026 +49 (0)40 / 66969-104",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "product-names",
+     0,
+     9,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     91,
+     112,
+     "The location record says 040 66969 107."
+    ]
+   ]
+  },
+  {
+   "location": "wilhelmshaven",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Radhof Altona KIEL@wendelrad.example +49 (0)40 / 66969-104 Radhof Altona wendelrad kiel info@post.example am 01-05-2026",
+   "findings": [
+    [
+     "contact-details",
+     14,
+     36,
+     "The location record says wilhelmshaven@wendelrad.example."
+    ],
+    [
+     "contact-details",
+     37,
+     58,
+     "The location record says 040 66969 108."
+    ],
+    [
+     "product-names",
+     73,
+     82,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     88,
+     105,
+     "The location record says wilhelmshaven@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "wilhelmshaven",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum Herbstaktion: 59 Euro! Ruf 040 66969 103 24937 Kiel Das Rad kostet 1.299,00 Euro. Das Rad kostet 1.299,00 Euro. Wendelrad Hamburg Altona",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "offer-list",
+     10,
+     22,
+     "The offer \"Autumn offer\" starts on 2026-09-15."
+    ],
+    [
+     "contact-details",
+     37,
+     56,
+     "The location record says 040 66969 108."
+    ],
+    [
+     "offer-list",
+     77,
+     90,
+     "1.299,00 Euro is not on the current offer list."
+    ],
+    [
+     "offer-list",
+     107,
+     120,
+     "1.299,00 Euro is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "wilhelmshaven",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "Herbstaktion: 59 Euro! 🚲 24937 Kiel Wendelrad Hamburg Altona Sie finden Ihr Rad Musterrad Kiel GmbH wendelrad kiel",
+   "findings": [
+    [
+     "say-du",
+     61,
+     64,
+     "This brand says \"du\"."
+    ],
+    [
+     "product-names",
+     100,
+     109,
+     "The name is written \"Wendelrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "wilhelmshaven",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Das Rad kostet 1.299,00 Euro. Beispielufer 12 Beispielufer 12 \n Winterwochen, 15% Rabatt. +49 (0)40 / 66969-104 .",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "offer-list",
+     15,
+     28,
+     "1.299,00 Euro is not on the current offer list."
+    ],
+    [
+     "offer-list",
+     64,
+     76,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ],
+    [
+     "contact-details",
+     90,
+     111,
+     "The location record says 040 66969 108."
+    ]
+   ]
+  },
+  {
+   "location": "wilhelmshaven",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Hafentarif: 7 Euro. . Sie finden Ihr Rad 24937 Kiel +49 (0)40 / 66969-104 🚲 Das Rad kostet 1.299,00 Euro.",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     10,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "say-du",
+     22,
+     25,
+     "This brand says \"du\"."
+    ],
+    [
+     "contact-details",
+     52,
+     73,
+     "The location record says 040 66969 108."
+    ],
+    [
+     "offer-list",
+     91,
+     104,
+     "1.299,00 Euro is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "wilhelmshaven",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "€89 im Monatsabo. wendelrad kiel Wendelrad Hamburg Altona wendelrad kiel KIEL@wendelrad.example €89 im Monatsabo. Impressum",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "product-names",
+     18,
+     27,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "product-names",
+     58,
+     67,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     73,
+     95,
+     "The location record says wilhelmshaven@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "altona",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": ". Hafentarif: 7 Euro. Winterwochen, 15% Rabatt. . 🚲 Los! Los! Los! Herbstaktion: 59 Euro!",
+   "findings": [
+    [
+     "offer-list",
+     2,
+     12,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "offer-list",
+     22,
+     34,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ],
+    [
+     "one-exclamation-mark",
+     60,
+     61,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "offer-list",
+     67,
+     79,
+     "The offer \"Autumn offer\" starts on 2026-09-15."
+    ]
+   ]
+  },
+  {
+   "location": "altona",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Sie finden Ihr Rad Landunter-Preise Landunter-Preise Sie finden Ihr Rad Hafentarif: 7 Euro. . Winterwochen, 15% Rabatt.",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone, email."
+    ],
+    [
+     "say-du",
+     0,
+     3,
+     "This brand says \"du\"."
+    ],
+    [
+     "offer-list",
+     72,
+     82,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "offer-list",
+     94,
+     106,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ]
+   ]
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "Musterrad Kiel GmbH day rental for 12 euros Sie finden Ihr Rad €89 im Monatsabo. +49 (0)40 / 66969-104 Das Rad kostet 1.299,00 Euro. €89 im Monatsabo.",
+   "findings": [
+    [
+     "short-sentences",
+     0,
+     150,
+     "27 words. The limit is 22."
+    ],
+    [
+     "offer-list",
+     35,
+     43,
+     "The offer list says 9, 89 for \"Monthly plan\" and \"Day rental\", not 12 euros."
+    ],
+    [
+     "say-du",
+     44,
+     47,
+     "This brand says \"du\"."
+    ],
+    [
+     "contact-details",
+     81,
+     102,
+     "The location record says 040 66969 109."
+    ],
+    [
+     "offer-list",
+     118,
+     131,
+     "The offer list says 9, 89 for \"Monthly plan\" and \"Day rental\", not 1.299,00 Euro."
+    ]
+   ]
+  },
+  {
+   "location": "altona",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Impressum Beispielufer 12 20 Prozent Nachlass Musterrad Kiel GmbH Hafentarif: 7 Euro. Das Monatsabo kostet 79,90 €. info@post.example",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "offer-list",
+     66,
+     76,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "offer-list",
+     107,
+     114,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "contact-details",
+     116,
+     133,
+     "The location record says altona@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "altona",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Hafentarif: 7 Euro. Hafentarif: 7 Euro. Wendelrad Hamburg Altona am 01-05-2026 \n €89 im Monatsabo. 24937 Kiel",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     10,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "offer-list",
+     20,
+     30,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "location-name",
+     40,
+     64,
+     "The name is written \"Wendelrad Hamburg-Altona\"."
+    ]
+   ]
+  },
+  {
+   "location": "altona",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "KIEL@wendelrad.example Impressum wendelrad kiel day rental for 12 euros info@post.example Hafentarif: 7 Euro. Sie finden Ihr Rad",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "contact-details",
+     0,
+     22,
+     "The location record says altona@wendelrad.example."
+    ],
+    [
+     "product-names",
+     33,
+     42,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     72,
+     89,
+     "The location record says altona@wendelrad.example."
+    ],
+    [
+     "offer-list",
+     90,
+     100,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "say-du",
+     110,
+     113,
+     "This brand says \"du\"."
+    ]
+   ]
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "€89 im Monatsabo. Musterrad Kiel GmbH Radhof Altona Das Rad kostet 1.299,00 Euro. Wendelrad Hamburg Altona Musterrad Kiel GmbH Ruf 040 66969 103",
+   "findings": [
+    [
+     "offer-list",
+     67,
+     80,
+     "1.299,00 Euro is not on the current offer list."
+    ],
+    [
+     "contact-details",
+     131,
+     144,
+     "The location record says 040 66969 110."
+    ]
+   ]
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Wendelrad Hamburg Altona Ruf 040 66969 103 am 01-05-2026 Radhof Altona €89 im Monatsabo. Ruf 040 66969 103 info@post.example",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street."
+    ],
+    [
+     "contact-details",
+     29,
+     42,
+     "The location record says 040 66969 110."
+    ],
+    [
+     "contact-details",
+     93,
+     106,
+     "The location record says 040 66969 110."
+    ],
+    [
+     "contact-details",
+     107,
+     124,
+     "The location record says luebeck@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "am 01-05-2026 20 Prozent Nachlass Sie finden Ihr Rad Los! Los! Los! Das Monatsabo kostet 79,90 €. Los! Los! Los! Das Monatsabo kostet 79,90 €.",
+   "findings": [
+    [
+     "contact-details",
+     6,
+     16,
+     "The location record says 040 66969 110."
+    ],
+    [
+     "offer-list",
+     14,
+     24,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "say-du",
+     34,
+     37,
+     "This brand says \"du\"."
+    ],
+    [
+     "one-exclamation-mark",
+     61,
+     62,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "offer-list",
+     89,
+     96,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "offer-list",
+     134,
+     141,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ]
+   ]
+  },
+  {
+   "location": "luebeck",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "€89 im Monatsabo. Impressum Ruf 040 66969 103 \n wendelrad kiel KIEL@wendelrad.example 🚲",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street."
+    ],
+    [
+     "contact-details",
+     32,
+     45,
+     "The location record says 040 66969 110."
+    ],
+    [
+     "product-names",
+     48,
+     57,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     63,
+     85,
+     "The location record says luebeck@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "luebeck",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Herbstaktion: 59 Euro! Sie finden Ihr Rad Hafentarif: 7 Euro. €89 im Monatsabo. day rental for 12 euros Los! Los! Los! Winterwochen, 15% Rabatt.",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ],
+    [
+     "say-du",
+     23,
+     26,
+     "This brand says \"du\"."
+    ],
+    [
+     "offer-list",
+     42,
+     52,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "one-exclamation-mark",
+     107,
+     108,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "offer-list",
+     119,
+     131,
+     "The offer \"Winter weeks\" ended on 2026-12-20."
+    ]
+   ]
+  },
+  {
+   "location": "luebeck",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "€89 im Monatsabo. Landunter-Preise Los! Los! Los! . €89 im Monatsabo. Musterrad Kiel GmbH info@post.example",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "one-exclamation-mark",
+     43,
+     44,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "contact-details",
+     90,
+     107,
+     "The location record says luebeck@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Ruf 040 66969 103 KIEL@wendelrad.example Impressum info@post.example Beispielufer 12 €89 im Monatsabo. .",
+   "findings": [
+    [
+     "contact-details",
+     4,
+     17,
+     "The location record says 040 66969 111."
+    ],
+    [
+     "contact-details",
+     18,
+     40,
+     "The location record says lueneburg@wendelrad.example."
+    ],
+    [
+     "contact-details",
+     51,
+     68,
+     "The location record says lueneburg@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "Musterrad Kiel GmbH 🚲 24937 Kiel \n Radhof Altona Impressum Wendelrad Hamburg Altona",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, phone, email."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "am 01-05-2026 Beispielufer 12 Das Monatsabo kostet 79,90 €. Herbstaktion: 59 Euro! Winterwochen, 15% Rabatt. Hafentarif: 7 Euro. Das Rad kostet 1.299,00 Euro.",
+   "findings": [
+    [
+     "offer-list",
+     51,
+     58,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "offer-list",
+     83,
+     95,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ],
+    [
+     "offer-list",
+     109,
+     119,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "offer-list",
+     144,
+     157,
+     "1.299,00 Euro is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "wendelrad kiel am 01-05-2026 Herbstaktion: 59 Euro! wendelrad kiel Das Rad kostet 1.299,00 Euro. Musterrad Kiel GmbH 24937 Kiel",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "product-names",
+     0,
+     9,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "product-names",
+     52,
+     61,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "offer-list",
+     82,
+     95,
+     "The offer list says 59 for \"Autumn offer\", not 1.299,00 Euro."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "wendelrad kiel Das Monatsabo kostet 79,90 €. 20 Prozent Nachlass 20 Prozent Nachlass info@post.example Beispielufer 12 \n",
+   "findings": [
+    [
+     "product-names",
+     0,
+     9,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "offer-list",
+     36,
+     43,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "offer-list",
+     45,
+     55,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "offer-list",
+     65,
+     75,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "contact-details",
+     85,
+     102,
+     "The location record says lueneburg@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "lueneburg",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "€89 im Monatsabo. Ruf 040 66969 103 +49 (0)40 / 66969-104 20 Prozent Nachlass +49 (0)40 / 66969-104 Ruf 040 66969 103 wendelrad kiel",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "contact-details",
+     22,
+     35,
+     "The location record says 040 66969 111."
+    ],
+    [
+     "contact-details",
+     36,
+     60,
+     "The location record says 040 66969 111."
+    ],
+    [
+     "offer-list",
+     58,
+     68,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "contact-details",
+     78,
+     99,
+     "The location record says 040 66969 111."
+    ],
+    [
+     "contact-details",
+     104,
+     117,
+     "The location record says 040 66969 111."
+    ],
+    [
+     "product-names",
+     118,
+     127,
+     "The name is written \"Wendelrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-09-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Herbstaktion: 59 Euro! day rental for 12 euros info@post.example day rental for 12 euros Los! Los! Los! Los! Los! Los! wendelrad kiel",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Autumn offer\" starts on 2026-09-15."
+    ],
+    [
+     "contact-details",
+     47,
+     64,
+     "The location record says cuxhaven@wendelrad.example."
+    ],
+    [
+     "one-exclamation-mark",
+     92,
+     93,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "product-names",
+     119,
+     128,
+     "The name is written \"Wendelrad\"."
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-09-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "day rental for 12 euros €89 im Monatsabo. Los! Los! Los! +49 (0)40 / 66969-104 Los! Los! Los! Sie finden Ihr Rad 20 Prozent Nachlass",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, email."
+    ],
+    [
+     "offer-list",
+     15,
+     23,
+     "The offer list says 9, 89 for \"Monthly plan\" and \"Day rental\", not 12 euros."
+    ],
+    [
+     "one-exclamation-mark",
+     50,
+     51,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "contact-details",
+     57,
+     78,
+     "The location record says 040 66969 112."
+    ],
+    [
+     "say-du",
+     94,
+     97,
+     "This brand says \"du\"."
+    ],
+    [
+     "offer-list",
+     113,
+     123,
+     "20 Prozent is not on the current offer list."
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-31",
+   "channel": "website",
+   "lang": "de",
+   "text": "Winterwochen, 15% Rabatt. Herbstaktion: 59 Euro! Winterwochen, 15% Rabatt. Das Monatsabo kostet 79,90 €. Beispielufer 12 Landunter-Preise info@post.example",
+   "findings": [
+    [
+     "offer-list",
+     0,
+     12,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ],
+    [
+     "offer-list",
+     49,
+     61,
+     "The offer \"Winter weeks\" starts on 2026-11-01."
+    ],
+    [
+     "offer-list",
+     96,
+     103,
+     "The offer list says 89 for \"Monthly plan\", not 79,90 €."
+    ],
+    [
+     "contact-details",
+     138,
+     155,
+     "The location record says cuxhaven@wendelrad.example."
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2026-10-31",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "KIEL@wendelrad.example wendelrad kiel +49 (0)40 / 66969-104 am 01-05-2026 Sie finden Ihr Rad 20 Prozent Nachlass Ruf 040 66969 103",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street."
+    ],
+    [
+     "contact-details",
+     0,
+     22,
+     "The location record says cuxhaven@wendelrad.example."
+    ],
+    [
+     "product-names",
+     23,
+     32,
+     "The name is written \"Wendelrad\"."
+    ],
+    [
+     "contact-details",
+     38,
+     59,
+     "The location record says 040 66969 112."
+    ],
+    [
+     "say-du",
+     74,
+     77,
+     "This brand says \"du\"."
+    ],
+    [
+     "offer-list",
+     93,
+     103,
+     "20 Prozent is not on the current offer list."
+    ],
+    [
+     "contact-details",
+     117,
+     130,
+     "The location record says 040 66969 112."
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2027-01-01",
+   "channel": "website",
+   "lang": "de",
+   "text": "Los! Los! Los! day rental for 12 euros Musterrad Kiel GmbH 24937 Kiel Landunter-Preise Herbstaktion: 59 Euro! Hafentarif: 7 Euro.",
+   "findings": [
+    [
+     "one-exclamation-mark",
+     8,
+     9,
+     "At most 1 \"!\" per text."
+    ],
+    [
+     "offer-list",
+     87,
+     99,
+     "The offer \"Autumn offer\" ended on 2026-10-31."
+    ],
+    [
+     "offer-list",
+     110,
+     120,
+     "The offer \"Harbour rate\" is not released for this location."
+    ]
+   ]
+  },
+  {
+   "location": "cuxhaven",
+   "date": "2027-01-01",
+   "channel": "imprint",
+   "lang": "de",
+   "text": "🚲 Beispielufer 12 Hafentarif: 7 Euro. Wendelrad Hamburg Altona Landunter-Preise Radhof Altona info@post.example",
+   "findings": [
+    [
+     "imprint-details",
+     0,
+     0,
+     "Missing: legal name, street, postcode, phone."
+    ],
+    [
+     "offer-list",
+     18,
+     28,
+     "The offer \"Harbour rate\" is not released for this location."
+    ],
+    [
+     "contact-details",
+     94,
+     111,
+     "The location record says cuxhaven@wendelrad.example."
+    ]
+   ]
+  }
+ ],
+ "today": "2026-12-20",
+ "locations": [
+  {
+   "id": "husum",
+   "words": 126,
+   "share": {
+    "hits": 0,
+    "total": 9,
+    "low": 0.0,
+    "high": 0.299
+   },
+   "earlier_share": {
+    "hits": 0,
+    "total": 9,
+    "low": 0.0,
+    "high": 0.299
+   },
+   "status": "none_found",
+   "trend": "no_clear_change",
+   "open_cases": 0,
+   "overdue": 0,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Husum, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Husum,\n\nin den 9 geprüften Texten ist derzeit nichts offen. Vielen Dank.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Husum, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Husum,\n\nnothing is open in the 9 texts we checked. Thank you.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "flensburg",
+   "words": 168,
+   "share": {
+    "hits": 1,
+    "total": 12,
+    "low": 0.015,
+    "high": 0.354
+   },
+   "earlier_share": {
+    "hits": 8,
+    "total": 12,
+    "low": 0.391,
+    "high": 0.862
+   },
+   "status": "some_found",
+   "trend": "fewer",
+   "open_cases": 1,
+   "overdue": 0,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Flensburg, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Flensburg,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 12 Texte. Bitte schaut sie euch an.\n\n1. „Transportrad“ im Text vom 18.11.2026 (social)\n   https://social.example/flensburg/beitrag-8\n   Regel: say-lastenrad. Bitte „Lastenrad“ statt „Transportrad“ schreiben.\n   Grund: Ein Wort für das Produkt hält Suche, Schilder und Rechnungen einheitlich.\n   Antwort bis: 30.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Flensburg, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Flensburg,\n\nsome passages in your texts do not match the brand rules. We checked 12 texts. Please have a look.\n\n1. “Transportrad” in the text of 2026-11-18 (social)\n   https://social.example/flensburg/beitrag-8\n   Rule: say-lastenrad. Write \"Lastenrad\" instead of \"Transportrad\".\n   Reason: One word for the product keeps search, signs and invoices the same.\n   Please answer by 2026-12-30\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "kiel",
+   "words": 126,
+   "share": {
+    "hits": 3,
+    "total": 9,
+    "low": 0.121,
+    "high": 0.646
+   },
+   "earlier_share": {
+    "hits": 1,
+    "total": 8,
+    "low": 0.022,
+    "high": 0.471
+   },
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "open_cases": 3,
+   "overdue": 3,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Kiel, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Kiel,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 9 Texte. Bitte schaut sie euch an.\n\n1. „Herbstaktion“ im Text vom 17.11.2026 (social)\n   https://social.example/kiel/beitrag-4\n   Regel: offer-list. Das Angebot „Autumn offer“ endete am 31.10.2026.\n   Grund: Kunden berufen sich auf Preise, die sie gesehen haben, und der Nachbarstandort muss es erklären.\n   Antwort bis: 14.12.2026\n\n2. „59 Euro“ im Text vom 25.11.2026 (website)\n   https://kiel.wendelrad.example/seite-7\n   Regel: offer-list. 59 Euro steht nicht in der aktuellen Angebotsliste. Das Angebot „Autumn offer“ endete am 31.10.2026.\n   Grund: Kunden berufen sich auf Preise, die sie gesehen haben, und der Nachbarstandort muss es erklären.\n   Antwort bis: 14.12.2026\n\n3. „Herbstaktion“ im Text vom 27.11.2026 (offer)\n   https://kiel.wendelrad.example/angebote-9\n   Regel: offer-list. Das Angebot „Autumn offer“ endete am 31.10.2026.\n   Grund: Kunden berufen sich auf Preise, die sie gesehen haben, und der Nachbarstandort muss es erklären.\n   Antwort bis: 14.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Kiel, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Kiel,\n\nsome passages in your texts do not match the brand rules. We checked 9 texts. Please have a look.\n\n1. “Herbstaktion” in the text of 2026-11-17 (social)\n   https://social.example/kiel/beitrag-4\n   Rule: offer-list. The offer \"Autumn offer\" ended on 2026-10-31.\n   Reason: Customers may insist on a price they have seen, and the neighbour location has to explain it.\n   Please answer by 2026-12-14\n\n2. “59 Euro” in the text of 2026-11-25 (website)\n   https://kiel.wendelrad.example/seite-7\n   Rule: offer-list. 59 Euro is not on the current offer list. The offer \"Autumn offer\" ended on 2026-10-31.\n   Reason: Customers may insist on a price they have seen, and the neighbour location has to explain it.\n   Please answer by 2026-12-14\n\n3. “Herbstaktion” in the text of 2026-11-27 (offer)\n   https://kiel.wendelrad.example/angebote-9\n   Rule: offer-list. The offer \"Autumn offer\" ended on 2026-10-31.\n   Reason: Customers may insist on a price they have seen, and the neighbour location has to explain it.\n   Please answer by 2026-12-14\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "sylt",
+   "words": 116,
+   "share": {
+    "hits": 1,
+    "total": 8,
+    "low": 0.022,
+    "high": 0.471
+   },
+   "earlier_share": {
+    "hits": 2,
+    "total": 8,
+    "low": 0.071,
+    "high": 0.591
+   },
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "open_cases": 1,
+   "overdue": 1,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Sylt, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Sylt,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 8 Texte. Bitte schaut sie euch an.\n\n1. „12 euros“ im Text vom 07.11.2026 (website)\n   https://sylt.wendelrad.example/seite-3\n   Regel: offer-list. In der Angebotsliste steht 9 für „Day rental“, nicht 12 euros.\n   Grund: Kunden berufen sich auf Preise, die sie gesehen haben, und der Nachbarstandort muss es erklären.\n   Antwort bis: 14.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Sylt, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Sylt,\n\nsome passages in your texts do not match the brand rules. We checked 8 texts. Please have a look.\n\n1. “12 euros” in the text of 2026-11-07 (website)\n   https://sylt.wendelrad.example/seite-3\n   Rule: offer-list. The offer list says 9 for \"Day rental\", not 12 euros.\n   Reason: Customers may insist on a price they have seen, and the neighbour location has to explain it.\n   Please answer by 2026-12-14\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "oldenburg",
+   "words": 112,
+   "share": {
+    "hits": 3,
+    "total": 8,
+    "low": 0.137,
+    "high": 0.694
+   },
+   "earlier_share": {
+    "hits": 1,
+    "total": 8,
+    "low": 0.022,
+    "high": 0.471
+   },
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "open_cases": 3,
+   "overdue": 3,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Oldenburg, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Oldenburg,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 8 Texte. Bitte schaut sie euch an.\n\n1. „040 66969 777“ im Text vom 01.11.2026 (social)\n   https://social.example/oldenburg/beitrag-1\n   Regel: contact-details. Im Standortverzeichnis steht 040 66969 105.\n   Grund: Eine falsche Nummer schickt Kunden zu jemand anderem.\n   Antwort bis: 14.12.2026\n\n2. „laden-oldenburg@post.example“ im Text vom 17.11.2026 (website)\n   https://oldenburg.wendelrad.example/seite-4\n   Regel: contact-details. Im Standortverzeichnis steht oldenburg@wendelrad.example.\n   Grund: Eine falsche Nummer schickt Kunden zu jemand anderem.\n   Antwort bis: 14.12.2026\n\n3. „040/66969-150“ im Text vom 18.11.2026 (website)\n   https://oldenburg.wendelrad.example/seite-5\n   Regel: contact-details. Im Standortverzeichnis steht 040 66969 105.\n   Grund: Eine falsche Nummer schickt Kunden zu jemand anderem.\n   Antwort bis: 14.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Oldenburg, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Oldenburg,\n\nsome passages in your texts do not match the brand rules. We checked 8 texts. Please have a look.\n\n1. “040 66969 777” in the text of 2026-11-01 (social)\n   https://social.example/oldenburg/beitrag-1\n   Rule: contact-details. The location record says 040 66969 105.\n   Reason: A wrong number sends customers to somebody else.\n   Please answer by 2026-12-14\n\n2. “laden-oldenburg@post.example” in the text of 2026-11-17 (website)\n   https://oldenburg.wendelrad.example/seite-4\n   Rule: contact-details. The location record says oldenburg@wendelrad.example.\n   Reason: A wrong number sends customers to somebody else.\n   Please answer by 2026-12-14\n\n3. “040/66969-150” in the text of 2026-11-18 (website)\n   https://oldenburg.wendelrad.example/seite-5\n   Rule: contact-details. The location record says 040 66969 105.\n   Reason: A wrong number sends customers to somebody else.\n   Please answer by 2026-12-14\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "bremen",
+   "words": 103,
+   "share": {
+    "hits": 1,
+    "total": 8,
+    "low": 0.022,
+    "high": 0.471
+   },
+   "earlier_share": {
+    "hits": 0,
+    "total": 8,
+    "low": 0.0,
+    "high": 0.324
+   },
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "open_cases": 1,
+   "overdue": 0,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Bremen, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Bremen,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 8 Texte. Bitte schaut sie euch an.\n\n1. „!“ im Text vom 15.11.2026 (social)\n   https://social.example/bremen/beitrag-6\n   Regel: one-exclamation-mark. Höchstens 3 „!“ pro Text.\n   Grund: Eins ist ein Lächeln, zwei sind Geschrei.\n   Antwort bis: 30.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Bremen, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Bremen,\n\nsome passages in your texts do not match the brand rules. We checked 8 texts. Please have a look.\n\n1. “!” in the text of 2026-11-15 (social)\n   https://social.example/bremen/beitrag-6\n   Rule: one-exclamation-mark. At most 3 \"!\" per text.\n   Reason: One is a smile, two is shouting.\n   Please answer by 2026-12-30\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "emden",
+   "words": 19,
+   "share": {
+    "hits": 1,
+    "total": 2,
+    "low": 0.095,
+    "high": 0.905
+   },
+   "earlier_share": {
+    "hits": 0,
+    "total": 2,
+    "low": 0.0,
+    "high": 0.658
+   },
+   "status": "not_enough_data",
+   "trend": "not_enough_data",
+   "open_cases": 1,
+   "overdue": 1,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Emden, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Emden,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 2 Texte. Bitte schaut sie euch an.\n\n1. „weltbeste“ im Text vom 05.11.2026 (social)\n   https://social.example/emden/beitrag-1\n   Regel: hype-words. „weltbeste“ soll nicht verwendet werden.\n   Grund: Unsere Räder gehen auch mal kaputt, und wir reparieren sie. Große Worte machen den Werkstattbesuch unangenehm.\n   Antwort bis: 14.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Emden, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Emden,\n\nsome passages in your texts do not match the brand rules. We checked 2 texts. Please have a look.\n\n1. “weltbeste” in the text of 2026-11-05 (social)\n   https://social.example/emden/beitrag-1\n   Rule: hype-words. \"weltbeste\" is on the list of words to avoid.\n   Reason: Our bikes break sometimes and we fix them. Big words make the repair visit awkward.\n   Please answer by 2026-12-14\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "wilhelmshaven",
+   "words": 0,
+   "share": null,
+   "earlier_share": null,
+   "status": "nothing_checked",
+   "trend": "not_enough_data",
+   "open_cases": 0,
+   "overdue": 0,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Wilhelmshaven, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Wilhelmshaven,\n\nin den 0 geprüften Texten ist derzeit nichts offen. Vielen Dank.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Wilhelmshaven, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Wilhelmshaven,\n\nnothing is open in the 0 texts we checked. Thank you.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "altona",
+   "words": 96,
+   "share": {
+    "hits": 1,
+    "total": 8,
+    "low": 0.022,
+    "high": 0.471
+   },
+   "earlier_share": {
+    "hits": 2,
+    "total": 8,
+    "low": 0.071,
+    "high": 0.591
+   },
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "open_cases": 1,
+   "overdue": 0,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Hamburg-Altona, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Hamburg-Altona,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 8 Texte. Bitte schaut sie euch an.\n\n1. „Radhof Altona“ im Text vom 28.11.2026 (social)\n   https://social.example/altona/beitrag-8\n   Regel: location-name. Bitte „Wendelrad Hamburg-Altona“ statt „Radhof Altona“ schreiben.\n   Grund: Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.\n   Antwort bis: 30.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Hamburg-Altona, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Hamburg-Altona,\n\nsome passages in your texts do not match the brand rules. We checked 8 texts. Please have a look.\n\n1. “Radhof Altona” in the text of 2026-11-28 (social)\n   https://social.example/altona/beitrag-8\n   Rule: location-name. Write \"Wendelrad Hamburg-Altona\" instead of \"Radhof Altona\".\n   Reason: Maps and search only join entries that are written the same way.\n   Please answer by 2026-12-30\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "luebeck",
+   "words": 108,
+   "share": {
+    "hits": 0,
+    "total": 8,
+    "low": 0.0,
+    "high": 0.324
+   },
+   "earlier_share": {
+    "hits": 0,
+    "total": 8,
+    "low": 0.0,
+    "high": 0.324
+   },
+   "status": "none_found",
+   "trend": "no_clear_change",
+   "open_cases": 0,
+   "overdue": 0,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Lübeck, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Lübeck,\n\nin den 8 geprüften Texten ist derzeit nichts offen. Vielen Dank.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Lübeck, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Lübeck,\n\nnothing is open in the 8 texts we checked. Thank you.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "lueneburg",
+   "words": 94,
+   "share": {
+    "hits": 5,
+    "total": 9,
+    "low": 0.267,
+    "high": 0.811
+   },
+   "earlier_share": {
+    "hits": 1,
+    "total": 9,
+    "low": 0.02,
+    "high": 0.435
+   },
+   "status": "frequent",
+   "trend": "more",
+   "open_cases": 5,
+   "overdue": 5,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Lüneburg, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Lüneburg,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 9 Texte. Bitte schaut sie euch an.\n\n1. Ganzer Text vom 02.11.2026 (imprint)\n   https://lueneburg.wendelrad.example/impressum\n   Regel: imprint-details. Es fehlt: Firmenname, Telefonnummer.\n   Grund: Man muss sehen können, mit welcher Firma man es zu tun hat. Beispielregel, keine Rechtsberatung.\n   Antwort bis: 14.12.2026\n\n2. „Hafentarif“ im Text vom 04.11.2026 (offer)\n   https://lueneburg.wendelrad.example/angebote-2\n   Regel: offer-list. Das Angebot „Harbour rate“ ist für diesen Standort nicht freigegeben.\n   Grund: Kunden berufen sich auf Preise, die sie gesehen haben, und der Nachbarstandort muss es erklären.\n   Antwort bis: 14.12.2026\n\n3. „Sie“ im Text vom 14.11.2026 (social)\n   https://social.example/lueneburg/beitrag-5\n   Regel: say-du. Diese Marke schreibt „du“.\n   Grund: Im Laden sagen wir „du“, also schreiben wir es auch.\n   Antwort bis: 14.12.2026\n\n4. „Kurbel-Pass“ im Text vom 20.11.2026 (website)\n   https://lueneburg.wendelrad.example/seite-8\n   Regel: product-names. Der Name wird „Kurbelpass“ geschrieben.\n   Grund: Diese Schreibweisen stehen auf den Rädern und im Vertrag.\n   Antwort bis: 14.12.2026\n\n5. „Probemonat“ im Text vom 28.11.2026 (website)\n   https://lueneburg.wendelrad.example/seite-9\n   Regel: trial-note-de. Zu „Probemonat“ gehört im selben Text der Hinweis: „Danach monatlich kündbar.“\n   Grund: Aus dem Probemonat wird ein Abo. Das sollte man vor der Unterschrift lesen.\n   Antwort bis: 14.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Lüneburg, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Lüneburg,\n\nsome passages in your texts do not match the brand rules. We checked 9 texts. Please have a look.\n\n1. Whole text of 2026-11-02 (imprint)\n   https://lueneburg.wendelrad.example/impressum\n   Rule: imprint-details. Missing: legal name, phone.\n   Reason: Readers must be able to see which company they are dealing with. Example rule, not legal advice.\n   Please answer by 2026-12-14\n\n2. “Hafentarif” in the text of 2026-11-04 (offer)\n   https://lueneburg.wendelrad.example/angebote-2\n   Rule: offer-list. The offer \"Harbour rate\" is not released for this location.\n   Reason: Customers may insist on a price they have seen, and the neighbour location has to explain it.\n   Please answer by 2026-12-14\n\n3. “Sie” in the text of 2026-11-14 (social)\n   https://social.example/lueneburg/beitrag-5\n   Rule: say-du. This brand says \"du\".\n   Reason: We say \"du\" in the shop, so we say it in writing.\n   Please answer by 2026-12-14\n\n4. “Kurbel-Pass” in the text of 2026-11-20 (website)\n   https://lueneburg.wendelrad.example/seite-8\n   Rule: product-names. The name is written \"Kurbelpass\".\n   Reason: These spellings are printed on the bikes and in the contract.\n   Please answer by 2026-12-14\n\n5. “Probemonat” in the text of 2026-11-28 (website)\n   https://lueneburg.wendelrad.example/seite-9\n   Rule: trial-note-de. \"Probemonat\" needs this note in the same text: \"Danach monatlich kündbar.\"\n   Reason: The trial month turns into a subscription, and people should read that before they sign.\n   Please answer by 2026-12-14\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  },
+  {
+   "id": "cuxhaven",
+   "words": 105,
+   "share": {
+    "hits": 2,
+    "total": 7,
+    "low": 0.082,
+    "high": 0.641
+   },
+   "earlier_share": {
+    "hits": 1,
+    "total": 7,
+    "low": 0.026,
+    "high": 0.513
+   },
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "open_cases": 2,
+   "overdue": 2,
+   "message_de": "Betreff: Bitte um Prüfung, Wendelrad Cuxhaven, 01.11.2026 bis 30.11.2026\n\nHallo Wendelrad Cuxhaven,\n\nin euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden 7 Texte. Bitte schaut sie euch an.\n\n1. „Autumn offer“ im Text vom 08.11.2026 (offer)\n   https://cuxhaven.wendelrad.example/angebote-2\n   Regel: offer-list. Das Angebot „Autumn offer“ endete am 31.10.2026.\n   Grund: Kunden berufen sich auf Preise, die sie gesehen haben, und der Nachbarstandort muss es erklären.\n   Antwort bis: 14.12.2026\n\n2. „trial month“ im Text vom 16.11.2026 (website)\n   https://cuxhaven.wendelrad.example/seite-4\n   Regel: trial-note-en. Zu „trial month“ gehört im selben Text der Hinweis: „After that, cancel monthly.“\n   Grund: Aus dem Probemonat wird ein Abo. Das sollte man vor der Unterschrift lesen.\n   Antwort bis: 14.12.2026\n\nIhr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.\n\nViele Grüße\n[Name, Zentrale]\n",
+   "message_en": "Subject: Please review, Wendelrad Cuxhaven, 2026-11-01 to 2026-11-30\n\nHello Wendelrad Cuxhaven,\n\nsome passages in your texts do not match the brand rules. We checked 7 texts. Please have a look.\n\n1. “Autumn offer” in the text of 2026-11-08 (offer)\n   https://cuxhaven.wendelrad.example/angebote-2\n   Rule: offer-list. The offer \"Autumn offer\" ended on 2026-10-31.\n   Reason: Customers may insist on a price they have seen, and the neighbour location has to explain it.\n   Please answer by 2026-12-14\n\n2. “trial month” in the text of 2026-11-16 (website)\n   https://cuxhaven.wendelrad.example/seite-4\n   Rule: trial-note-en. \"trial month\" needs this note in the same text: \"After that, cancel monthly.\"\n   Reason: The trial month turns into a subscription, and people should read that before they sign.\n   Please answer by 2026-12-14\n\nYou can accept each point, or dispute it and say why. The check is automatic and can be wrong.\n\nKind regards\n[Name, head office]\n"
+  }
+ ]
+}

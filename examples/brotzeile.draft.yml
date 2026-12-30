@@ -1,0 +1,86 @@
+schema_version: 1
+id: brotzeile
+name: Brotzeile
+version: 0.1.0
+rules:
+- id: sentence-max-18-words
+  severity: error
+  lang:
+  - en
+  why: The brand keeps text short because it bakes at night and writes in the morning.
+  approval:
+    status: draft
+    source_quote: 'We bake at night and write in the morning, so keep it short: no sentence longer
+      than 18 words.'
+  type: sentence_length
+  max_words: 18
+- id: subscription-names
+  severity: error
+  lang:
+  - en
+  why: The two subscription names must be spelled exactly as the brand defines them.
+  approval:
+    status: draft
+    source_quote: Our two subscriptions are called Krustenabo and FrühstücksKiste. Please spell them
+      exactly like that.
+  type: naming
+  names:
+  - Krustenabo
+  - FrühstücksKiste
+- id: banned-handmade-artisan
+  severity: error
+  lang:
+  - en
+  why: A machine kneads the dough, so the text must not call the bread handmade or artisan.
+  approval:
+    status: draft
+    source_quote: We never write "handmade", because a machine kneads the dough. "Artisan" is out
+      for the same reason.
+  type: banned_terms
+  terms:
+  - term: handmade
+  - term: artisan
+- id: banned-fresh-every-day
+  severity: error
+  lang:
+  - en
+  why: The brand describes its bread as baked at night, not as fresh every day.
+  approval:
+    status: draft
+    source_quote: Say "baked at night" instead of "fresh every day".
+  type: banned_terms
+  terms:
+  - term: fresh every day
+    use: baked at night
+- id: nuts-allergen-note
+  severity: error
+  lang:
+  - en
+  why: Any mention of nuts must come with the allergen note.
+  approval:
+    status: draft
+    source_quote: 'Whenever we mention nuts, the text also says: "Made in a kitchen that uses all
+      allergens."'
+  type: required_text
+  when:
+  - nut
+  - nuts
+  any_of:
+  - Made in a kitchen that uses all allergens.
+- id: no-food-guilt
+  lang:
+  - en
+  why: The brand does not make people feel guilty about food or offer absolution.
+  approval:
+    status: draft
+    source_quote: Do not make people feel guilty about what they eat. Bread is not a sin, and we do
+      not hand out absolution.
+  type: judgement
+  rule: Text must not make readers feel guilty about what they eat, treat bread as sinful, or offer
+    forgiveness for eating.
+  breaks:
+  - Bread is a sin, so cut back this week.
+  - Eating this roll is naughty, but we forgive you.
+  fine:
+  - Enjoy a warm roll with your breakfast.
+  - Bread is part of a good morning.

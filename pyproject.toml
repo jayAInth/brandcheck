@@ -1,0 +1,75 @@
+[build-system]
+requires = ["hatchling>=1.33"]
+build-backend = "hatchling.build"
+
+[project]
+name = "brandcheck"
+version = "0.1.0"
+description = "Shows a head office whether each franchise location follows the brand rules, with the exact words and the rule."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "httpx>=0.28",
+  "opentelemetry-api>=1.40",
+  "pydantic>=2.12",
+  "pyyaml>=6.0.2",
+  "typer>=0.20",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.120", "uvicorn>=0.40"]
+mcp = ["mcp>=2.4,<3"]
+web = ["protego>=0.5", "trafilatura>=2.0"]
+
+[project.scripts]
+brandcheck = "brandcheck.cli:app"
+
+[dependency-groups]
+dev = [
+  "fastapi>=0.120",
+  "mcp>=2.4,<3",
+  "uvicorn>=0.40",
+  "hypothesis>=6.150",
+  "mypy>=1.19",
+  "protego>=0.5",
+  "trafilatura>=2.0",
+  "opentelemetry-sdk>=1.40",
+  "pytest>=9.0",
+  "ruff>=0.14",
+  "types-pyyaml>=6.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/brandcheck"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"brands" = "brandcheck/_data/brands"
+"evals/dataset.yml" = "brandcheck/_data/evals/dataset.yml"
+"evals/recordings.json" = "brandcheck/_data/evals/recordings.json"
+"evals/network_recordings.json" = "brandcheck/_data/evals/network_recordings.json"
+"networks" = "brandcheck/_data/networks"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "brands", "networks", "evals", "README.md", "LICENSE"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "S", "PT"]
+ignore = ["RUF001", "RUF002", "RUF003", "SIM905", "RUF012"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S104"]
+
+[tool.mypy]
+strict = true
+packages = ["brandcheck"]
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

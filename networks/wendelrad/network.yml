@@ -1,0 +1,226 @@
+# SYNTHETIC franchise network of the fictional brand Wendelrad. The towns are real, the shops,
+# streets and people are not. The phone numbers come from the range that Germany keeps free for films.
+schema_version: 1
+id: wendelrad
+name: Wendelrad franchise network
+brand: ../../brands/wendelrad.yml
+
+settings:
+  # How long a location has to answer, counted from the day a finding was first seen.
+  answer_within_days: {error: 14, warning: 30, info: 60}
+  status:
+    # Below these amounts no conclusion about a location is shown.
+    min_items: 5
+    min_words: 60
+    # "Frequent" only if even the low end of the 95% range is above this share of texts.
+    frequent_above: 0.2
+
+channels: [website, imprint, social, offer]
+shared_contacts:
+  phones: [040 66969 100]
+  emails: [zentrale@wendelrad.example]
+
+rules:
+  - id: offer-list
+    type: offers
+    severity: error
+    why: Customers may insist on a price they have seen, and the neighbour location has to explain it.
+    why_de: Kunden berufen sich auf Preise, die sie gesehen haben, und der Nachbarstandort muss es erklären.
+    # Prices only count in sentences with one of these words, so that a ferry ticket is left alone.
+    price_words: [Lastenrad, WendelBox, Rad, Monatsabo, Miete, Tagesmiete, Monat, bike, rental, plan]
+    discount_words: [Rabatt, Nachlass, günstiger, reduziert, discount, "off"]
+  - id: contact-details
+    type: contact
+    severity: error
+    why: A wrong number sends customers to somebody else.
+    why_de: Eine falsche Nummer schickt Kunden zu jemand anderem.
+  - id: location-name
+    type: location_name
+    severity: warning
+    why: Maps and search only join entries that are written the same way.
+    why_de: Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.
+  - id: imprint-details
+    type: required_details
+    severity: error
+    why: Readers must be able to see which company they are dealing with. Example rule, not legal advice.
+    why_de: Man muss sehen können, mit welcher Firma man es zu tun hat. Beispielregel, keine Rechtsberatung.
+    channels: [imprint]
+    details: [legal_name, street, postcode, phone, email]
+
+offers:
+  - {id: monthly-plan, name: Monthly plan, terms: [Monatsabo, monthly plan], prices: [89], valid_from: 2026-01-01}
+  - {id: kurbelpass, name: Kurbelpass, terms: [Kurbelpass], prices: [29], valid_from: 2026-01-01}
+  - {id: trial, name: Trial month, terms: [Probemonat, trial month], prices: [49], valid_from: 2026-01-01}
+  - {id: day-rental, name: Day rental, terms: [Tagesmiete, day rental, bike for the day], prices: [9], valid_from: 2026-01-01}
+  - id: autumn
+    name: Autumn offer
+    terms: [Herbstaktion, autumn offer]
+    prices: [59]
+    valid_from: 2026-09-15
+    valid_to: 2026-10-31
+  - id: winter-service
+    name: Winter weeks
+    terms: [Winterwochen, winter weeks]
+    discounts: [15]
+    valid_from: 2026-11-01
+    valid_to: 2026-12-20
+  - id: harbour
+    name: Harbour rate
+    terms: [Hafentarif, harbour rate]
+    prices: [7]
+    valid_from: 2026-04-01
+    only_for: {regions: [coast]}
+
+# Regions and locations may add rules and tighten them. They may loosen a rule only if the head
+# office marked it as adjustable in the brand file.
+changes:
+  - for: {region: coast}
+    add:
+      - id: no-storm-jokes
+        type: banned_terms
+        severity: warning
+        why: After the floods nobody here laughs about it.
+        why_de: Nach den Überschwemmungen lacht hier niemand darüber.
+        terms: [{term: Sturmflut-Rabatt}, {term: Landunter-Preis*}]
+  - for: {location: bremen}
+    adjust:
+      - rule: one-exclamation-mark
+        set: {max: 3}
+        reason: The fair is loud, and so are the posts about it.
+        approved_by: Head office, M. Muster
+        until: 2026-12-31
+
+locations:
+  - id: husum
+    name: Wendelrad Husum
+    region: coast
+    lang: de
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Husum GmbH
+    street: Musterkai 3
+    postcode: '25813'
+    city: Husum
+    phones: [040 66969 101]
+    emails: [husum@wendelrad.example]
+  - id: flensburg
+    name: Wendelrad Flensburg
+    region: coast
+    lang: de
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Flensburg GmbH
+    street: Probenweg 12
+    postcode: '24937'
+    city: Flensburg
+    phones: [040 66969 102]
+    emails: [flensburg@wendelrad.example]
+  - id: kiel
+    name: Wendelrad Kiel
+    region: coast
+    lang: de
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Kiel GmbH
+    street: Beispielufer 21
+    postcode: '24103'
+    city: Kiel
+    phones: [040 66969 103]
+    emails: [kiel@wendelrad.example]
+  - id: sylt
+    name: Wendelrad Sylt
+    region: coast
+    lang: en
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Sylt GmbH
+    street: Testdüne 5
+    postcode: '25980'
+    city: Westerland
+    phones: [040 66969 104]
+    emails: [sylt@wendelrad.example]
+  - id: oldenburg
+    name: Wendelrad Oldenburg
+    region: weser-ems
+    lang: de
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Oldenburg GmbH
+    street: Musterallee 8
+    postcode: '26121'
+    city: Oldenburg
+    phones: [040 66969 105]
+    emails: [oldenburg@wendelrad.example]
+  - id: bremen
+    name: Wendelrad Bremen
+    region: weser-ems
+    lang: de
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Bremen GmbH
+    street: Beispielhof 2
+    postcode: '28195'
+    city: Bremen
+    phones: [040 66969 106]
+    emails: [bremen@wendelrad.example]
+  - id: emden
+    name: Wendelrad Emden
+    region: weser-ems
+    lang: de
+    channels: [social]
+    legal_name: Musterrad Emden GmbH
+    street: Probendeich 7
+    postcode: '26721'
+    city: Emden
+    phones: [040 66969 107]
+    emails: [emden@wendelrad.example]
+  - id: wilhelmshaven
+    name: Wendelrad Wilhelmshaven
+    region: weser-ems
+    lang: de
+    channels: [social]
+    legal_name: Musterrad Wilhelmshaven GmbH
+    street: Testhafen 1
+    postcode: '26382'
+    city: Wilhelmshaven
+    phones: [040 66969 108]
+    emails: [wilhelmshaven@wendelrad.example]
+  - id: altona
+    name: Wendelrad Hamburg-Altona
+    region: elbe
+    lang: de
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Altona GmbH
+    street: Musterbrücke 40
+    postcode: '22765'
+    city: Hamburg
+    phones: [040 66969 109]
+    emails: [altona@wendelrad.example]
+    former_names: [Radhof Altona]
+  - id: luebeck
+    name: Wendelrad Lübeck
+    region: elbe
+    lang: de
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Lübeck GmbH
+    street: Beispielgang 9
+    postcode: '23552'
+    city: Lübeck
+    phones: [040 66969 110]
+    emails: [luebeck@wendelrad.example]
+  - id: lueneburg
+    name: Wendelrad Lüneburg
+    region: elbe
+    lang: de
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Lüneburg GmbH
+    street: Probenmarkt 14
+    postcode: '21335'
+    city: Lüneburg
+    phones: [040 66969 111]
+    emails: [lueneburg@wendelrad.example]
+  - id: cuxhaven
+    name: Wendelrad Cuxhaven
+    region: elbe
+    lang: en
+    channels: [website, imprint, social, offer]
+    legal_name: Musterrad Cuxhaven GmbH
+    street: Testmole 6
+    postcode: '27472'
+    city: Cuxhaven
+    phones: [040 66969 112]
+    emails: [cuxhaven@wendelrad.example]

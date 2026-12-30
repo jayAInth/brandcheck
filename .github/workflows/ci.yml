@@ -1,0 +1,64 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: uv sync --locked --python 3.12
+      - run: uv run ruff format --check
+      - run: uv run ruff check
+      - run: uv run mypy
+      - run: uv run pytest
+      - name: Evaluation gate, from saved model answers
+        run: |
+          uv run python evals/run.py
+          uv run python evals/network.py
+      - name: Website data is up to date
+        run: |
+          uv run python scripts/export_web.py
+          git diff --exit-code -- web/src/data web/public fixtures
+      - name: The built package works on its own
+        run: |
+          uv build --wheel
+          cd "$RUNNER_TEMP"
+          uvx --python 3.12 --from "$GITHUB_WORKSPACE"/dist/*.whl brandcheck network demo
+
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run format:check
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+  action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - id: check
+        continue-on-error: true
+        uses: ./
+        with:
+          files: examples/newsletter.md
+          brand: brands/wendelrad.yml
+      - name: The example breaks two rules, so the step has to fail
+        if: steps.check.outcome != 'failure'
+        run: exit 1

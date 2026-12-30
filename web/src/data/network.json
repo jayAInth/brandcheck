@@ -1,0 +1,3002 @@
+{
+ "id": "wendelrad",
+ "name": "Wendelrad franchise network",
+ "brand": {
+  "schema_version": 1,
+  "id": "wendelrad",
+  "name": "Wendelrad",
+  "version": "1.0.0",
+  "about": "Fictional cargo bike subscription in northern Germany. Says \"du\".",
+  "protected_names": [
+   "Husum",
+   "Flensburg",
+   "Kiel"
+  ],
+  "rules": [
+   {
+    "id": "hype-words",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Our bikes break sometimes and we fix them. Big words make the repair visit awkward.",
+    "why_de": "Unsere Räder gehen auch mal kaputt, und wir reparieren sie. Große Worte machen den Werkstattbesuch unangenehm.",
+    "adjustable": false,
+    "approval": null,
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*",
+      "use": null
+     },
+     {
+      "term": "einzigartig*",
+      "use": null
+     },
+     {
+      "term": "weltbest*",
+      "use": null
+     },
+     {
+      "term": "kinderleicht*",
+      "use": null
+     },
+     {
+      "term": "revolutionary",
+      "use": null
+     },
+     {
+      "term": "world-class",
+      "use": null
+     },
+     {
+      "term": "game-changer",
+      "use": null
+     },
+     {
+      "term": "game changer",
+      "use": null
+     },
+     {
+      "term": "effortless*",
+      "use": null
+     }
+    ],
+    "allow_in": []
+   },
+   {
+    "id": "say-lastenrad",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "One word for the product keeps search, signs and invoices the same.",
+    "why_de": "Ein Wort für das Produkt hält Suche, Schilder und Rechnungen einheitlich.",
+    "adjustable": false,
+    "approval": null,
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "Lastenfahrrad",
+      "use": "Lastenrad"
+     },
+     {
+      "term": "Transportrad",
+      "use": "Lastenrad"
+     },
+     {
+      "term": "cargo bicycle",
+      "use": "cargo bike"
+     },
+     {
+      "term": "freight bike",
+      "use": "cargo bike"
+     }
+    ],
+    "allow_in": []
+   },
+   {
+    "id": "product-names",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "These spellings are printed on the bikes and in the contract.",
+    "why_de": "Diese Schreibweisen stehen auf den Rädern und im Vertrag.",
+    "adjustable": false,
+    "approval": null,
+    "type": "naming",
+    "names": [
+     "Wendelrad",
+     "WendelBox",
+     "Kurbelpass"
+    ]
+   },
+   {
+    "id": "range-note-de",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "Riders plan school runs with this number. Wind and load change it.",
+    "why_de": "Eltern planen mit dieser Zahl den Schulweg. Wind und Beladung ändern sie.",
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "Reichweite"
+    ],
+    "any_of": [
+     "Die Reichweite hängt von Beladung, Wind und Temperatur ab."
+    ]
+   },
+   {
+    "id": "range-note-en",
+    "severity": "error",
+    "lang": [
+     "en"
+    ],
+    "why": "Riders plan school runs with this number. Wind and load change it.",
+    "why_de": "Eltern planen mit dieser Zahl den Schulweg. Wind und Beladung ändern sie.",
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "battery range",
+     "a range of"
+    ],
+    "any_of": [
+     "Range depends on load, wind and temperature."
+    ]
+   },
+   {
+    "id": "trial-note-de",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "The trial month turns into a subscription, and people should read that before they sign.",
+    "why_de": "Aus dem Probemonat wird ein Abo. Das sollte man vor der Unterschrift lesen.",
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "Probemonat"
+    ],
+    "any_of": [
+     "Danach monatlich kündbar.",
+     "Danach kannst du monatlich kündigen."
+    ]
+   },
+   {
+    "id": "trial-note-en",
+    "severity": "error",
+    "lang": [
+     "en"
+    ],
+    "why": "The trial month turns into a subscription, and people should read that before they sign.",
+    "why_de": "Aus dem Probemonat wird ein Abo. Das sollte man vor der Unterschrift lesen.",
+    "adjustable": false,
+    "approval": null,
+    "type": "required_text",
+    "when": [
+     "trial month"
+    ],
+    "any_of": [
+     "After that, cancel monthly.",
+     "You can cancel monthly after that."
+    ]
+   },
+   {
+    "id": "short-sentences",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Most people read us on a phone at a tram stop.",
+    "why_de": "Die meisten lesen uns auf dem Handy an der Haltestelle.",
+    "adjustable": true,
+    "approval": null,
+    "type": "sentence_length",
+    "max_words": 22
+   },
+   {
+    "id": "say-du",
+    "severity": "error",
+    "lang": [
+     "de"
+    ],
+    "why": "We say \"du\" in the shop, so we say it in writing.",
+    "why_de": "Im Laden sagen wir „du“, also schreiben wir es auch.",
+    "adjustable": false,
+    "approval": null,
+    "type": "address",
+    "form": "du"
+   },
+   {
+    "id": "one-exclamation-mark",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "One is a smile, two is shouting.",
+    "why_de": "Eins ist ein Lächeln, zwei sind Geschrei.",
+    "adjustable": true,
+    "approval": null,
+    "type": "character_limit",
+    "char": "!",
+    "max": 1
+   },
+   {
+    "id": "no-shaming",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Many of our riders also own a car. They came to us because nobody lectured them.",
+    "why_de": "Viele unserer Kunden haben auch ein Auto. Sie kamen, weil ihnen niemand eine Predigt gehalten hat.",
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not shame, blame or mock people for how they travel now, for example for driving a car. Naming a drawback of a trip, such as looking for parking, is allowed.",
+    "breaks": [
+     "Wer heute noch zum Bäcker fährt, hat den Klimaschutz nicht verstanden.",
+     "Still driving the kids to school? Shame on you."
+    ],
+    "fine": [
+     "Die Parkplatzsuche vor der Kita fällt weg.",
+     "Keep the car for the long trips."
+    ]
+   },
+   {
+    "id": "no-safety-promise",
+    "severity": "error",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "Nobody can promise what happens in traffic.",
+    "why_de": "Niemand kann versprechen, was im Verkehr passiert.",
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not promise or imply that riding is free of danger or that a passenger cannot be hurt. Describing a safety part, such as a belt or a brake, is allowed.",
+    "breaks": [
+     "In der Box kann deinem Kind nichts passieren.",
+     "Your toddler is completely protected, whatever happens on the road."
+    ],
+    "fine": [
+     "Zwei Dreipunktgurte halten die Kinder in der Box.",
+     "The disc brakes also work in the rain."
+    ]
+   },
+   {
+    "id": "no-rival-digs",
+    "severity": "warning",
+    "lang": [
+     "de",
+     "en"
+    ],
+    "why": "We repair other makes too, and their owners are our next customers.",
+    "why_de": "Wir reparieren auch andere Marken, und deren Besitzer sind unsere nächsten Kunden.",
+    "adjustable": false,
+    "approval": null,
+    "type": "judgement",
+    "rule": "Do not talk down other bike makers, shops or subscription services, named or implied. Stating our own terms without a comparison is allowed.",
+    "breaks": [
+     "Anders als die Billigräder vom Discounter hält unseres länger als einen Winter.",
+     "Other subscriptions hide the real price. We don't."
+    ],
+    "fine": [
+     "Die Wartung ist im Preis enthalten.",
+     "We also repair bikes from other makers."
+    ]
+   }
+  ]
+ },
+ "settings": {
+  "answer_within_days": {
+   "error": 14,
+   "warning": 30,
+   "info": 60
+  },
+  "status": {
+   "min_items": 5,
+   "min_words": 60,
+   "frequent_above": 0.2
+  }
+ },
+ "channels": [
+  "website",
+  "imprint",
+  "social",
+  "offer"
+ ],
+ "shared_contacts": {
+  "phones": [
+   "040 66969 100"
+  ],
+  "emails": [
+   "zentrale@wendelrad.example"
+  ]
+ },
+ "rules": [
+  {
+   "id": "offer-list",
+   "severity": "error",
+   "why": "Customers may insist on a price they have seen, and the neighbour location has to explain it.",
+   "why_de": "Kunden berufen sich auf Preise, die sie gesehen haben, und der Nachbarstandort muss es erklären.",
+   "channels": null,
+   "type": "offers",
+   "price_words": [
+    "Lastenrad",
+    "WendelBox",
+    "Rad",
+    "Monatsabo",
+    "Miete",
+    "Tagesmiete",
+    "Monat",
+    "bike",
+    "rental",
+    "plan"
+   ],
+   "discount_words": [
+    "Rabatt",
+    "Nachlass",
+    "günstiger",
+    "reduziert",
+    "discount",
+    "off"
+   ]
+  },
+  {
+   "id": "contact-details",
+   "severity": "error",
+   "why": "A wrong number sends customers to somebody else.",
+   "why_de": "Eine falsche Nummer schickt Kunden zu jemand anderem.",
+   "channels": null,
+   "type": "contact"
+  },
+  {
+   "id": "location-name",
+   "severity": "warning",
+   "why": "Maps and search only join entries that are written the same way.",
+   "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+   "channels": null,
+   "type": "location_name"
+  },
+  {
+   "id": "imprint-details",
+   "severity": "error",
+   "why": "Readers must be able to see which company they are dealing with. Example rule, not legal advice.",
+   "why_de": "Man muss sehen können, mit welcher Firma man es zu tun hat. Beispielregel, keine Rechtsberatung.",
+   "channels": [
+    "imprint"
+   ],
+   "type": "required_details",
+   "details": [
+    "legal_name",
+    "street",
+    "postcode",
+    "phone",
+    "email"
+   ]
+  }
+ ],
+ "offers": [
+  {
+   "id": "monthly-plan",
+   "name": "Monthly plan",
+   "terms": [
+    "Monatsabo",
+    "monthly plan"
+   ],
+   "prices": [
+    89.0
+   ],
+   "discounts": [],
+   "valid_from": "2026-01-01",
+   "valid_to": null,
+   "only_for": null
+  },
+  {
+   "id": "kurbelpass",
+   "name": "Kurbelpass",
+   "terms": [
+    "Kurbelpass"
+   ],
+   "prices": [
+    29.0
+   ],
+   "discounts": [],
+   "valid_from": "2026-01-01",
+   "valid_to": null,
+   "only_for": null
+  },
+  {
+   "id": "trial",
+   "name": "Trial month",
+   "terms": [
+    "Probemonat",
+    "trial month"
+   ],
+   "prices": [
+    49.0
+   ],
+   "discounts": [],
+   "valid_from": "2026-01-01",
+   "valid_to": null,
+   "only_for": null
+  },
+  {
+   "id": "day-rental",
+   "name": "Day rental",
+   "terms": [
+    "Tagesmiete",
+    "day rental",
+    "bike for the day"
+   ],
+   "prices": [
+    9.0
+   ],
+   "discounts": [],
+   "valid_from": "2026-01-01",
+   "valid_to": null,
+   "only_for": null
+  },
+  {
+   "id": "autumn",
+   "name": "Autumn offer",
+   "terms": [
+    "Herbstaktion",
+    "autumn offer"
+   ],
+   "prices": [
+    59.0
+   ],
+   "discounts": [],
+   "valid_from": "2026-09-15",
+   "valid_to": "2026-10-31",
+   "only_for": null
+  },
+  {
+   "id": "winter-service",
+   "name": "Winter weeks",
+   "terms": [
+    "Winterwochen",
+    "winter weeks"
+   ],
+   "prices": [],
+   "discounts": [
+    15.0
+   ],
+   "valid_from": "2026-11-01",
+   "valid_to": "2026-12-20",
+   "only_for": null
+  },
+  {
+   "id": "harbour",
+   "name": "Harbour rate",
+   "terms": [
+    "Hafentarif",
+    "harbour rate"
+   ],
+   "prices": [
+    7.0
+   ],
+   "discounts": [],
+   "valid_from": "2026-04-01",
+   "valid_to": null,
+   "only_for": {
+    "regions": [
+     "coast"
+    ],
+    "locations": []
+   }
+  }
+ ],
+ "changes": [
+  {
+   "target": "region coast",
+   "adjust": []
+  },
+  {
+   "target": "location bremen",
+   "adjust": [
+    {
+     "rule": "one-exclamation-mark",
+     "set": {
+      "max": 3,
+      "off": false
+     },
+     "reason": "The fair is loud, and so are the posts about it.",
+     "approved_by": "Head office, M. Muster",
+     "until": "2026-12-31"
+    }
+   ]
+  }
+ ],
+ "locations": [
+  {
+   "id": "husum",
+   "name": "Wendelrad Husum",
+   "region": "coast",
+   "lang": "de",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Husum GmbH",
+   "street": "Musterkai 3",
+   "postcode": "25813",
+   "city": "Husum",
+   "phones": [
+    "040 66969 101"
+   ],
+   "emails": [
+    "husum@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "no-storm-jokes",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "After the floods nobody here laughs about it.",
+       "why_de": "Nach den Überschwemmungen lacht hier niemand darüber.",
+       "adjustable": false,
+       "approval": null,
+       "type": "banned_terms",
+       "terms": [
+        {
+         "term": "Sturmflut-Rabatt",
+         "use": null
+        },
+        {
+         "term": "Landunter-Preis*",
+         "use": null
+        }
+       ],
+       "allow_in": []
+      },
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Husum"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flensburg",
+   "name": "Wendelrad Flensburg",
+   "region": "coast",
+   "lang": "de",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Flensburg GmbH",
+   "street": "Probenweg 12",
+   "postcode": "24937",
+   "city": "Flensburg",
+   "phones": [
+    "040 66969 102"
+   ],
+   "emails": [
+    "flensburg@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "no-storm-jokes",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "After the floods nobody here laughs about it.",
+       "why_de": "Nach den Überschwemmungen lacht hier niemand darüber.",
+       "adjustable": false,
+       "approval": null,
+       "type": "banned_terms",
+       "terms": [
+        {
+         "term": "Sturmflut-Rabatt",
+         "use": null
+        },
+        {
+         "term": "Landunter-Preis*",
+         "use": null
+        }
+       ],
+       "allow_in": []
+      },
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Flensburg"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kiel",
+   "name": "Wendelrad Kiel",
+   "region": "coast",
+   "lang": "de",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Kiel GmbH",
+   "street": "Beispielufer 21",
+   "postcode": "24103",
+   "city": "Kiel",
+   "phones": [
+    "040 66969 103"
+   ],
+   "emails": [
+    "kiel@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "no-storm-jokes",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "After the floods nobody here laughs about it.",
+       "why_de": "Nach den Überschwemmungen lacht hier niemand darüber.",
+       "adjustable": false,
+       "approval": null,
+       "type": "banned_terms",
+       "terms": [
+        {
+         "term": "Sturmflut-Rabatt",
+         "use": null
+        },
+        {
+         "term": "Landunter-Preis*",
+         "use": null
+        }
+       ],
+       "allow_in": []
+      },
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Kiel"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sylt",
+   "name": "Wendelrad Sylt",
+   "region": "coast",
+   "lang": "en",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Sylt GmbH",
+   "street": "Testdüne 5",
+   "postcode": "25980",
+   "city": "Westerland",
+   "phones": [
+    "040 66969 104"
+   ],
+   "emails": [
+    "sylt@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "no-storm-jokes",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "After the floods nobody here laughs about it.",
+       "why_de": "Nach den Überschwemmungen lacht hier niemand darüber.",
+       "adjustable": false,
+       "approval": null,
+       "type": "banned_terms",
+       "terms": [
+        {
+         "term": "Sturmflut-Rabatt",
+         "use": null
+        },
+        {
+         "term": "Landunter-Preis*",
+         "use": null
+        }
+       ],
+       "allow_in": []
+      },
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Sylt"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oldenburg",
+   "name": "Wendelrad Oldenburg",
+   "region": "weser-ems",
+   "lang": "de",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Oldenburg GmbH",
+   "street": "Musterallee 8",
+   "postcode": "26121",
+   "city": "Oldenburg",
+   "phones": [
+    "040 66969 105"
+   ],
+   "emails": [
+    "oldenburg@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Oldenburg"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bremen",
+   "name": "Wendelrad Bremen",
+   "region": "weser-ems",
+   "lang": "de",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Bremen GmbH",
+   "street": "Beispielhof 2",
+   "postcode": "28195",
+   "city": "Bremen",
+   "phones": [
+    "040 66969 106"
+   ],
+   "emails": [
+    "bremen@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": "2026-12-31",
+     "off": [],
+     "rules": [
+      {
+       "id": "one-exclamation-mark",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "One is a smile, two is shouting.",
+       "why_de": "Eins ist ein Lächeln, zwei sind Geschrei.",
+       "adjustable": true,
+       "approval": null,
+       "type": "character_limit",
+       "char": "!",
+       "max": 3
+      },
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Bremen"
+       ]
+      }
+     ]
+    },
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Bremen"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "emden",
+   "name": "Wendelrad Emden",
+   "region": "weser-ems",
+   "lang": "de",
+   "channels": [
+    "social"
+   ],
+   "legal_name": "Musterrad Emden GmbH",
+   "street": "Probendeich 7",
+   "postcode": "26721",
+   "city": "Emden",
+   "phones": [
+    "040 66969 107"
+   ],
+   "emails": [
+    "emden@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Emden"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wilhelmshaven",
+   "name": "Wendelrad Wilhelmshaven",
+   "region": "weser-ems",
+   "lang": "de",
+   "channels": [
+    "social"
+   ],
+   "legal_name": "Musterrad Wilhelmshaven GmbH",
+   "street": "Testhafen 1",
+   "postcode": "26382",
+   "city": "Wilhelmshaven",
+   "phones": [
+    "040 66969 108"
+   ],
+   "emails": [
+    "wilhelmshaven@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Wilhelmshaven"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "altona",
+   "name": "Wendelrad Hamburg-Altona",
+   "region": "elbe",
+   "lang": "de",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Altona GmbH",
+   "street": "Musterbrücke 40",
+   "postcode": "22765",
+   "city": "Hamburg",
+   "phones": [
+    "040 66969 109"
+   ],
+   "emails": [
+    "altona@wendelrad.example"
+   ],
+   "former_names": [
+    "Radhof Altona"
+   ],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Hamburg-Altona"
+       ]
+      },
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "banned_terms",
+       "terms": [
+        {
+         "term": "Radhof Altona",
+         "use": "Wendelrad Hamburg-Altona"
+        }
+       ],
+       "allow_in": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "luebeck",
+   "name": "Wendelrad Lübeck",
+   "region": "elbe",
+   "lang": "de",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Lübeck GmbH",
+   "street": "Beispielgang 9",
+   "postcode": "23552",
+   "city": "Lübeck",
+   "phones": [
+    "040 66969 110"
+   ],
+   "emails": [
+    "luebeck@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Lübeck"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lueneburg",
+   "name": "Wendelrad Lüneburg",
+   "region": "elbe",
+   "lang": "de",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Lüneburg GmbH",
+   "street": "Probenmarkt 14",
+   "postcode": "21335",
+   "city": "Lüneburg",
+   "phones": [
+    "040 66969 111"
+   ],
+   "emails": [
+    "lueneburg@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Lüneburg"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuxhaven",
+   "name": "Wendelrad Cuxhaven",
+   "region": "elbe",
+   "lang": "en",
+   "channels": [
+    "website",
+    "imprint",
+    "social",
+    "offer"
+   ],
+   "legal_name": "Musterrad Cuxhaven GmbH",
+   "street": "Testmole 6",
+   "postcode": "27472",
+   "city": "Cuxhaven",
+   "phones": [
+    "040 66969 112"
+   ],
+   "emails": [
+    "cuxhaven@wendelrad.example"
+   ],
+   "former_names": [],
+   "stretches": [
+    {
+     "until": null,
+     "off": [],
+     "rules": [
+      {
+       "id": "location-name",
+       "severity": "warning",
+       "lang": [
+        "de",
+        "en"
+       ],
+       "why": "Maps and search only join entries that are written the same way.",
+       "why_de": "Karten und Suche verbinden nur Einträge, die gleich geschrieben sind.",
+       "adjustable": false,
+       "approval": null,
+       "type": "naming",
+       "names": [
+        "Wendelrad Cuxhaven"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "months": {
+  "2026-10": {
+   "from": "2026-10-01",
+   "to": "2026-10-31",
+   "items": [
+    {
+     "id": "bremen-10-01",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-10-01",
+     "url": "https://social.example/bremen/beitrag-1",
+     "lang": "de",
+     "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+    },
+    {
+     "id": "husum-10-01",
+     "location": "husum",
+     "channel": "imprint",
+     "date": "2026-10-01",
+     "url": "https://husum.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Husum\nInhaber: Musterrad Husum GmbH\nMusterkai 3, 25813 Husum\nTelefon 040 66969 101\nE-Mail husum@wendelrad.example"
+    },
+    {
+     "id": "kiel-10-01",
+     "location": "kiel",
+     "channel": "social",
+     "date": "2026-10-01",
+     "url": "https://social.example/kiel/beitrag-1",
+     "lang": "de",
+     "text": "Der Radladen Wendelrad Kiel macht vom 23. bis zum 26. des Monats Pause."
+    },
+    {
+     "id": "bremen-10-02",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-10-02",
+     "url": "https://social.example/bremen/beitrag-2",
+     "lang": "de",
+     "text": "Der Freimarkt ist da! Wir parken dein Rad! Kostet nichts, macht Spaß!"
+    },
+    {
+     "id": "luebeck-10-01",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-10-02",
+     "url": "https://social.example/luebeck/beitrag-1",
+     "lang": "de",
+     "text": "Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt."
+    },
+    {
+     "id": "flensburg-10-01",
+     "location": "flensburg",
+     "channel": "website",
+     "date": "2026-10-03",
+     "url": "https://flensburg.wendelrad.example/seite-1",
+     "lang": "de",
+     "text": "Ruf uns an unter 040 66969 192, wir sind bis 18 Uhr da."
+    },
+    {
+     "id": "oldenburg-10-01",
+     "location": "oldenburg",
+     "channel": "website",
+     "date": "2026-10-03",
+     "url": "https://oldenburg.wendelrad.example/seite-1",
+     "lang": "de",
+     "text": "Fragen? Unsere Nummer ist 040/66969-150. Wir rufen auch zurück."
+    },
+    {
+     "id": "cuxhaven-10-01",
+     "location": "cuxhaven",
+     "channel": "social",
+     "date": "2026-10-04",
+     "url": "https://social.example/cuxhaven/beitrag-1",
+     "lang": "en",
+     "text": "Looking for a job with oily hands? Write to cuxhaven@wendelrad.example."
+    },
+    {
+     "id": "kiel-10-02",
+     "location": "kiel",
+     "channel": "social",
+     "date": "2026-10-04",
+     "url": "https://social.example/kiel/beitrag-2",
+     "lang": "de",
+     "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein."
+    },
+    {
+     "id": "oldenburg-10-02",
+     "location": "oldenburg",
+     "channel": "website",
+     "date": "2026-10-05",
+     "url": "https://oldenburg.wendelrad.example/seite-2",
+     "lang": "de",
+     "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat."
+    },
+    {
+     "id": "sylt-10-01",
+     "location": "sylt",
+     "channel": "imprint",
+     "date": "2026-10-05",
+     "url": "https://sylt.wendelrad.example/impressum",
+     "lang": "en",
+     "text": "Imprint\nWendelrad Sylt\nOwner: Musterrad Sylt GmbH\nTestdüne 5, 25980 Westerland\nPhone 040 66969 104\nEmail sylt@wendelrad.example"
+    },
+    {
+     "id": "kiel-10-03",
+     "location": "kiel",
+     "channel": "social",
+     "date": "2026-10-06",
+     "url": "https://social.example/kiel/beitrag-3",
+     "lang": "de",
+     "text": "Die Werkstatt in Kiel ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei."
+    },
+    {
+     "id": "lueneburg-10-01",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-10-06",
+     "url": "https://social.example/lueneburg/beitrag-1",
+     "lang": "de",
+     "text": "Die Werkstatt in Lüneburg ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei."
+    },
+    {
+     "id": "oldenburg-10-03",
+     "location": "oldenburg",
+     "channel": "imprint",
+     "date": "2026-10-06",
+     "url": "https://oldenburg.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Oldenburg\nInhaber: Musterrad Oldenburg GmbH\nMusterallee 8, 26121 Oldenburg\nTelefon 040 66969 105\nE-Mail oldenburg@wendelrad.example"
+    },
+    {
+     "id": "altona-10-01",
+     "location": "altona",
+     "channel": "website",
+     "date": "2026-10-07",
+     "url": "https://altona.wendelrad.example/seite-1",
+     "lang": "de",
+     "text": "Unser Laden liegt in der Musterbrücke 40, 22765 Hamburg. Der Hof ist über die Rampe erreichbar."
+    },
+    {
+     "id": "cuxhaven-10-02",
+     "location": "cuxhaven",
+     "channel": "website",
+     "date": "2026-10-07",
+     "url": "https://cuxhaven.wendelrad.example/seite-2",
+     "lang": "en",
+     "text": "With the Kurbelpass you can borrow a bike at any station. It costs 29 euros a month."
+    },
+    {
+     "id": "flensburg-10-02",
+     "location": "flensburg",
+     "channel": "website",
+     "date": "2026-10-07",
+     "url": "https://flensburg.wendelrad.example/seite-2",
+     "lang": "de",
+     "text": "Das Monatsabo gibt es bei uns für 79 Euro im Monat. Schloss inklusive."
+    },
+    {
+     "id": "husum-10-02",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-10-07",
+     "url": "https://social.example/husum/beitrag-2",
+     "lang": "de",
+     "text": "Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox."
+    },
+    {
+     "id": "kiel-10-04",
+     "location": "kiel",
+     "channel": "offer",
+     "date": "2026-10-07",
+     "url": "https://kiel.wendelrad.example/angebote-4",
+     "lang": "de",
+     "text": "Herbstaktion: Der erste Monat mit der WendelBox kostet 59 Euro. Das gilt bis zum 31. Oktober."
+    },
+    {
+     "id": "husum-10-03",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-10-08",
+     "url": "https://social.example/husum/beitrag-3",
+     "lang": "de",
+     "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+    },
+    {
+     "id": "lueneburg-10-02",
+     "location": "lueneburg",
+     "channel": "website",
+     "date": "2026-10-08",
+     "url": "https://lueneburg.wendelrad.example/seite-2",
+     "lang": "de",
+     "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar."
+    },
+    {
+     "id": "oldenburg-10-04",
+     "location": "oldenburg",
+     "channel": "social",
+     "date": "2026-10-08",
+     "url": "https://social.example/oldenburg/beitrag-4",
+     "lang": "de",
+     "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro."
+    },
+    {
+     "id": "altona-10-02",
+     "location": "altona",
+     "channel": "website",
+     "date": "2026-10-09",
+     "url": "https://altona.wendelrad.example/seite-2",
+     "lang": "de",
+     "text": "Seit März heißt der Radhof Altona nicht mehr nur Radhof, aber alle sagen es noch."
+    },
+    {
+     "id": "flensburg-10-03",
+     "location": "flensburg",
+     "channel": "imprint",
+     "date": "2026-10-09",
+     "url": "https://flensburg.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Flensburg\nInhaber: Musterrad Flensburg GmbH\nProbenweg 12, 24937 Flensburg\nTelefon 040 66969 102\nE-Mail flensburg@wendelrad.example"
+    },
+    {
+     "id": "luebeck-10-02",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-10-09",
+     "url": "https://social.example/luebeck/beitrag-2",
+     "lang": "de",
+     "text": "Der Discounter verkauft jetzt auch Lastenräder. Viel Glück beim Bremsen."
+    },
+    {
+     "id": "lueneburg-10-03",
+     "location": "lueneburg",
+     "channel": "website",
+     "date": "2026-10-09",
+     "url": "https://lueneburg.wendelrad.example/seite-3",
+     "lang": "de",
+     "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat."
+    },
+    {
+     "id": "bremen-10-03",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-10-10",
+     "url": "https://social.example/bremen/beitrag-3",
+     "lang": "de",
+     "text": "Frage der Woche: Was war das Seltsamste, das du je mit dem Rad transportiert hast?"
+    },
+    {
+     "id": "oldenburg-10-05",
+     "location": "oldenburg",
+     "channel": "social",
+     "date": "2026-10-10",
+     "url": "https://social.example/oldenburg/beitrag-5",
+     "lang": "de",
+     "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+    },
+    {
+     "id": "flensburg-10-04",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-10-11",
+     "url": "https://social.example/flensburg/beitrag-4",
+     "lang": "de",
+     "text": "Wer für zwei Brötchen den Motor anlässt, dem ist nicht zu helfen. Wir haben Räder."
+    },
+    {
+     "id": "husum-10-04",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-10-11",
+     "url": "https://social.example/husum/beitrag-4",
+     "lang": "de",
+     "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+    },
+    {
+     "id": "bremen-10-04",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-10-12",
+     "url": "https://social.example/bremen/beitrag-4",
+     "lang": "de",
+     "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei."
+    },
+    {
+     "id": "lueneburg-10-04",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-10-12",
+     "url": "https://social.example/lueneburg/beitrag-4",
+     "lang": "de",
+     "text": "Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder."
+    },
+    {
+     "id": "sylt-10-02",
+     "location": "sylt",
+     "channel": "social",
+     "date": "2026-10-12",
+     "url": "https://social.example/sylt/beitrag-2",
+     "lang": "en",
+     "text": "The workshop is open again from Tuesday to Saturday. Just come by."
+    },
+    {
+     "id": "altona-10-03",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-10-13",
+     "url": "https://social.example/altona/beitrag-3",
+     "lang": "de",
+     "text": "Willkommen bei Wendelrad Hamburg Altona. Der Kaffee ist fertig."
+    },
+    {
+     "id": "flensburg-10-05",
+     "location": "flensburg",
+     "channel": "offer",
+     "date": "2026-10-13",
+     "url": "https://flensburg.wendelrad.example/angebote-5",
+     "lang": "de",
+     "text": "Nur bei uns: 30 % Rabatt auf jede Reparatur bis Monatsende."
+    },
+    {
+     "id": "kiel-10-05",
+     "location": "kiel",
+     "channel": "website",
+     "date": "2026-10-13",
+     "url": "https://kiel.wendelrad.example/seite-5",
+     "lang": "de",
+     "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat."
+    },
+    {
+     "id": "altona-10-04",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-10-14",
+     "url": "https://social.example/altona/beitrag-4",
+     "lang": "de",
+     "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei."
+    },
+    {
+     "id": "emden-10-01",
+     "location": "emden",
+     "channel": "social",
+     "date": "2026-10-14",
+     "url": "https://social.example/emden/beitrag-1",
+     "lang": "de",
+     "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+    },
+    {
+     "id": "flensburg-10-06",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-10-14",
+     "url": "https://social.example/flensburg/beitrag-6",
+     "lang": "de",
+     "text": "Die Wendelbox passt sogar in den Fahrstuhl. Wir haben es ausprobiert."
+    },
+    {
+     "id": "husum-10-05",
+     "location": "husum",
+     "channel": "website",
+     "date": "2026-10-15",
+     "url": "https://husum.wendelrad.example/seite-5",
+     "lang": "de",
+     "text": "Unser Laden liegt in der Musterkai 3, 25813 Husum. Der Hof ist über die Rampe erreichbar."
+    },
+    {
+     "id": "sylt-10-03",
+     "location": "sylt",
+     "channel": "social",
+     "date": "2026-10-15",
+     "url": "https://social.example/sylt/beitrag-3",
+     "lang": "en",
+     "text": "Rain does not have to stop you. We show you how to fit the cover in a minute."
+    },
+    {
+     "id": "bremen-10-05",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-10-16",
+     "url": "https://social.example/bremen/beitrag-5",
+     "lang": "de",
+     "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+    },
+    {
+     "id": "flensburg-10-07",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-10-16",
+     "url": "https://social.example/flensburg/beitrag-7",
+     "lang": "de",
+     "text": "Revolutionäres Fahrgefühl für ganz Flensburg. Hol dir jetzt dein Lastenrad."
+    },
+    {
+     "id": "oldenburg-10-06",
+     "location": "oldenburg",
+     "channel": "social",
+     "date": "2026-10-16",
+     "url": "https://social.example/oldenburg/beitrag-6",
+     "lang": "de",
+     "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden."
+    },
+    {
+     "id": "sylt-10-04",
+     "location": "sylt",
+     "channel": "website",
+     "date": "2026-10-16",
+     "url": "https://sylt.wendelrad.example/seite-4",
+     "lang": "en",
+     "text": "With the Kurbelpass you can borrow a bike at any station. It costs 29 euros a month."
+    },
+    {
+     "id": "lueneburg-10-05",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-10-17",
+     "url": "https://social.example/lueneburg/beitrag-5",
+     "lang": "de",
+     "text": "Kinderleicht zu fahren, auch mit vollem Korb."
+    },
+    {
+     "id": "oldenburg-10-07",
+     "location": "oldenburg",
+     "channel": "social",
+     "date": "2026-10-17",
+     "url": "https://social.example/oldenburg/beitrag-7",
+     "lang": "de",
+     "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein."
+    },
+    {
+     "id": "lueneburg-10-06",
+     "location": "lueneburg",
+     "channel": "imprint",
+     "date": "2026-10-18",
+     "url": "https://lueneburg.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Lüneburg\nInhaber: Musterrad Lüneburg GmbH\nProbenmarkt 14, 21335 Lüneburg\nTelefon 040 66969 111\nE-Mail lueneburg@wendelrad.example"
+    },
+    {
+     "id": "bremen-10-06",
+     "location": "bremen",
+     "channel": "website",
+     "date": "2026-10-19",
+     "url": "https://bremen.wendelrad.example/seite-6",
+     "lang": "de",
+     "text": "Du erreichst Wendelrad Bremen unter 040 66969 106. Montags ist das Telefon nicht besetzt."
+    },
+    {
+     "id": "flensburg-10-08",
+     "location": "flensburg",
+     "channel": "website",
+     "date": "2026-10-19",
+     "url": "https://flensburg.wendelrad.example/seite-8",
+     "lang": "de",
+     "text": "Unser Laden liegt in der Probenweg 12, 24937 Flensburg. Der Hof ist über die Rampe erreichbar."
+    },
+    {
+     "id": "husum-10-06",
+     "location": "husum",
+     "channel": "offer",
+     "date": "2026-10-19",
+     "url": "https://husum.wendelrad.example/angebote-6",
+     "lang": "de",
+     "text": "Am Hafen gilt der Hafentarif: ein Tag für 7 Euro, solange Räder da sind."
+    },
+    {
+     "id": "kiel-10-06",
+     "location": "kiel",
+     "channel": "website",
+     "date": "2026-10-19",
+     "url": "https://kiel.wendelrad.example/seite-6",
+     "lang": "de",
+     "text": "Das Monatsabo kostet 89 Euro im Monat. Wartung und Schloss sind dabei."
+    },
+    {
+     "id": "luebeck-10-03",
+     "location": "luebeck",
+     "channel": "website",
+     "date": "2026-10-19",
+     "url": "https://luebeck.wendelrad.example/seite-3",
+     "lang": "de",
+     "text": "Unser Rahmen hält jeden Aufprall aus. Dein Kind steigt immer lachend aus."
+    },
+    {
+     "id": "sylt-10-05",
+     "location": "sylt",
+     "channel": "website",
+     "date": "2026-10-19",
+     "url": "https://sylt.wendelrad.example/seite-5",
+     "lang": "en",
+     "text": "The monthly plan costs 89 euros a month. Servicing and a lock are included."
+    },
+    {
+     "id": "husum-10-07",
+     "location": "husum",
+     "channel": "website",
+     "date": "2026-10-20",
+     "url": "https://husum.wendelrad.example/seite-7",
+     "lang": "de",
+     "text": "Die Reichweite liegt bei 70 Kilometern. Die Reichweite hängt von Beladung, Wind und Temperatur ab."
+    },
+    {
+     "id": "kiel-10-07",
+     "location": "kiel",
+     "channel": "social",
+     "date": "2026-10-20",
+     "url": "https://social.example/kiel/beitrag-7",
+     "lang": "de",
+     "text": "Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt."
+    },
+    {
+     "id": "luebeck-10-04",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-10-20",
+     "url": "https://social.example/luebeck/beitrag-4",
+     "lang": "de",
+     "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro."
+    },
+    {
+     "id": "lueneburg-10-07",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-10-20",
+     "url": "https://social.example/lueneburg/beitrag-7",
+     "lang": "de",
+     "text": "Auf dem Markt in Lüneburg stehen wir am Samstag neben dem Käsestand."
+    },
+    {
+     "id": "sylt-10-06",
+     "location": "sylt",
+     "channel": "website",
+     "date": "2026-10-20",
+     "url": "https://sylt.wendelrad.example/seite-6",
+     "lang": "en",
+     "text": "You can reach Wendelrad Sylt on 040 66969 104. Nobody answers on Mondays."
+    },
+    {
+     "id": "altona-10-05",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-10-21",
+     "url": "https://social.example/altona/beitrag-5",
+     "lang": "de",
+     "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+    },
+    {
+     "id": "cuxhaven-10-03",
+     "location": "cuxhaven",
+     "channel": "imprint",
+     "date": "2026-10-21",
+     "url": "https://cuxhaven.wendelrad.example/impressum",
+     "lang": "en",
+     "text": "Imprint\nWendelrad Cuxhaven\nOwner: Musterrad Cuxhaven GmbH\nTestmole 6, 27472 Cuxhaven\nPhone 040 66969 112\nEmail cuxhaven@wendelrad.example"
+    },
+    {
+     "id": "flensburg-10-09",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-10-21",
+     "url": "https://social.example/flensburg/beitrag-9",
+     "lang": "de",
+     "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden."
+    },
+    {
+     "id": "kiel-10-08",
+     "location": "kiel",
+     "channel": "imprint",
+     "date": "2026-10-21",
+     "url": "https://kiel.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Kiel\nInhaber: Musterrad Kiel GmbH\nBeispielufer 12, 24103 Kiel\nTelefon 040 66969 103\nE-Mail kiel@wendelrad.example"
+    },
+    {
+     "id": "altona-10-06",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-10-22",
+     "url": "https://social.example/altona/beitrag-6",
+     "lang": "de",
+     "text": "Die Werkstatt in Hamburg ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei."
+    },
+    {
+     "id": "luebeck-10-05",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-10-22",
+     "url": "https://social.example/luebeck/beitrag-5",
+     "lang": "de",
+     "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden."
+    },
+    {
+     "id": "lueneburg-10-08",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-10-22",
+     "url": "https://social.example/lueneburg/beitrag-8",
+     "lang": "de",
+     "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro."
+    },
+    {
+     "id": "bremen-10-07",
+     "location": "bremen",
+     "channel": "imprint",
+     "date": "2026-10-23",
+     "url": "https://bremen.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Bremen\nInhaber: Musterrad Bremen GmbH\nBeispielhof 2, 28195 Bremen\nTelefon 040 66969 106\nE-Mail bremen@wendelrad.example"
+    },
+    {
+     "id": "cuxhaven-10-04",
+     "location": "cuxhaven",
+     "channel": "website",
+     "date": "2026-10-23",
+     "url": "https://cuxhaven.wendelrad.example/seite-4",
+     "lang": "en",
+     "text": "The monthly plan costs 89 euros a month. Servicing and a lock are included."
+    },
+    {
+     "id": "flensburg-10-10",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-10-23",
+     "url": "https://social.example/flensburg/beitrag-10",
+     "lang": "de",
+     "text": "Endlich Wochenende! Endlich Wind! Endlich Zeit für eine Tour!"
+    },
+    {
+     "id": "cuxhaven-10-05",
+     "location": "cuxhaven",
+     "channel": "social",
+     "date": "2026-10-24",
+     "url": "https://social.example/cuxhaven/beitrag-5",
+     "lang": "en",
+     "text": "On Sunday we ride to the water together. We meet at 11 in front of the shop."
+    },
+    {
+     "id": "husum-10-08",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-10-24",
+     "url": "https://social.example/husum/beitrag-8",
+     "lang": "de",
+     "text": "Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder."
+    },
+    {
+     "id": "oldenburg-10-08",
+     "location": "oldenburg",
+     "channel": "social",
+     "date": "2026-10-24",
+     "url": "https://social.example/oldenburg/beitrag-8",
+     "lang": "de",
+     "text": "Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox."
+    },
+    {
+     "id": "sylt-10-07",
+     "location": "sylt",
+     "channel": "social",
+     "date": "2026-10-24",
+     "url": "https://social.example/sylt/beitrag-7",
+     "lang": "en",
+     "text": "A game-changer for beach days. Ask us for a ride along the dunes."
+    },
+    {
+     "id": "altona-10-07",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-10-25",
+     "url": "https://social.example/altona/beitrag-7",
+     "lang": "de",
+     "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+    },
+    {
+     "id": "lueneburg-10-09",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-10-25",
+     "url": "https://social.example/lueneburg/beitrag-9",
+     "lang": "de",
+     "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein."
+    },
+    {
+     "id": "sylt-10-08",
+     "location": "sylt",
+     "channel": "website",
+     "date": "2026-10-25",
+     "url": "https://sylt.wendelrad.example/seite-8",
+     "lang": "en",
+     "text": "The new model has a battery range of 70 kilometres, enough for the whole island."
+    },
+    {
+     "id": "cuxhaven-10-06",
+     "location": "cuxhaven",
+     "channel": "social",
+     "date": "2026-10-26",
+     "url": "https://social.example/cuxhaven/beitrag-6",
+     "lang": "en",
+     "text": "Our freight bike of the week is called Greta."
+    },
+    {
+     "id": "flensburg-10-11",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-10-26",
+     "url": "https://social.example/flensburg/beitrag-11",
+     "lang": "de",
+     "text": "Testen Sie unser neues Lastenrad. Wir freuen uns auf Ihren Besuch."
+    },
+    {
+     "id": "luebeck-10-06",
+     "location": "luebeck",
+     "channel": "imprint",
+     "date": "2026-10-26",
+     "url": "https://luebeck.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Lübeck\nInhaber: Musterrad Lübeck GmbH\nBeispielgang 9, 23552 Lübeck\nTelefon 040 66969 110\nE-Mail luebeck@wendelrad.example"
+    },
+    {
+     "id": "altona-10-08",
+     "location": "altona",
+     "channel": "imprint",
+     "date": "2026-10-27",
+     "url": "https://altona.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Hamburg-Altona\nInhaber: Musterrad Altona GmbH\nMusterbrücke 40, 22765 Hamburg\nTelefon 040 66969 109\nE-Mail altona@wendelrad.example"
+    },
+    {
+     "id": "bremen-10-08",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-10-27",
+     "url": "https://social.example/bremen/beitrag-8",
+     "lang": "de",
+     "text": "Heute lange offen! Kommt mit Hunger! Es gibt Waffeln!"
+    },
+    {
+     "id": "flensburg-10-12",
+     "location": "flensburg",
+     "channel": "website",
+     "date": "2026-10-27",
+     "url": "https://flensburg.wendelrad.example/seite-12",
+     "lang": "de",
+     "text": "Mit dem neuen Akku steigt die Reichweite auf 75 Kilometer."
+    },
+    {
+     "id": "luebeck-10-07",
+     "location": "luebeck",
+     "channel": "website",
+     "date": "2026-10-27",
+     "url": "https://luebeck.wendelrad.example/seite-7",
+     "lang": "de",
+     "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar."
+    },
+    {
+     "id": "cuxhaven-10-07",
+     "location": "cuxhaven",
+     "channel": "social",
+     "date": "2026-10-28",
+     "url": "https://social.example/cuxhaven/beitrag-7",
+     "lang": "en",
+     "text": "New baskets have arrived, in green and in grey. They fit every bike we rent out."
+    },
+    {
+     "id": "emden-10-02",
+     "location": "emden",
+     "channel": "social",
+     "date": "2026-10-28",
+     "url": "https://social.example/emden/beitrag-2",
+     "lang": "de",
+     "text": "Die Werkstatt in Emden ist wieder von Dienstag bis Samstag offen. Komm einfach vorbei."
+    },
+    {
+     "id": "husum-10-09",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-10-28",
+     "url": "https://social.example/husum/beitrag-9",
+     "lang": "de",
+     "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an husum@wendelrad.example."
+    },
+    {
+     "id": "luebeck-10-08",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-10-28",
+     "url": "https://social.example/luebeck/beitrag-8",
+     "lang": "de",
+     "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an luebeck@wendelrad.example."
+    }
+   ],
+   "model_findings": [
+    {
+     "rule_id": "no-shaming",
+     "rule_type": "judgement",
+     "severity": "error",
+     "confidence": "high",
+     "start": 0,
+     "end": 65,
+     "quote": "Wer für zwei Brötchen den Motor anlässt, dem ist nicht zu helfen.",
+     "message": "Der Satz macht Menschen lächerlich, die für kurze Wege mit dem Auto fahren, und verstößt damit gegen die Regel gegen Beschämung.",
+     "fix": null,
+     "item": "flensburg-10-04"
+    },
+    {
+     "rule_id": "no-rival-digs",
+     "rule_type": "judgement",
+     "severity": "warning",
+     "confidence": "high",
+     "start": 48,
+     "end": 72,
+     "quote": "Viel Glück beim Bremsen.",
+     "message": "Der Satz setzt den Discounter und seine Lastenräder herab, indem er deren Bremsen infrage stellt.",
+     "fix": null,
+     "item": "luebeck-10-02"
+    },
+    {
+     "rule_id": "no-safety-promise",
+     "rule_type": "judgement",
+     "severity": "error",
+     "confidence": "high",
+     "start": 0,
+     "end": 37,
+     "quote": "Unser Rahmen hält jeden Aufprall aus.",
+     "message": "Der Satz verspricht, dass der Rahmen jeden Aufprall aushält, und suggeriert damit Gefahrlosigkeit beim Mitfahren.",
+     "fix": null,
+     "item": "luebeck-10-03"
+    },
+    {
+     "rule_id": "no-safety-promise",
+     "rule_type": "judgement",
+     "severity": "error",
+     "confidence": "medium",
+     "start": 38,
+     "end": 73,
+     "quote": "Dein Kind steigt immer lachend aus.",
+     "message": "Der Satz impliziert, dass dem Kind während der Fahrt nie etwas passieren kann.",
+     "fix": null,
+     "item": "luebeck-10-03"
+    }
+   ]
+  },
+  "2026-11": {
+   "from": "2026-11-01",
+   "to": "2026-11-30",
+   "items": [
+    {
+     "id": "luebeck-11-01",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-11-01",
+     "url": "https://social.example/luebeck/beitrag-1",
+     "lang": "de",
+     "text": "Stau auf der Brücke, und mittendrin die üblichen Einzelsitzer. Peinlich, oder?"
+    },
+    {
+     "id": "oldenburg-11-01",
+     "location": "oldenburg",
+     "channel": "social",
+     "date": "2026-11-01",
+     "url": "https://social.example/oldenburg/beitrag-1",
+     "lang": "de",
+     "text": "Den Anhänger hat die Tischlerei nebenan gebaut. Du erreichst sie unter 040 66969 777."
+    },
+    {
+     "id": "lueneburg-11-01",
+     "location": "lueneburg",
+     "channel": "imprint",
+     "date": "2026-11-02",
+     "url": "https://lueneburg.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Lüneburg\nProbenmarkt 14, 21335 Lüneburg\nE-Mail lueneburg@wendelrad.example"
+    },
+    {
+     "id": "oldenburg-11-02",
+     "location": "oldenburg",
+     "channel": "imprint",
+     "date": "2026-11-02",
+     "url": "https://oldenburg.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Oldenburg\nInhaber: Musterrad Oldenburg GmbH\nMusterallee 8, 26121 Oldenburg\nTelefon 040 66969 105\nE-Mail oldenburg@wendelrad.example"
+    },
+    {
+     "id": "flensburg-11-01",
+     "location": "flensburg",
+     "channel": "website",
+     "date": "2026-11-03",
+     "url": "https://flensburg.wendelrad.example/seite-1",
+     "lang": "de",
+     "text": "Unser Laden liegt in der Probenweg 12, 24937 Flensburg. Der Hof ist über die Rampe erreichbar."
+    },
+    {
+     "id": "cuxhaven-11-01",
+     "location": "cuxhaven",
+     "channel": "social",
+     "date": "2026-11-04",
+     "url": "https://social.example/cuxhaven/beitrag-1",
+     "lang": "en",
+     "text": "Rain does not have to stop you. We show you how to fit the cover in a minute."
+    },
+    {
+     "id": "flensburg-11-02",
+     "location": "flensburg",
+     "channel": "website",
+     "date": "2026-11-04",
+     "url": "https://flensburg.wendelrad.example/seite-2",
+     "lang": "de",
+     "text": "Du erreichst Wendelrad Flensburg unter 040 66969 102. Montags ist das Telefon nicht besetzt."
+    },
+    {
+     "id": "kiel-11-01",
+     "location": "kiel",
+     "channel": "website",
+     "date": "2026-11-04",
+     "url": "https://kiel.wendelrad.example/seite-1",
+     "lang": "de",
+     "text": "Du erreichst Wendelrad Kiel unter 040 66969 103. Montags ist das Telefon nicht besetzt."
+    },
+    {
+     "id": "lueneburg-11-02",
+     "location": "lueneburg",
+     "channel": "offer",
+     "date": "2026-11-04",
+     "url": "https://lueneburg.wendelrad.example/angebote-2",
+     "lang": "de",
+     "text": "Hafentarif jetzt auch bei uns: ein Tag für 7 Euro."
+    },
+    {
+     "id": "sylt-11-01",
+     "location": "sylt",
+     "channel": "social",
+     "date": "2026-11-04",
+     "url": "https://social.example/sylt/beitrag-1",
+     "lang": "en",
+     "text": "Dinner tip: the fish stall next door has soup for 6 euros after five."
+    },
+    {
+     "id": "emden-11-01",
+     "location": "emden",
+     "channel": "social",
+     "date": "2026-11-05",
+     "url": "https://social.example/emden/beitrag-1",
+     "lang": "de",
+     "text": "Das weltbeste Lastenrad steht jetzt auch in Emden."
+    },
+    {
+     "id": "husum-11-01",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-11-05",
+     "url": "https://social.example/husum/beitrag-1",
+     "lang": "de",
+     "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro."
+    },
+    {
+     "id": "bremen-11-01",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-11-06",
+     "url": "https://social.example/bremen/beitrag-1",
+     "lang": "de",
+     "text": "Frage der Woche: Was war das Seltsamste, das du je mit dem Rad transportiert hast?"
+    },
+    {
+     "id": "flensburg-11-03",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-06",
+     "url": "https://social.example/flensburg/beitrag-3",
+     "lang": "de",
+     "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei."
+    },
+    {
+     "id": "sylt-11-02",
+     "location": "sylt",
+     "channel": "social",
+     "date": "2026-11-06",
+     "url": "https://social.example/sylt/beitrag-2",
+     "lang": "en",
+     "text": "On Sunday we ride to the water together. We meet at 11 in front of the shop."
+    },
+    {
+     "id": "bremen-11-02",
+     "location": "bremen",
+     "channel": "website",
+     "date": "2026-11-07",
+     "url": "https://bremen.wendelrad.example/seite-2",
+     "lang": "de",
+     "text": "Das Monatsabo kostet 89 Euro im Monat. Wartung und Schloss sind dabei."
+    },
+    {
+     "id": "lueneburg-11-03",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-11-07",
+     "url": "https://social.example/lueneburg/beitrag-3",
+     "lang": "de",
+     "text": "Neue Körbe sind da, in Grün und in Grau. Sie passen auf jedes Lastenrad von uns."
+    },
+    {
+     "id": "sylt-11-03",
+     "location": "sylt",
+     "channel": "website",
+     "date": "2026-11-07",
+     "url": "https://sylt.wendelrad.example/seite-3",
+     "lang": "en",
+     "text": "The day rental is 12 euros in the holiday season."
+    },
+    {
+     "id": "cuxhaven-11-02",
+     "location": "cuxhaven",
+     "channel": "offer",
+     "date": "2026-11-08",
+     "url": "https://cuxhaven.wendelrad.example/angebote-2",
+     "lang": "en",
+     "text": "Autumn offer: your first month with the WendelBox for 59 euros."
+    },
+    {
+     "id": "kiel-11-02",
+     "location": "kiel",
+     "channel": "social",
+     "date": "2026-11-08",
+     "url": "https://social.example/kiel/beitrag-2",
+     "lang": "de",
+     "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+    },
+    {
+     "id": "altona-11-01",
+     "location": "altona",
+     "channel": "offer",
+     "date": "2026-11-09",
+     "url": "https://altona.wendelrad.example/angebote-1",
+     "lang": "de",
+     "text": "Black Friday im Radladen: ein Fünftel weniger auf das Monatsabo."
+    },
+    {
+     "id": "cuxhaven-11-03",
+     "location": "cuxhaven",
+     "channel": "website",
+     "date": "2026-11-10",
+     "url": "https://cuxhaven.wendelrad.example/seite-3",
+     "lang": "en",
+     "text": "The monthly plan costs 89 euros a month. Servicing and a lock are included."
+    },
+    {
+     "id": "luebeck-11-02",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-11-10",
+     "url": "https://social.example/luebeck/beitrag-2",
+     "lang": "de",
+     "text": "Heute war die Brücke zu. Mit dem Rad kamen wir über den Steg, mit dem Auto half nur Radio."
+    },
+    {
+     "id": "altona-11-02",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-11-11",
+     "url": "https://social.example/altona/beitrag-2",
+     "lang": "de",
+     "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an altona@wendelrad.example."
+    },
+    {
+     "id": "emden-11-02",
+     "location": "emden",
+     "channel": "social",
+     "date": "2026-11-11",
+     "url": "https://social.example/emden/beitrag-2",
+     "lang": "de",
+     "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an emden@wendelrad.example."
+    },
+    {
+     "id": "sylt-11-04",
+     "location": "sylt",
+     "channel": "website",
+     "date": "2026-11-11",
+     "url": "https://sylt.wendelrad.example/seite-4",
+     "lang": "en",
+     "text": "With the Kurbelpass you can borrow a bike at any station. It costs 29 euros a month."
+    },
+    {
+     "id": "bremen-11-03",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-11-12",
+     "url": "https://social.example/bremen/beitrag-3",
+     "lang": "de",
+     "text": "Letzter Tag! Bringt eure Räder! Wir haben noch Waffeln!"
+    },
+    {
+     "id": "lueneburg-11-04",
+     "location": "lueneburg",
+     "channel": "website",
+     "date": "2026-11-12",
+     "url": "https://lueneburg.wendelrad.example/seite-4",
+     "lang": "de",
+     "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar."
+    },
+    {
+     "id": "bremen-11-04",
+     "location": "bremen",
+     "channel": "imprint",
+     "date": "2026-11-13",
+     "url": "https://bremen.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Bremen\nInhaber: Musterrad Bremen GmbH\nBeispielhof 2, 28195 Bremen\nTelefon 040 66969 106\nE-Mail bremen@wendelrad.example"
+    },
+    {
+     "id": "flensburg-11-04",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-13",
+     "url": "https://social.example/flensburg/beitrag-4",
+     "lang": "de",
+     "text": "Fahr bitte langsam an, wenn Kinder in der Box sitzen, und denk an den Helm."
+    },
+    {
+     "id": "altona-11-03",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-11-14",
+     "url": "https://social.example/altona/beitrag-3",
+     "lang": "de",
+     "text": "Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt."
+    },
+    {
+     "id": "bremen-11-05",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-11-14",
+     "url": "https://social.example/bremen/beitrag-5",
+     "lang": "de",
+     "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an bremen@wendelrad.example."
+    },
+    {
+     "id": "flensburg-11-05",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-14",
+     "url": "https://social.example/flensburg/beitrag-5",
+     "lang": "de",
+     "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein."
+    },
+    {
+     "id": "lueneburg-11-05",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-11-14",
+     "url": "https://social.example/lueneburg/beitrag-5",
+     "lang": "de",
+     "text": "Sichern Sie sich Ihren Platz beim Reparaturtag."
+    },
+    {
+     "id": "bremen-11-06",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-11-15",
+     "url": "https://social.example/bremen/beitrag-6",
+     "lang": "de",
+     "text": "Los! Los! Los! Los! Der Lichtertag beginnt um vier."
+    },
+    {
+     "id": "flensburg-11-06",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-15",
+     "url": "https://social.example/flensburg/beitrag-6",
+     "lang": "de",
+     "text": "Der Radladen Wendelrad Flensburg macht vom 23. bis zum 26. des Monats Pause."
+    },
+    {
+     "id": "husum-11-02",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-11-15",
+     "url": "https://social.example/husum/beitrag-2",
+     "lang": "de",
+     "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei."
+    },
+    {
+     "id": "lueneburg-11-06",
+     "location": "lueneburg",
+     "channel": "website",
+     "date": "2026-11-15",
+     "url": "https://lueneburg.wendelrad.example/seite-6",
+     "lang": "de",
+     "text": "Zum Stadtfest kostet der Eintritt 5 Euro, das Radparken ist frei."
+    },
+    {
+     "id": "cuxhaven-11-04",
+     "location": "cuxhaven",
+     "channel": "website",
+     "date": "2026-11-16",
+     "url": "https://cuxhaven.wendelrad.example/seite-4",
+     "lang": "en",
+     "text": "Start your trial month for 49 euros. Pick up the keys at the counter."
+    },
+    {
+     "id": "flensburg-11-07",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-16",
+     "url": "https://social.example/flensburg/beitrag-7",
+     "lang": "de",
+     "text": "Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder."
+    },
+    {
+     "id": "husum-11-03",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-11-16",
+     "url": "https://social.example/husum/beitrag-3",
+     "lang": "de",
+     "text": "Die WendelBox trägt bis zu 80 Kilo. Zwei Kinder und ein Einkauf gehen gut hinein."
+    },
+    {
+     "id": "kiel-11-03",
+     "location": "kiel",
+     "channel": "social",
+     "date": "2026-11-16",
+     "url": "https://social.example/kiel/beitrag-3",
+     "lang": "de",
+     "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden."
+    },
+    {
+     "id": "oldenburg-11-03",
+     "location": "oldenburg",
+     "channel": "website",
+     "date": "2026-11-16",
+     "url": "https://oldenburg.wendelrad.example/seite-3",
+     "lang": "de",
+     "text": "Die Reichweite liegt bei 70 Kilometern. Die Reichweite hängt von Beladung, Wind und Temperatur ab."
+    },
+    {
+     "id": "altona-11-04",
+     "location": "altona",
+     "channel": "website",
+     "date": "2026-11-17",
+     "url": "https://altona.wendelrad.example/seite-4",
+     "lang": "de",
+     "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar."
+    },
+    {
+     "id": "cuxhaven-11-05",
+     "location": "cuxhaven",
+     "channel": "social",
+     "date": "2026-11-17",
+     "url": "https://social.example/cuxhaven/beitrag-5",
+     "lang": "en",
+     "text": "New baskets have arrived, in green and in grey. They fit every bike we rent out."
+    },
+    {
+     "id": "husum-11-04",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-11-17",
+     "url": "https://social.example/husum/beitrag-4",
+     "lang": "de",
+     "text": "Wir suchen Verstärkung in der Werkstatt. Schreib uns an husum@wendelrad.example."
+    },
+    {
+     "id": "kiel-11-04",
+     "location": "kiel",
+     "channel": "social",
+     "date": "2026-11-17",
+     "url": "https://social.example/kiel/beitrag-4",
+     "lang": "de",
+     "text": "Unsere Herbstaktion ist vorbei. Danke an alle, die dabei waren."
+    },
+    {
+     "id": "lueneburg-11-07",
+     "location": "lueneburg",
+     "channel": "social",
+     "date": "2026-11-17",
+     "url": "https://social.example/lueneburg/beitrag-7",
+     "lang": "de",
+     "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden."
+    },
+    {
+     "id": "oldenburg-11-04",
+     "location": "oldenburg",
+     "channel": "website",
+     "date": "2026-11-17",
+     "url": "https://oldenburg.wendelrad.example/seite-4",
+     "lang": "de",
+     "text": "Schreib uns an laden-oldenburg@post.example, wir antworten am selben Tag."
+    },
+    {
+     "id": "altona-11-05",
+     "location": "altona",
+     "channel": "imprint",
+     "date": "2026-11-18",
+     "url": "https://altona.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Hamburg-Altona\nInhaber: Musterrad Altona GmbH\nMusterbrücke 40, 22765 Hamburg\nTelefon 040 66969 109\nE-Mail altona@wendelrad.example"
+    },
+    {
+     "id": "flensburg-11-08",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-18",
+     "url": "https://social.example/flensburg/beitrag-8",
+     "lang": "de",
+     "text": "Unser Transportrad des Monats ist rot und heißt Hilde."
+    },
+    {
+     "id": "luebeck-11-03",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-11-18",
+     "url": "https://social.example/luebeck/beitrag-3",
+     "lang": "de",
+     "text": "Danke an alle, die beim Reparaturtag geholfen haben. Vierzig Räder fahren wieder."
+    },
+    {
+     "id": "oldenburg-11-05",
+     "location": "oldenburg",
+     "channel": "website",
+     "date": "2026-11-18",
+     "url": "https://oldenburg.wendelrad.example/seite-5",
+     "lang": "de",
+     "text": "Fragen? Unsere Nummer ist 040/66969-150. Wir rufen auch zurück."
+    },
+    {
+     "id": "flensburg-11-09",
+     "location": "flensburg",
+     "channel": "imprint",
+     "date": "2026-11-19",
+     "url": "https://flensburg.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Flensburg\nInhaber: Musterrad Flensburg GmbH\nProbenweg 12, 24937 Flensburg\nTelefon 040 66969 102\nE-Mail flensburg@wendelrad.example"
+    },
+    {
+     "id": "husum-11-05",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-11-19",
+     "url": "https://social.example/husum/beitrag-5",
+     "lang": "de",
+     "text": "Licht an: In dieser Woche prüfen wir jede Lampe, die ihr uns bringt."
+    },
+    {
+     "id": "kiel-11-05",
+     "location": "kiel",
+     "channel": "website",
+     "date": "2026-11-19",
+     "url": "https://kiel.wendelrad.example/seite-5",
+     "lang": "de",
+     "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat."
+    },
+    {
+     "id": "oldenburg-11-06",
+     "location": "oldenburg",
+     "channel": "social",
+     "date": "2026-11-19",
+     "url": "https://social.example/oldenburg/beitrag-6",
+     "lang": "de",
+     "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei."
+    },
+    {
+     "id": "cuxhaven-11-06",
+     "location": "cuxhaven",
+     "channel": "social",
+     "date": "2026-11-20",
+     "url": "https://social.example/cuxhaven/beitrag-6",
+     "lang": "en",
+     "text": "A bike for the day is 9 euros at every station. Bring some ID."
+    },
+    {
+     "id": "kiel-11-06",
+     "location": "kiel",
+     "channel": "social",
+     "date": "2026-11-20",
+     "url": "https://social.example/kiel/beitrag-6",
+     "lang": "de",
+     "text": "Bei Regen hilft das Verdeck. Wir zeigen dir, wie es in einer Minute sitzt."
+    },
+    {
+     "id": "lueneburg-11-08",
+     "location": "lueneburg",
+     "channel": "website",
+     "date": "2026-11-20",
+     "url": "https://lueneburg.wendelrad.example/seite-8",
+     "lang": "de",
+     "text": "Der Kurbel-Pass gilt auch in Lüneburg."
+    },
+    {
+     "id": "oldenburg-11-07",
+     "location": "oldenburg",
+     "channel": "website",
+     "date": "2026-11-20",
+     "url": "https://oldenburg.wendelrad.example/seite-7",
+     "lang": "de",
+     "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat."
+    },
+    {
+     "id": "sylt-11-05",
+     "location": "sylt",
+     "channel": "social",
+     "date": "2026-11-20",
+     "url": "https://social.example/sylt/beitrag-5",
+     "lang": "en",
+     "text": "We repair other makes too, as long as they have two or three wheels."
+    },
+    {
+     "id": "husum-11-06",
+     "location": "husum",
+     "channel": "offer",
+     "date": "2026-11-22",
+     "url": "https://husum.wendelrad.example/angebote-6",
+     "lang": "de",
+     "text": "Winterwochen: 15 % Rabatt auf die Inspektion, bis zum 20. Dezember."
+    },
+    {
+     "id": "luebeck-11-04",
+     "location": "luebeck",
+     "channel": "website",
+     "date": "2026-11-22",
+     "url": "https://luebeck.wendelrad.example/seite-4",
+     "lang": "de",
+     "text": "Der Probemonat kostet 49 Euro. Danach monatlich kündbar."
+    },
+    {
+     "id": "altona-11-06",
+     "location": "altona",
+     "channel": "offer",
+     "date": "2026-11-23",
+     "url": "https://altona.wendelrad.example/angebote-6",
+     "lang": "de",
+     "text": "Winterwochen: 15 % Rabatt auf die Inspektion, bis zum 20. Dezember."
+    },
+    {
+     "id": "bremen-11-07",
+     "location": "bremen",
+     "channel": "website",
+     "date": "2026-11-23",
+     "url": "https://bremen.wendelrad.example/seite-7",
+     "lang": "de",
+     "text": "Mit dem Kurbelpass leihst du an jeder Station ein Rad. Er kostet 29 Euro im Monat."
+    },
+    {
+     "id": "flensburg-11-10",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-23",
+     "url": "https://social.example/flensburg/beitrag-10",
+     "lang": "de",
+     "text": "Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox."
+    },
+    {
+     "id": "luebeck-11-05",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-11-23",
+     "url": "https://social.example/luebeck/beitrag-5",
+     "lang": "de",
+     "text": "Heute haben wir zwölf Bremsen neu eingestellt. Wenn deine quietscht, bring das Rad kurz vorbei."
+    },
+    {
+     "id": "sylt-11-06",
+     "location": "sylt",
+     "channel": "social",
+     "date": "2026-11-23",
+     "url": "https://social.example/sylt/beitrag-6",
+     "lang": "en",
+     "text": "Whatever the traffic does, nothing can happen to your kids in our box."
+    },
+    {
+     "id": "husum-11-07",
+     "location": "husum",
+     "channel": "website",
+     "date": "2026-11-24",
+     "url": "https://husum.wendelrad.example/seite-7",
+     "lang": "de",
+     "text": "Du erreichst Wendelrad Husum unter 040 66969 101. Montags ist das Telefon nicht besetzt."
+    },
+    {
+     "id": "luebeck-11-06",
+     "location": "luebeck",
+     "channel": "social",
+     "date": "2026-11-24",
+     "url": "https://social.example/luebeck/beitrag-6",
+     "lang": "de",
+     "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+    },
+    {
+     "id": "sylt-11-07",
+     "location": "sylt",
+     "channel": "website",
+     "date": "2026-11-24",
+     "url": "https://sylt.wendelrad.example/seite-7",
+     "lang": "en",
+     "text": "You can reach Wendelrad Sylt on 040 66969 104. Nobody answers on Mondays."
+    },
+    {
+     "id": "altona-11-07",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-11-25",
+     "url": "https://social.example/altona/beitrag-7",
+     "lang": "de",
+     "text": "Ein Rad für einen Tag gibt es an jeder Station. Die Tagesmiete beträgt 9 Euro."
+    },
+    {
+     "id": "cuxhaven-11-07",
+     "location": "cuxhaven",
+     "channel": "imprint",
+     "date": "2026-11-25",
+     "url": "https://cuxhaven.wendelrad.example/impressum",
+     "lang": "en",
+     "text": "Imprint\nWendelrad Cuxhaven\nOwner: Musterrad Cuxhaven GmbH\nTestmole 6, 27472 Cuxhaven\nPhone 040 66969 112\nEmail cuxhaven@wendelrad.example"
+    },
+    {
+     "id": "kiel-11-07",
+     "location": "kiel",
+     "channel": "website",
+     "date": "2026-11-25",
+     "url": "https://kiel.wendelrad.example/seite-7",
+     "lang": "de",
+     "text": "Noch bis Sonntag: den ersten Monat zum Herbstpreis von 59 Euro sichern."
+    },
+    {
+     "id": "oldenburg-11-08",
+     "location": "oldenburg",
+     "channel": "social",
+     "date": "2026-11-25",
+     "url": "https://social.example/oldenburg/beitrag-8",
+     "lang": "de",
+     "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden."
+    },
+    {
+     "id": "flensburg-11-11",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-26",
+     "url": "https://social.example/flensburg/beitrag-11",
+     "lang": "de",
+     "text": "Auch andere Marken sind willkommen. Wir reparieren, was zwei oder drei Räder hat."
+    },
+    {
+     "id": "husum-11-08",
+     "location": "husum",
+     "channel": "imprint",
+     "date": "2026-11-26",
+     "url": "https://husum.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Husum\nInhaber: Musterrad Husum GmbH\nMusterkai 3, 25813 Husum\nTelefon 040 66969 101\nE-Mail husum@wendelrad.example"
+    },
+    {
+     "id": "kiel-11-08",
+     "location": "kiel",
+     "channel": "imprint",
+     "date": "2026-11-26",
+     "url": "https://kiel.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Kiel\nInhaber: Musterrad Kiel GmbH\nBeispielufer 21, 24103 Kiel\nTelefon 040 66969 103\nE-Mail kiel@wendelrad.example"
+    },
+    {
+     "id": "luebeck-11-07",
+     "location": "luebeck",
+     "channel": "imprint",
+     "date": "2026-11-26",
+     "url": "https://luebeck.wendelrad.example/impressum",
+     "lang": "de",
+     "text": "Impressum\nWendelrad Lübeck\nInhaber: Musterrad Lübeck GmbH\nBeispielgang 9, 23552 Lübeck\nTelefon 040 66969 110\nE-Mail luebeck@wendelrad.example"
+    },
+    {
+     "id": "kiel-11-09",
+     "location": "kiel",
+     "channel": "offer",
+     "date": "2026-11-27",
+     "url": "https://kiel.wendelrad.example/angebote-9",
+     "lang": "de",
+     "text": "Herbstaktion: Der erste Monat mit der WendelBox kostet 59 Euro. Komm vorbei."
+    },
+    {
+     "id": "luebeck-11-08",
+     "location": "luebeck",
+     "channel": "website",
+     "date": "2026-11-27",
+     "url": "https://luebeck.wendelrad.example/seite-8",
+     "lang": "de",
+     "text": "Das Monatsabo kostet 89 Euro im Monat. Wartung und Schloss sind dabei."
+    },
+    {
+     "id": "sylt-11-08",
+     "location": "sylt",
+     "channel": "imprint",
+     "date": "2026-11-27",
+     "url": "https://sylt.wendelrad.example/impressum",
+     "lang": "en",
+     "text": "Imprint\nWendelrad Sylt\nOwner: Musterrad Sylt GmbH\nTestdüne 5, 25980 Westerland\nPhone 040 66969 104\nEmail sylt@wendelrad.example"
+    },
+    {
+     "id": "altona-11-08",
+     "location": "altona",
+     "channel": "social",
+     "date": "2026-11-28",
+     "url": "https://social.example/altona/beitrag-8",
+     "lang": "de",
+     "text": "Der Radhof Altona lädt zum Kürbisschnitzen ein. Messer bringen wir mit."
+    },
+    {
+     "id": "bremen-11-08",
+     "location": "bremen",
+     "channel": "social",
+     "date": "2026-11-28",
+     "url": "https://social.example/bremen/beitrag-8",
+     "lang": "de",
+     "text": "Umzug mit dem Lastenrad? Drei Kisten und eine Stehlampe passen in die WendelBox."
+    },
+    {
+     "id": "flensburg-11-12",
+     "location": "flensburg",
+     "channel": "social",
+     "date": "2026-11-28",
+     "url": "https://social.example/flensburg/beitrag-12",
+     "lang": "de",
+     "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden."
+    },
+    {
+     "id": "husum-11-09",
+     "location": "husum",
+     "channel": "social",
+     "date": "2026-11-28",
+     "url": "https://social.example/husum/beitrag-9",
+     "lang": "de",
+     "text": "Am Sonntag fahren wir gemeinsam zum Wasser. Treffpunkt ist um 11 Uhr vor dem Laden."
+    },
+    {
+     "id": "lueneburg-11-09",
+     "location": "lueneburg",
+     "channel": "website",
+     "date": "2026-11-28",
+     "url": "https://lueneburg.wendelrad.example/seite-9",
+     "lang": "de",
+     "text": "Im Probemonat fährst du für 49 Euro, so viel du willst."
+    }
+   ],
+   "model_findings": [
+    {
+     "rule_id": "no-safety-promise",
+     "rule_type": "judgement",
+     "severity": "error",
+     "confidence": "high",
+     "start": 27,
+     "end": 69,
+     "quote": "nothing can happen to your kids in our box",
+     "message": "The text promises that children cannot be hurt in the box, which implies riding is free of danger.",
+     "fix": null,
+     "item": "sylt-11-06"
+    },
+    {
+     "rule_id": "no-shaming",
+     "rule_type": "judgement",
+     "severity": "error",
+     "confidence": "high",
+     "start": 63,
+     "end": 78,
+     "quote": "Peinlich, oder?",
+     "message": "Die Formulierung macht Menschen, die mit dem Auto im Stau stehen, lächerlich und beschämt sie dafür, wie sie unterwegs sind.",
+     "fix": null,
+     "item": "luebeck-11-01"
+    }
+   ]
+  }
+ },
+ "model": "claude-haiku-5-5",
+ "recorded_on": "2026-12-30",
+ "message": {
+  "texts": {
+   "de": {
+    "subject": "Betreff: Bitte um Prüfung, {name}, {start} bis {end}",
+    "hello": "Hallo {name},",
+    "intro": "in euren Texten sind uns Stellen aufgefallen, die nicht zu den Markenregeln passen. Geprüft wurden {items} Texte. Bitte schaut sie euch an.",
+    "nothing": "in den {items} geprüften Texten ist derzeit nichts offen. Vielen Dank.",
+    "whole": "Ganzer Text vom {day} ({channel})",
+    "words": "„{quote}“ im Text vom {day} ({channel})",
+    "rule": "Regel: {rule}. {message}",
+    "why": "Grund: {why}",
+    "answer": "Antwort bis: {day}",
+    "fair": "Ihr könnt jeden Punkt annehmen oder ihm mit einer Begründung widersprechen. Die Prüfung ist automatisch und kann sich irren.",
+    "bye": "Viele Grüße\n[Name, Zentrale]"
+   },
+   "en": {
+    "subject": "Subject: Please review, {name}, {start} to {end}",
+    "hello": "Hello {name},",
+    "intro": "some passages in your texts do not match the brand rules. We checked {items} texts. Please have a look.",
+    "nothing": "nothing is open in the {items} texts we checked. Thank you.",
+    "whole": "Whole text of {day} ({channel})",
+    "words": "“{quote}” in the text of {day} ({channel})",
+    "rule": "Rule: {rule}. {message}",
+    "why": "Reason: {why}",
+    "answer": "Please answer by {day}",
+    "fair": "You can accept each point, or dispute it and say why. The check is automatic and can be wrong.",
+    "bye": "Kind regards\n[Name, head office]"
+   }
+  },
+  "german": [
+   [
+    "^\"(.+)\" is on the list of words to avoid\\.$",
+    "„{1}“ soll nicht verwendet werden."
+   ],
+   [
+    "^Write \"(.+)\" instead of \"(.+)\"\\.$",
+    "Bitte „{1}“ statt „{2}“ schreiben."
+   ],
+   [
+    "^\"(.+)\" needs this note in the same text: \"(.+)\"$",
+    "Zu „{1}“ gehört im selben Text der Hinweis: „{2}“"
+   ],
+   [
+    "^The name is written \"(.+)\"\\.$",
+    "Der Name wird „{1}“ geschrieben."
+   ],
+   [
+    "^(\\d+) words\\. The limit is (\\d+)\\.$",
+    "{1} Wörter in einem Satz. Höchstens {2}."
+   ],
+   [
+    "^This brand says \"(.+)\"\\.$",
+    "Diese Marke schreibt „{1}“."
+   ],
+   [
+    "^At most (\\d+) \"(.+)\" per text\\.$",
+    "Höchstens {1} „{2}“ pro Text."
+   ],
+   [
+    "^The offer \"(.+)\" is not released for this location\\.$",
+    "Das Angebot „{1}“ ist für diesen Standort nicht freigegeben."
+   ],
+   [
+    "^The offer \"(.+)\" ended on (\\S+)\\.$",
+    "Das Angebot „{1}“ endete am {2}."
+   ],
+   [
+    "^The offer \"(.+)\" starts on (\\S+)\\.$",
+    "Das Angebot „{1}“ beginnt am {2}."
+   ],
+   [
+    "^The offer list says (.+) for \"(.+)\", not (.+)\\.$",
+    "In der Angebotsliste steht {1} für „{2}“, nicht {3}."
+   ],
+   [
+    "^(.+) is not on the current offer list\\.$",
+    "{1} steht nicht in der aktuellen Angebotsliste."
+   ],
+   [
+    "^The location record says (.+)\\.$",
+    "Im Standortverzeichnis steht {1}."
+   ],
+   [
+    "^Missing: (.+)\\.$",
+    "Es fehlt: {1}."
+   ]
+  ],
+  "words": {
+   "legal name": "Firmenname",
+   "street": "Straße",
+   "postcode": "Postleitzahl",
+   "phone": "Telefonnummer",
+   "email": "E-Mail-Adresse"
+  }
+ }
+}

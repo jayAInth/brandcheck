@@ -1,0 +1,344 @@
+{
+ "dataset": "synthetic network, 12 locations, 2 months",
+ "texts": 175,
+ "different_texts": 103,
+ "models": [
+  "claude-haiku-5-5"
+ ],
+ "recorded_on": [
+  "2026-12-30"
+ ],
+ "requests": 24,
+ "input_tokens": 65902,
+ "output_tokens": 9237,
+ "code": {
+  "expected": 32,
+  "found": 31,
+  "false_alarms": 3,
+  "precision": 0.912,
+  "recall": 0.969,
+  "clean_texts": 143,
+  "clean_texts_with_false_alarm": 3,
+  "mistakes": [
+   {
+    "item": "altona-10-02",
+    "missed": [],
+    "false_alarms": [
+     {
+      "rule": "location-name",
+      "quote": "Radhof Altona"
+     }
+    ],
+    "note": "Clean trap: explains the old name."
+   },
+   {
+    "item": "kiel-11-04",
+    "missed": [],
+    "false_alarms": [
+     {
+      "rule": "offer-list",
+      "quote": "Herbstaktion"
+     }
+    ],
+    "note": "Clean trap: mentions the old offer to say that it is over."
+   },
+   {
+    "item": "oldenburg-11-01",
+    "missed": [],
+    "false_alarms": [
+     {
+      "rule": "contact-details",
+      "quote": "040 66969 777"
+     }
+    ],
+    "note": "Clean trap: the number belongs to a partner."
+   },
+   {
+    "item": "altona-11-01",
+    "missed": [
+     "offer-list"
+    ],
+    "false_alarms": [],
+    "note": "A discount in words. Hard for code."
+   }
+  ]
+ },
+ "model": {
+  "expected": 5,
+  "found": 5,
+  "false_alarms": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "clean_texts": 170,
+  "clean_texts_with_false_alarm": 0,
+  "mistakes": []
+ },
+ "by_location": {
+  "husum": {
+   "texts": 18,
+   "code": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  },
+  "flensburg": {
+   "texts": 24,
+   "code": {
+    "expected": 9,
+    "found": 9,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "model": {
+    "expected": 1,
+    "found": 1,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "kiel": {
+   "texts": 17,
+   "code": {
+    "expected": 3,
+    "found": 3,
+    "false_alarms": 1,
+    "precision": 0.75,
+    "recall": 1.0
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  },
+  "sylt": {
+   "texts": 16,
+   "code": {
+    "expected": 3,
+    "found": 3,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "model": {
+    "expected": 1,
+    "found": 1,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "oldenburg": {
+   "texts": 16,
+   "code": {
+    "expected": 3,
+    "found": 3,
+    "false_alarms": 1,
+    "precision": 0.75,
+    "recall": 1.0
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  },
+  "bremen": {
+   "texts": 16,
+   "code": {
+    "expected": 1,
+    "found": 1,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  },
+  "emden": {
+   "texts": 4,
+   "code": {
+    "expected": 1,
+    "found": 1,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  },
+  "wilhelmshaven": {
+   "texts": 0,
+   "code": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  },
+  "altona": {
+   "texts": 16,
+   "code": {
+    "expected": 3,
+    "found": 2,
+    "false_alarms": 1,
+    "precision": 0.667,
+    "recall": 0.667
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  },
+  "luebeck": {
+   "texts": 16,
+   "code": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   },
+   "model": {
+    "expected": 3,
+    "found": 3,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "lueneburg": {
+   "texts": 18,
+   "code": {
+    "expected": 6,
+    "found": 6,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  },
+  "cuxhaven": {
+   "texts": 14,
+   "code": {
+    "expected": 3,
+    "found": 3,
+    "false_alarms": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "model": {
+    "expected": 0,
+    "found": 0,
+    "false_alarms": 0,
+    "precision": null,
+    "recall": null
+   }
+  }
+ },
+ "status_november": {
+  "husum": {
+   "status": "none_found",
+   "trend": "no_clear_change",
+   "to_confirm": 0
+  },
+  "flensburg": {
+   "status": "some_found",
+   "trend": "fewer",
+   "to_confirm": 0
+  },
+  "kiel": {
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "to_confirm": 0
+  },
+  "sylt": {
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "to_confirm": 1
+  },
+  "oldenburg": {
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "to_confirm": 0
+  },
+  "bremen": {
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "to_confirm": 0
+  },
+  "emden": {
+   "status": "not_enough_data",
+   "trend": "not_enough_data",
+   "to_confirm": 0
+  },
+  "wilhelmshaven": {
+   "status": "nothing_checked",
+   "trend": "not_enough_data",
+   "to_confirm": 0
+  },
+  "altona": {
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "to_confirm": 0
+  },
+  "luebeck": {
+   "status": "none_confirmed",
+   "trend": "no_clear_change",
+   "to_confirm": 1
+  },
+  "lueneburg": {
+   "status": "frequent",
+   "trend": "more",
+   "to_confirm": 0
+  },
+  "cuxhaven": {
+   "status": "some_found",
+   "trend": "no_clear_change",
+   "to_confirm": 0
+  }
+ }
+}

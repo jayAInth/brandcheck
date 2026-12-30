@@ -1,0 +1,288 @@
+{
+ "dfb5e709c7834514a4dcf158": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2896,
+  "output_tokens": 361,
+  "answer": {
+   "findings": []
+  }
+ },
+ "9a5753d5225198ee13a7896f": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2889,
+  "output_tokens": 603,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-shaming",
+     "quote": "Wer für zwei Brötchen den Motor anlässt, dem ist nicht zu helfen.",
+     "explanation": "Der Satz macht Menschen lächerlich, die für kurze Wege mit dem Auto fahren, und verstößt damit gegen die Regel gegen Beschämung.",
+     "confidence": "high",
+     "text_id": "flensburg-10-04"
+    }
+   ]
+  }
+ },
+ "42353491c34898f6abf6f496": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2479,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "374c0d3ebbf31b3f5cf6bb87": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2815,
+  "output_tokens": 332,
+  "answer": {
+   "findings": []
+  }
+ },
+ "b068277e40dda5da76747ddf": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2717,
+  "output_tokens": 379,
+  "answer": {
+   "findings": []
+  }
+ },
+ "f6c345bf63081d25e87b3bc0": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2831,
+  "output_tokens": 412,
+  "answer": {
+   "findings": []
+  }
+ },
+ "7369e89670e8a7c9684240f1": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2797,
+  "output_tokens": 417,
+  "answer": {
+   "findings": []
+  }
+ },
+ "3158b0ee8b4bc7ae3e2ec5bb": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2413,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ },
+ "1ce251deb8462c9f054f5cff": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2805,
+  "output_tokens": 494,
+  "answer": {
+   "findings": []
+  }
+ },
+ "ec9d34e236237f7458c84d29": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2796,
+  "output_tokens": 1096,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-rival-digs",
+     "quote": "Viel Glück beim Bremsen.",
+     "explanation": "Der Satz setzt den Discounter und seine Lastenräder herab, indem er deren Bremsen infrage stellt.",
+     "confidence": "high",
+     "text_id": "luebeck-10-02"
+    },
+    {
+     "rule_id": "no-safety-promise",
+     "quote": "Unser Rahmen hält jeden Aufprall aus.",
+     "explanation": "Der Satz verspricht, dass der Rahmen jeden Aufprall aushält, und suggeriert damit Gefahrlosigkeit beim Mitfahren.",
+     "confidence": "high",
+     "text_id": "luebeck-10-03"
+    },
+    {
+     "rule_id": "no-safety-promise",
+     "quote": "Dein Kind steigt immer lachend aus.",
+     "explanation": "Der Satz impliziert, dass dem Kind während der Fahrt nie etwas passieren kann.",
+     "confidence": "medium",
+     "text_id": "luebeck-10-03"
+    }
+   ]
+  }
+ },
+ "65e034cbdd75f6650785d9f5": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2874,
+  "output_tokens": 306,
+  "answer": {
+   "findings": []
+  }
+ },
+ "bc5e0cddd597bf90a180df7a": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2651,
+  "output_tokens": 276,
+  "answer": {
+   "findings": []
+  }
+ },
+ "c3668c64867f6da54a3a27af": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2892,
+  "output_tokens": 420,
+  "answer": {
+   "findings": []
+  }
+ },
+ "d8adc5301a806b4d035d7728": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2888,
+  "output_tokens": 354,
+  "answer": {
+   "findings": []
+  }
+ },
+ "6b1091a6f0f67c52e2f09cd0": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2513,
+  "output_tokens": 225,
+  "answer": {
+   "findings": []
+  }
+ },
+ "a89347afbc523c1b4f143813": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2889,
+  "output_tokens": 373,
+  "answer": {
+   "findings": []
+  }
+ },
+ "13cc388bc019af3bdbe08e81": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2697,
+  "output_tokens": 547,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-safety-promise",
+     "quote": "nothing can happen to your kids in our box",
+     "explanation": "The text promises that children cannot be hurt in the box, which implies riding is free of danger.",
+     "confidence": "high",
+     "text_id": "sylt-11-06"
+    }
+   ]
+  }
+ },
+ "6414f1f0cd73ee054005821d": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2838,
+  "output_tokens": 304,
+  "answer": {
+   "findings": []
+  }
+ },
+ "9d62c7bd93c04d7efe01eac7": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2769,
+  "output_tokens": 330,
+  "answer": {
+   "findings": []
+  }
+ },
+ "908d56ff97626611691d57e9": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2396,
+  "output_tokens": 182,
+  "answer": {
+   "findings": []
+  }
+ },
+ "92a277c07d8ae4aac22bccbc": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2761,
+  "output_tokens": 363,
+  "answer": {
+   "findings": []
+  }
+ },
+ "60239e05bde4e862655425c3": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2805,
+  "output_tokens": 793,
+  "answer": {
+   "findings": [
+    {
+     "rule_id": "no-shaming",
+     "quote": "Peinlich, oder?",
+     "explanation": "Die Formulierung macht Menschen, die mit dem Auto im Stau stehen, lächerlich und beschämt sie dafür, wie sie unterwegs sind.",
+     "confidence": "high",
+     "text_id": "luebeck-11-01"
+    }
+   ]
+  }
+ },
+ "dbc5c695954c43f77e94decc": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2838,
+  "output_tokens": 511,
+  "answer": {
+   "findings": []
+  }
+ },
+ "b5759a578ed701ef72f2a283": {
+  "task": "find_violations_batch",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "input_tokens": 2653,
+  "output_tokens": 53,
+  "answer": {
+   "findings": []
+  }
+ }
+}

@@ -1,0 +1,760 @@
+{
+ "about": "Hand-written cases that src/brandcheck/matcher.py and web/src/engine/matcher.ts must both pass. [[...]] marks every expected finding. `fixed` is the text after all ready-made fixes.",
+ "cases": [
+  {
+   "name": "banned: ending matches with a star",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "Unser [[revolutionäres]] Rad."
+  },
+  {
+   "name": "banned: other casing",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "[[REVOLUTIONÄR]] neu."
+  },
+  {
+   "name": "banned: not inside a longer word when there is no star",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "Ein kostenloser Test."
+  },
+  {
+   "name": "banned: replacement keeps the capital letter",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "[[Kostenlos]] ab Mai.",
+   "fixed": "Ohne Gebühr ab Mai."
+  },
+  {
+   "name": "banned: allowed phrase",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "Die revolutionäre Garden im Museum."
+  },
+  {
+   "name": "banned: umlaut stored as two characters",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "Sehr [[revolutionär]] gebaut."
+  },
+  {
+   "name": "banned: hidden soft hyphen",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "Ein [[revo­lutionäres]] Rad."
+  },
+  {
+   "name": "banned: curly apostrophe",
+   "lang": "en",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "You [[can’t lose]] here."
+  },
+  {
+   "name": "banned: phrase across a line break",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "Das hält [[für\nimmer]]."
+  },
+  {
+   "name": "banned: not in links and addresses",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "Siehe https://a.example/kostenlos und kostenlos@a.example."
+  },
+  {
+   "name": "banned: counts in a hashtag",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "Neu #[[revolutionär]]"
+  },
+  {
+   "name": "offsets after an emoji",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": "🚲👨‍👩‍👧 Alles [[kostenlos]].",
+   "fixed": "🚲👨‍👩‍👧 Alles ohne Gebühr."
+  },
+  {
+   "name": "note: missing, trigger directly after a digit",
+   "lang": "en",
+   "rule": {
+    "type": "required_text",
+    "when": [
+     "% interest",
+     "rate"
+    ],
+    "any_of": [
+     "The rate is variable."
+    ]
+   },
+   "marked": "We pay 2.1[[% interest]] now.",
+   "fixed": "We pay 2.1% interest now. The rate is variable."
+  },
+  {
+   "name": "note: missing, text without a full stop",
+   "lang": "en",
+   "rule": {
+    "type": "required_text",
+    "when": [
+     "% interest",
+     "rate"
+    ],
+    "any_of": [
+     "The rate is variable."
+    ]
+   },
+   "marked": "See the [[rate]]",
+   "fixed": "See the rate. The rate is variable."
+  },
+  {
+   "name": "note: present in other casing",
+   "lang": "en",
+   "rule": {
+    "type": "required_text",
+    "when": [
+     "% interest",
+     "rate"
+    ],
+    "any_of": [
+     "The rate is variable."
+    ]
+   },
+   "marked": "2% interest. the rate is variable."
+  },
+  {
+   "name": "note: no trigger, no note needed",
+   "lang": "en",
+   "rule": {
+    "type": "required_text",
+    "when": [
+     "% interest",
+     "rate"
+    ],
+    "any_of": [
+     "The rate is variable."
+    ]
+   },
+   "marked": "Open on Monday."
+  },
+  {
+   "name": "note: the trigger is a whole word",
+   "lang": "en",
+   "rule": {
+    "type": "required_text",
+    "when": [
+     "% interest",
+     "rate"
+    ],
+    "any_of": [
+     "The rate is variable."
+    ]
+   },
+   "marked": "A separate pirate crate."
+  },
+  {
+   "name": "name: correct",
+   "lang": "de",
+   "rule": {
+    "type": "naming",
+    "names": [
+     "WendelBox",
+     "PerlKonto Plus",
+     "Kurbelpass"
+    ]
+   },
+   "marked": "Die WendelBox und das PerlKonto Plus."
+  },
+  {
+   "name": "name: wrong casing",
+   "lang": "de",
+   "rule": {
+    "type": "naming",
+    "names": [
+     "WendelBox",
+     "PerlKonto Plus",
+     "Kurbelpass"
+    ]
+   },
+   "marked": "Die [[Wendelbox]] ist da.",
+   "fixed": "Die WendelBox ist da."
+  },
+  {
+   "name": "name: hyphen and space",
+   "lang": "de",
+   "rule": {
+    "type": "naming",
+    "names": [
+     "WendelBox",
+     "PerlKonto Plus",
+     "Kurbelpass"
+    ]
+   },
+   "marked": "[[Wendel-Box]] oder [[Wendel Box]].",
+   "fixed": "WendelBox oder WendelBox."
+  },
+  {
+   "name": "name: split inside a compound",
+   "lang": "de",
+   "rule": {
+    "type": "naming",
+    "names": [
+     "WendelBox",
+     "PerlKonto Plus",
+     "Kurbelpass"
+    ]
+   },
+   "marked": "Der [[Kurbel Pass]] und das [[Perl Konto Plus]].",
+   "fixed": "Der Kurbelpass und das PerlKonto Plus."
+  },
+  {
+   "name": "name: genitive s is fine",
+   "lang": "de",
+   "rule": {
+    "type": "naming",
+    "names": [
+     "WendelBox",
+     "PerlKonto Plus",
+     "Kurbelpass"
+    ]
+   },
+   "marked": "WendelBoxs neues Verdeck."
+  },
+  {
+   "name": "name: compound with a hyphen is fine",
+   "lang": "de",
+   "rule": {
+    "type": "naming",
+    "names": [
+     "WendelBox",
+     "PerlKonto Plus",
+     "Kurbelpass"
+    ]
+   },
+   "marked": "Das WendelBox-Verdeck."
+  },
+  {
+   "name": "name: not in a web address or hashtag",
+   "lang": "de",
+   "rule": {
+    "type": "naming",
+    "names": [
+     "WendelBox",
+     "PerlKonto Plus",
+     "Kurbelpass"
+    ]
+   },
+   "marked": "Mehr auf wendelbox.example und #wendelbox"
+  },
+  {
+   "name": "name: not inside another word",
+   "lang": "de",
+   "rule": {
+    "type": "naming",
+    "names": [
+     "WendelBox",
+     "PerlKonto Plus",
+     "Kurbelpass"
+    ]
+   },
+   "marked": "Eine Wendelboxerin."
+  },
+  {
+   "name": "length: at the limit",
+   "lang": "en",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 4
+   },
+   "marked": "One two three four."
+  },
+  {
+   "name": "length: over the limit",
+   "lang": "en",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 3
+   },
+   "marked": "Short one. [[One two three four.]]"
+  },
+  {
+   "name": "length: abbreviations do not end a sentence",
+   "lang": "de",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 5
+   },
+   "marked": "[[Wir reparieren z. B. Bremsen, Licht usw. bei Dr. Meier.]]"
+  },
+  {
+   "name": "length: a German ordinal does not end a sentence",
+   "lang": "de",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 4
+   },
+   "marked": "[[Wir öffnen am 3. Mai in Kiel.]]"
+  },
+  {
+   "name": "length: a number ends an English sentence",
+   "lang": "en",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 4
+   },
+   "marked": "We sold 12. They sold more."
+  },
+  {
+   "name": "length: decimals and hyphens are one word",
+   "lang": "en",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 4
+   },
+   "marked": "The no-nonsense 2.5 rate."
+  },
+  {
+   "name": "length: list items are separate",
+   "lang": "en",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 4
+   },
+   "marked": "- one two three\n- four five six\n- seven eight"
+  },
+  {
+   "name": "length: a heading is separate",
+   "lang": "en",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 4
+   },
+   "marked": "# One two three\nFour five six."
+  },
+  {
+   "name": "length: a hard line wrap is not a break",
+   "lang": "en",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 4
+   },
+   "marked": "[[one two three\nfour five]]"
+  },
+  {
+   "name": "length: closing quote belongs to the sentence",
+   "lang": "de",
+   "rule": {
+    "type": "sentence_length",
+    "max_words": 3
+   },
+   "marked": "„Wir kommen morgen.“ Das sagt sie."
+  },
+  {
+   "name": "du brand: formal inside a sentence",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "du",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "Wir bringen [[Ihnen]] [[Ihr]] Rad."
+  },
+  {
+   "name": "du brand: Sie at the start alone can mean they",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "du",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "Sie kamen aus Husum. „Sie lachten.“"
+  },
+  {
+   "name": "du brand: start counts once the text is clearly formal",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "du",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "[[Sie]] sparen Zeit. So sparen [[Sie]] Geld."
+  },
+  {
+   "name": "du brand: lower case sie is not formal",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "du",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "Die Räder sind da, und sie rollen mit ihren Körben."
+  },
+  {
+   "name": "du brand: after a colon is a start",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "du",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "Neu: Sie kommen aus Kiel."
+  },
+  {
+   "name": "Sie brand: informal in any casing",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "Sie",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "[[Du]] und [[dein]] Team, wir mögen [[EUCH]]."
+  },
+  {
+   "name": "Sie brand: lower case ihr is ambiguous and left alone",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "Sie",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "Die Firma und ihr Konto."
+  },
+  {
+   "name": "Sie brand: not inside words",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "Sie",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "Das Produkt der Industrie."
+  },
+  {
+   "name": "Sie brand: dünn with a separate accent does not contain du",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "Sie",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "Ein dünnes Heft."
+  },
+  {
+   "name": "Sie brand: not in a web address",
+   "lang": "de",
+   "rule": {
+    "type": "address",
+    "form": "Sie",
+    "lang": [
+     "de"
+    ]
+   },
+   "marked": "Mehr auf du.example und www.a.example/dein."
+  },
+  {
+   "name": "limit: one is fine",
+   "lang": "de",
+   "rule": {
+    "type": "character_limit",
+    "char": "!",
+    "max": 1
+   },
+   "marked": "Hallo!"
+  },
+  {
+   "name": "limit: a run is one finding",
+   "lang": "de",
+   "rule": {
+    "type": "character_limit",
+    "char": "!",
+    "max": 1
+   },
+   "marked": "Hallo[[!!!]] Komm[[!]]",
+   "fixed": "Hallo. Komm."
+  },
+  {
+   "name": "empty text",
+   "lang": "de",
+   "rule": {
+    "type": "banned_terms",
+    "terms": [
+     {
+      "term": "revolutionär*"
+     },
+     {
+      "term": "kostenlos",
+      "use": "ohne Gebühr"
+     },
+     {
+      "term": "can't lose"
+     },
+     {
+      "term": "für immer"
+     }
+    ],
+    "allow_in": [
+     "revolutionäre Garden"
+    ]
+   },
+   "marked": ""
+  }
+ ]
+}

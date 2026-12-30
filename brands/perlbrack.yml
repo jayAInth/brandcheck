@@ -1,0 +1,119 @@
+# Fictional brand, written from scratch for this project. Any similarity is accidental.
+# The notes below are invented examples, not legal wording.
+schema_version: 1
+id: perlbrack
+name: Perlbrack
+version: 1.0.0
+about: Fictional savings account for small businesses. Says "Sie".
+protected_names: [Oldenburg, Bremen]
+
+rules:
+  - id: no-guarantee-words
+    type: banned_terms
+    severity: error
+    why: We do not decide what interest rates do next year.
+    terms:
+      - term: garantier*
+      - term: risikolos*
+      - term: risikofrei*
+      - term: todsicher*
+      - term: guaranteed
+      - term: risk-free
+      - term: no risk
+      - term: can't lose
+    allow_in: [garantierte Antwortzeit]
+
+  - id: fee-wording
+    type: banned_terms
+    severity: warning
+    why: Transfers abroad cost money, so "free" is only true for the account fee.
+    terms:
+      - { term: kostenlos, use: ohne Kontoführungsgebühr }
+      - { term: kostenlose*, use: ohne Kontoführungsgebühr }
+      - { term: gratis, use: ohne Kontoführungsgebühr }
+      - term: free of charge
+
+  - id: product-names
+    type: naming
+    severity: error
+    why: These spellings are in the contract.
+    names: [Perlbrack, PerlKonto Plus, Belegfach]
+
+  - id: rate-note-de
+    type: required_text
+    severity: error
+    lang: [de]
+    why: The rate moves, and readers should learn that from us and not from their statement.
+    when: [Zinssatz, Zinsen, "% Zins"]
+    any_of:
+      - Der Zinssatz ist variabel.
+
+  - id: rate-note-en
+    type: required_text
+    severity: error
+    lang: [en]
+    why: The rate moves, and readers should learn that from us and not from their statement.
+    when: [interest rate, "% interest"]
+    any_of:
+      - The interest rate is variable.
+
+  - id: short-sentences
+    type: sentence_length
+    severity: warning
+    why: If a sentence about money needs a second read, it is our mistake.
+    max_words: 24
+
+  - id: say-sie
+    type: address
+    severity: error
+    why: Owners write to us with "Sie", so we answer that way.
+    form: Sie
+
+  - id: no-exclamation-marks
+    type: character_limit
+    severity: warning
+    why: Money news should sound calm.
+    char: "!"
+    max: 0
+
+  - id: no-pressure
+    type: judgement
+    severity: error
+    why: People who are rushed into an account close it again.
+    rule: >-
+      Do not push the reader to act through fear, guilt or invented urgency.
+      Stating a real date or deadline in a neutral way is allowed.
+    breaks:
+      - Jeder Tag ohne unser Konto kostet Sie bares Geld, warten Sie nicht länger.
+      - Your competitors have already switched. Do you want to be last?
+    fine:
+      - Das Angebot gilt bis zum 31. März.
+      - You can apply until 30 June.
+
+  - id: no-personal-advice
+    type: judgement
+    severity: error
+    why: We do not know the reader's books, so we cannot tell them what to do with their money.
+    rule: >-
+      Do not tell the reader what they should do with their money or their taxes as if we knew
+      their situation. Explaining how the product works, or pointing to a tax adviser, is allowed.
+    breaks:
+      - Legen Sie Ihre gesamte Rücklage bei uns an, das ist für Sie das Richtige.
+      - You should move your tax reserve into this account.
+    fine:
+      - Sie können jederzeit Geld einzahlen und abheben.
+      - Ask your tax adviser how interest is taxed.
+
+  - id: no-playing-down
+    type: judgement
+    severity: warning
+    why: Complaints start where the small print was waved away.
+    rule: >-
+      Do not play down terms, costs or risks, and do not suggest that they need not be read.
+      Saying plainly that a cost or limit exists is allowed.
+    breaks:
+      - Das Kleingedruckte können Sie getrost überspringen.
+      - There is a small fee, but nobody ever notices it.
+    fine:
+      - Auslandsüberweisungen kosten 4 Euro.
+      - Withdrawals above 50,000 euros take two working days.

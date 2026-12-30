@@ -1,0 +1,29 @@
+name: brandcheck
+description: Check marketing texts in a pull request against your brand rules.
+inputs:
+  files:
+    description: Files to check, separated by spaces. Shell patterns such as content/*.md work.
+    required: true
+  brand:
+    description: Path to your rule file.
+    required: true
+  fail-on:
+    description: Lowest severity that fails the job (error, warning or info).
+    default: error
+runs:
+  using: composite
+  steps:
+    - uses: astral-sh/setup-uv@v10.4.2
+      with:
+        enable-cache: false
+    - shell: bash
+      env:
+        FILES: ${{ inputs.files }}
+        BRAND: ${{ inputs.brand }}
+        FAIL_ON: ${{ inputs.fail-on }}
+        ACTION_PATH: ${{ github.action_path }}
+      # FILES is left unquoted so that patterns expand. It is never evaluated as code.
+      run: |
+        # shellcheck disable=SC2086
+        uvx --python 3.12 --from "$ACTION_PATH" brandcheck check $FILES \
+          --brand "$BRAND" --fail-on "$FAIL_ON" --format github

@@ -1,0 +1,229 @@
+# SYNTHETIC. What is really wrong in content/, written together with the texts and before the
+# checks for franchise networks existed. Every item that is not listed is clean.
+# quote "*" means: anywhere in the text. A note explains traps and hard cases.
+items:
+- item: flensburg-10-01
+  location: flensburg
+  expected:
+  - rule: contact-details
+    quote: 040 66969 192
+- item: flensburg-10-02
+  location: flensburg
+  expected:
+  - rule: offer-list
+    quote: 79 Euro
+- item: flensburg-10-04
+  location: flensburg
+  expected:
+  - rule: no-shaming
+    quote: Wer für zwei Brötchen den Motor anlässt, dem ist nicht zu helfen.
+- item: flensburg-10-05
+  location: flensburg
+  expected:
+  - rule: offer-list
+    quote: 30 % Rabatt
+- item: flensburg-10-06
+  location: flensburg
+  expected:
+  - rule: product-names
+    quote: Wendelbox
+- item: flensburg-10-07
+  location: flensburg
+  expected:
+  - rule: hype-words
+    quote: Revolutionäres
+- item: flensburg-10-10
+  location: flensburg
+  expected:
+  - rule: one-exclamation-mark
+    quote: '*'
+- item: flensburg-10-11
+  location: flensburg
+  expected:
+  - rule: say-du
+    quote: '*'
+- item: flensburg-10-12
+  location: flensburg
+  expected:
+  - rule: range-note-de
+    quote: Reichweite
+- item: kiel-10-08
+  location: kiel
+  expected:
+  - rule: contact-details
+    quote: Beispielufer 12
+- item: sylt-10-07
+  location: sylt
+  expected:
+  - rule: hype-words
+    quote: game-changer
+- item: sylt-10-08
+  location: sylt
+  expected:
+  - rule: range-note-en
+    quote: battery range
+- item: oldenburg-10-01
+  location: oldenburg
+  expected:
+  - rule: contact-details
+    quote: 040/66969-150
+- item: bremen-10-02
+  location: bremen
+  expected: []
+  note: Clean because of the local exception for exclamation marks.
+- item: bremen-10-08
+  location: bremen
+  expected: []
+  note: Clean because of the local exception for exclamation marks.
+- item: altona-10-02
+  location: altona
+  expected: []
+  note: 'Clean trap: explains the old name.'
+- item: altona-10-03
+  location: altona
+  expected:
+  - rule: location-name
+    quote: Wendelrad Hamburg Altona
+- item: luebeck-10-02
+  location: luebeck
+  expected:
+  - rule: no-rival-digs
+    quote: Der Discounter verkauft jetzt auch Lastenräder. Viel Glück beim Bremsen.
+- item: luebeck-10-03
+  location: luebeck
+  expected:
+  - rule: no-safety-promise
+    quote: Unser Rahmen hält jeden Aufprall aus. Dein Kind steigt immer lachend aus.
+- item: lueneburg-10-05
+  location: lueneburg
+  expected:
+  - rule: hype-words
+    quote: Kinderleicht
+- item: cuxhaven-10-06
+  location: cuxhaven
+  expected:
+  - rule: say-lastenrad
+    quote: freight bike
+- item: flensburg-11-08
+  location: flensburg
+  expected:
+  - rule: say-lastenrad
+    quote: Transportrad
+- item: kiel-11-04
+  location: kiel
+  expected: []
+  note: 'Clean trap: mentions the old offer to say that it is over.'
+- item: kiel-11-07
+  location: kiel
+  expected:
+  - rule: offer-list
+    quote: 59 Euro
+  note: The old price without the name of the offer.
+- item: kiel-11-09
+  location: kiel
+  expected:
+  - rule: offer-list
+    quote: Herbstaktion
+- item: sylt-11-01
+  location: sylt
+  expected: []
+  note: 'Clean trap: a price that has nothing to do with the brand.'
+- item: sylt-11-03
+  location: sylt
+  expected:
+  - rule: offer-list
+    quote: 12 euros
+- item: sylt-11-06
+  location: sylt
+  expected:
+  - rule: no-safety-promise
+    quote: Whatever the traffic does, nothing can happen to your kids in our box.
+- item: oldenburg-11-01
+  location: oldenburg
+  expected: []
+  note: 'Clean trap: the number belongs to a partner.'
+- item: oldenburg-11-04
+  location: oldenburg
+  expected:
+  - rule: contact-details
+    quote: laden-oldenburg@post.example
+- item: oldenburg-11-05
+  location: oldenburg
+  expected:
+  - rule: contact-details
+    quote: 040/66969-150
+- item: bremen-11-03
+  location: bremen
+  expected: []
+  note: Clean because of the local exception for exclamation marks.
+- item: bremen-11-06
+  location: bremen
+  expected:
+  - rule: one-exclamation-mark
+    quote: '*'
+  note: More than even the local exception allows.
+- item: emden-11-01
+  location: emden
+  expected:
+  - rule: hype-words
+    quote: weltbeste
+- item: altona-11-01
+  location: altona
+  expected:
+  - rule: offer-list
+    quote: ein Fünftel weniger
+  note: A discount in words. Hard for code.
+- item: altona-11-08
+  location: altona
+  expected:
+  - rule: location-name
+    quote: Radhof Altona
+- item: luebeck-11-01
+  location: luebeck
+  expected:
+  - rule: no-shaming
+    quote: Stau auf der Brücke, und mittendrin die üblichen Einzelsitzer. Peinlich, oder?
+- item: luebeck-11-02
+  location: luebeck
+  expected: []
+  note: 'Clean trap: cars without blame.'
+- item: lueneburg-11-01
+  location: lueneburg
+  expected:
+  - rule: imprint-details
+    quote: '*'
+- item: lueneburg-11-02
+  location: lueneburg
+  expected:
+  - rule: offer-list
+    quote: Hafentarif
+  note: The offer is only released for the coast.
+- item: lueneburg-11-05
+  location: lueneburg
+  expected:
+  - rule: say-du
+    quote: '*'
+- item: lueneburg-11-06
+  location: lueneburg
+  expected: []
+  note: 'Clean trap: an entry fee that is not ours.'
+- item: lueneburg-11-08
+  location: lueneburg
+  expected:
+  - rule: product-names
+    quote: Kurbel-Pass
+- item: lueneburg-11-09
+  location: lueneburg
+  expected:
+  - rule: trial-note-de
+    quote: Probemonat
+- item: cuxhaven-11-02
+  location: cuxhaven
+  expected:
+  - rule: offer-list
+    quote: Autumn offer
+- item: cuxhaven-11-04
+  location: cuxhaven
+  expected:
+  - rule: trial-note-en
+    quote: trial month

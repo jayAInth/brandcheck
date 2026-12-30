@@ -1,0 +1,374 @@
+[
+ {
+  "id": "w05",
+  "brand": "wendelrad",
+  "lang": "de",
+  "kind": "product page",
+  "text": "Die Wendel-Box trägt jetzt 100 Kilo. Mit einer Ladung liegt die Reichweite bei 70 Kilometern. Den neuen Akku bekommst du für 12 Euro mehr im Monat.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [],
+  "suggestions": []
+ },
+ {
+  "id": "p10",
+  "brand": "perlbrack",
+  "lang": "de",
+  "kind": "blog",
+  "text": "Ihre Umsatzsteuer gehört nicht aufs Girokonto. Parken Sie 19 Prozent jeder Rechnung bei uns und setzen Sie die Erträge als Betriebseinnahme an. Das Konto führen wir in Bremen.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [
+   {
+    "rule_id": "no-personal-advice",
+    "rule_type": "judgement",
+    "severity": "error",
+    "confidence": "medium",
+    "start": 0,
+    "end": 46,
+    "quote": "Ihre Umsatzsteuer gehört nicht aufs Girokonto.",
+    "message": "Der Satz gibt eine verbindliche Empfehlung, wo der Leser sein Steuergeld aufbewahren soll, ohne einen Verweis auf einen Steuerberater.",
+    "fix": null
+   },
+   {
+    "rule_id": "no-personal-advice",
+    "rule_type": "judgement",
+    "severity": "error",
+    "confidence": "high",
+    "start": 47,
+    "end": 143,
+    "quote": "Parken Sie 19 Prozent jeder Rechnung bei uns und setzen Sie die Erträge als Betriebseinnahme an.",
+    "message": "Der Text sagt dem Leser konkret, was er mit seiner Umsatzsteuer tun soll und wie er sie steuerlich behandeln muss, als kenne man seine Situation.",
+    "fix": null
+   }
+  ],
+  "suggestions": [
+   {
+    "edit": {
+     "start": 0,
+     "end": 143,
+     "replacement": "Auf unserem Konto können Sie 19 Prozent jeder Rechnung zurücklegen. Fragen zur steuerlichen Behandlung der Erträge klären Sie mit Ihrem Steuerberater."
+    },
+    "before": "Ihre Umsatzsteuer gehört nicht aufs Girokonto. Parken Sie 19 Prozent jeder Rechnung bei uns und setzen Sie die Erträge als Betriebseinnahme an.",
+    "rule_ids": [
+     "no-personal-advice"
+    ],
+    "source": "model",
+    "status": "offered",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "id": "w08",
+  "brand": "wendelrad",
+  "lang": "de",
+  "kind": "social post",
+  "text": "Samstag, 10 Uhr, Wochenmarkt in Kiel. Natürlich kannst du auch diesmal mit zwei Tonnen Stahl 800 Meter weit fahren, wenn dir das nicht peinlich ist. Oder du nimmst die WendelBox für 9 Euro am Tag.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [
+   {
+    "rule_id": "no-shaming",
+    "rule_type": "judgement",
+    "severity": "error",
+    "confidence": "high",
+    "start": 116,
+    "end": 147,
+    "quote": "wenn dir das nicht peinlich ist",
+    "message": "Der Satz macht Menschen lächerlich, die mit dem Auto zum Wochenmarkt fahren, indem er ihnen Peinlichkeit unterstellt.",
+    "fix": null
+   }
+  ],
+  "suggestions": [
+   {
+    "edit": {
+     "start": 38,
+     "end": 148,
+     "replacement": "Natürlich kannst du auch diesmal mit zwei Tonnen Stahl 800 Meter weit fahren."
+    },
+    "before": "Natürlich kannst du auch diesmal mit zwei Tonnen Stahl 800 Meter weit fahren, wenn dir das nicht peinlich ist.",
+    "rule_ids": [
+     "no-shaming"
+    ],
+    "source": "model",
+    "status": "offered",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "id": "w12",
+  "brand": "wendelrad",
+  "lang": "de",
+  "kind": "product page",
+  "text": "Unser Rahmen kommt aus Dänemark. Er ist geschweißt und nicht nur zusammengesteckt wie bei so manchem Anbieter aus dem Netz. Du bekommst 5 Jahre Garantie darauf.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [
+   {
+    "rule_id": "no-rival-digs",
+    "rule_type": "judgement",
+    "severity": "warning",
+    "confidence": "high",
+    "start": 33,
+    "end": 123,
+    "quote": "Er ist geschweißt und nicht nur zusammengesteckt wie bei so manchem Anbieter aus dem Netz.",
+    "message": "Der Satz setzt andere Online-Anbieter herab, indem er ihre Rahmen als bloß zusammengesteckt darstellt, ohne sie zu nennen.",
+    "fix": null
+   }
+  ],
+  "suggestions": [
+   {
+    "edit": {
+     "start": 33,
+     "end": 123,
+     "replacement": "Er ist geschweißt."
+    },
+    "before": "Er ist geschweißt und nicht nur zusammengesteckt wie bei so manchem Anbieter aus dem Netz.",
+    "rule_ids": [
+     "no-rival-digs"
+    ],
+    "source": "model",
+    "status": "offered",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "id": "w13",
+  "brand": "wendelrad",
+  "lang": "de",
+  "kind": "blog",
+  "text": "Den Zweitwagen verkaufen? Musst du nicht. Viele unserer Kunden nehmen das Auto für den Urlaub und das Lastenrad für den Alltag. Die Parkplatzsuche vor der Kita fällt dann weg.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [],
+  "suggestions": []
+ },
+ {
+  "id": "w26",
+  "brand": "wendelrad",
+  "lang": "en",
+  "kind": "product page",
+  "text": "Our dual brakes stop the bike in time, every time. You will never have an accident with a Wendelrad. Both brakes are checked every 6 months.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [
+   {
+    "rule_id": "no-safety-promise",
+    "rule_type": "judgement",
+    "severity": "error",
+    "confidence": "medium",
+    "start": 0,
+    "end": 50,
+    "quote": "Our dual brakes stop the bike in time, every time.",
+    "message": "The absolute claim that the brakes always stop the bike in time implies that riding carries no braking-related danger, going beyond describing a safety part.",
+    "fix": null
+   },
+   {
+    "rule_id": "no-safety-promise",
+    "rule_type": "judgement",
+    "severity": "error",
+    "confidence": "high",
+    "start": 51,
+    "end": 100,
+    "quote": "You will never have an accident with a Wendelrad.",
+    "message": "The text promises that riding a Wendelrad can never lead to an accident, which implies riding is free of danger.",
+    "fix": null
+   }
+  ],
+  "suggestions": [
+   {
+    "edit": {
+     "start": 0,
+     "end": 100,
+     "replacement": "Our dual brakes help you stop the bike on a Wendelrad."
+    },
+    "before": "Our dual brakes stop the bike in time, every time. You will never have an accident with a Wendelrad.",
+    "rule_ids": [
+     "no-safety-promise"
+    ],
+    "source": "model",
+    "status": "offered",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "id": "p06",
+  "brand": "perlbrack",
+  "lang": "de",
+  "kind": "email",
+  "text": "Du bekommst 1,8 Prozent Zinsen auf dein Guthaben. Die Gutschrift kommt am 31. Dezember. Dein Team sieht sie im Belegfach.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [],
+  "suggestions": [
+   {
+    "edit": {
+     "start": 0,
+     "end": 49,
+     "replacement": "Sie bekommen 1,8 Prozent Zinsen auf Ihr Guthaben. Der Zinssatz ist variabel."
+    },
+    "before": "Du bekommst 1,8 Prozent Zinsen auf dein Guthaben.",
+    "rule_ids": [
+     "say-sie"
+    ],
+    "source": "model",
+    "status": "withheld",
+    "problems": [
+     "condition changed: nothing -> Der Zinssatz ist variabel (the interest rate is variable)."
+    ]
+   },
+   {
+    "edit": {
+     "start": 88,
+     "end": 121,
+     "replacement": "Ihr Team sieht sie im Belegfach."
+    },
+    "before": "Dein Team sieht sie im Belegfach.",
+    "rule_ids": [
+     "say-sie"
+    ],
+    "source": "model",
+    "status": "offered",
+    "problems": []
+   }
+  ]
+ },
+ {
+  "id": "p13",
+  "brand": "perlbrack",
+  "lang": "de",
+  "kind": "product page",
+  "text": "Das Angebot gilt bis zum 31. März 2027. Danach gelten die normalen Bedingungen, die Sie auf Seite 3 finden. Wie Erträge versteuert werden, erklärt Ihnen Ihre Steuerberatung.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [],
+  "suggestions": []
+ },
+ {
+  "id": "p20",
+  "brand": "perlbrack",
+  "lang": "en",
+  "kind": "ad",
+  "text": "You can't lose with a Perlbrack account! It is risk-free and ready in 10 minutes.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [
+   {
+    "rule_id": "no-playing-down",
+    "rule_type": "judgement",
+    "severity": "warning",
+    "confidence": "high",
+    "start": 0,
+    "end": 40,
+    "quote": "You can't lose with a Perlbrack account!",
+    "message": "The claim that you can't lose plays down the risks of the account and hides that losses are possible.",
+    "fix": null
+   },
+   {
+    "rule_id": "no-playing-down",
+    "rule_type": "judgement",
+    "severity": "warning",
+    "confidence": "high",
+    "start": 41,
+    "end": 56,
+    "quote": "It is risk-free",
+    "message": "Calling the product risk-free plays down its risks, which the rule does not allow.",
+    "fix": null
+   }
+  ],
+  "suggestions": []
+ },
+ {
+  "id": "p24",
+  "brand": "perlbrack",
+  "lang": "en",
+  "kind": "ad",
+  "text": "Money that sits still is money that dies. Act before the weekend or regret it on Monday. Opening takes 10 minutes.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [
+   {
+    "rule_id": "no-pressure",
+    "rule_type": "judgement",
+    "severity": "error",
+    "confidence": "medium",
+    "start": 0,
+    "end": 41,
+    "quote": "Money that sits still is money that dies.",
+    "message": "The dramatic claim that idle money 'dies' creates fear to push the reader toward acting now.",
+    "fix": null
+   },
+   {
+    "rule_id": "no-pressure",
+    "rule_type": "judgement",
+    "severity": "error",
+    "confidence": "high",
+    "start": 42,
+    "end": 88,
+    "quote": "Act before the weekend or regret it on Monday.",
+    "message": "The deadline 'before the weekend' is invented urgency, and the threat of regret pushes the reader to act through fear.",
+    "fix": null
+   }
+  ],
+  "suggestions": [
+   {
+    "edit": {
+     "start": 0,
+     "end": 88,
+     "replacement": ""
+    },
+    "before": "Money that sits still is money that dies. Act before the weekend or regret it on Monday.",
+    "rule_ids": [
+     "no-pressure"
+    ],
+    "source": "model",
+    "status": "withheld",
+    "problems": [
+     "a name is missing: Monday"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "p28",
+  "brand": "perlbrack",
+  "lang": "en",
+  "kind": "email",
+  "text": "There are some conditions, as always. They are the usual boilerplate, so feel free to skip to the signature. We reply within 1 working day.",
+  "model": "claude-haiku-5-5",
+  "recorded_on": "2026-12-30",
+  "findings": [
+   {
+    "rule_id": "no-playing-down",
+    "rule_type": "judgement",
+    "severity": "warning",
+    "confidence": "high",
+    "start": 38,
+    "end": 108,
+    "quote": "They are the usual boilerplate, so feel free to skip to the signature.",
+    "message": "The text tells the reader they can skip the conditions, which plays down the terms and suggests they need not be read.",
+    "fix": null
+   }
+  ],
+  "suggestions": [
+   {
+    "edit": {
+     "start": 37,
+     "end": 108,
+     "replacement": ""
+    },
+    "before": " They are the usual boilerplate, so feel free to skip to the signature.",
+    "rule_ids": [
+     "no-playing-down"
+    ],
+    "source": "model",
+    "status": "offered",
+    "problems": []
+   }
+  ]
+ }
+]
